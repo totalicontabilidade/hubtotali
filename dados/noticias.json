@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-29T20:35:22.709Z",
+ "atualizadoEm": "2026-11-29T21:05:18.383Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,45 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-29T20:35:22.709Z"
+   "ultimaVez": "2026-11-29T21:05:18.383Z"
   }
  ],
  "noticias": [
+  {
+   "id": "f9fwhx",
+   "titulo": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
+   "link": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
+   "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da contabilidade para as transformações que ela representa é fundamental. Com esse…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-11-29T20:58:32.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-11-29T21:05:18.383Z"
+  },
+  {
+   "id": "1mvc59b",
+   "titulo": "Reforma Tributária pelo Brasil reúne 200 participantes em Vitória",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-200-participantes-em-vitoria/",
+   "resumo": "Encontro no Espírito Santo promoveu debates sobre os impactos das novas regras tributárias e as oportunidades para empresas e profissionais da contabilidade O projeto Reforma Tributária pelo Brasil chegou ao Espírito Santo e reuniu cerca de 200 participantes no Auditório do…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-11-29T20:44:42.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-11-29T21:05:18.383Z"
+  },
   {
    "id": "1in44ib",
    "titulo": "Cerca de 200 profissionais, entre empresários, gestores e contadores, participam do seminário Reforma Tributária pelo Brasil, edição MT",
@@ -2954,36 +2989,6 @@
    "publicadoEm": "2026-11-17T19:50:00.000Z",
    "categorias": [
     "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-17T20:05:19.679Z"
-  },
-  {
-   "id": "1pif8jp",
-   "titulo": "Plataforma Crescimento Sustentável apoia pequenos negócios e amplia oportunidades para contadores",
-   "link": "https://cfc.org.br/noticias/plataforma-crescimento-sustentavel-apoia-pequenos-negocios-e-amplia-oportunidades-para-contadores/",
-   "resumo": "Transformar práticas de sustentabilidade em oportunidades de crescimento e ampliar o campo de atuação dos profissionais da contabilidade. Essa é a proposta do novo módulo de Relatórios de Sustentabilidade da Plataforma Crescimento Sustentável, iniciativa do Sebrae Nacional,…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-17T19:31:23.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-17T19:35:19.496Z"
-  },
-  {
-   "id": "1kxtrlf",
-   "titulo": "Gestão compartilhada com trabalhadores garante vitalidade ao FGTS, diz ministério",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/fgts-completa-60-anos-com-papel-estrategico-na-protecao-dos-trabalhadores-e-no-desenvolvimento-do-pais",
-   "resumo": "Em sessão solene na Câmara para celebrar 60 anos do fundo, representantes do Ministério do Trabalho destacam que gestão tripartite - com trabalhadores, empresários e governo - tem garantido vitalidade ao FGTS",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-17T19:01:00.000Z",
-   "categorias": [
     "trabalhista"
    ],
    "relevancia": 2,
