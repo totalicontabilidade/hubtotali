@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-29T16:05:19.907Z",
+ "atualizadoEm": "2026-11-29T20:35:22.709Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-29T16:05:19.907Z"
+   "ultimaVez": "2026-11-29T20:35:22.709Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1in44ib",
+   "titulo": "Cerca de 200 profissionais, entre empresários, gestores e contadores, participam do seminário Reforma Tributária pelo Brasil, edição MT",
+   "link": "https://fenacon.org.br/noticias/cerca-de-200-profissionais-entre-empresarios-gestores-e-contadores-participam-do-seminario-reforma-tributaria-pelo-brasil-edicao-mt/",
+   "resumo": "Por Lousdembergue Rondon Cerca de 200 profissionais, entre empresários, gestores e contadores, participaram do seminário Reforma Tributária pelo Brasil nesta quinta-feira (26.11), no auditório da Câmara dos Dirigentes Lojistas (CDL), em Cuiabá. O evento reuniu cinco…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-11-29T20:23:25.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-11-29T20:35:22.709Z"
+  },
   {
    "id": "1bpgqqk",
    "titulo": "Mutirão de atendimentos do INSS oferece 18 mil vagas neste fim de semana",
@@ -2972,21 +2988,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-17T20:05:19.679Z"
-  },
-  {
-   "id": "nfotjg",
-   "titulo": "Fenacon acompanha debates sobre inovação, autonomia e segurança jurídica nas relações de trabalho",
-   "link": "https://fenacon.org.br/noticias/fenacon-acompanha-debates-sobre-inovacao-autonomia-e-seguranca-juridica-nas-relacoes-de-trabalho/",
-   "resumo": "Seminário promovido pela CNC e pelo iFood, em São Paulo, reuniu especialistas e líderes do setor digital para discutir os desafios da economia de plataformas no Brasil",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-17T18:58:18.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-17T19:02:11.187Z"
   }
  ]
 }
