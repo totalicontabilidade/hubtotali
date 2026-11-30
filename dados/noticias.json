@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-29T21:05:18.383Z",
+ "atualizadoEm": "2026-11-30T01:14:39.755Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-29T21:05:18.383Z"
+   "ultimaVez": "2026-11-30T01:14:39.755Z"
   }
  ],
  "noticias": [
+  {
+   "id": "t1wkic",
+   "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
+   "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-11-30T01:09:23.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-11-30T01:14:39.755Z"
+  },
   {
    "id": "f9fwhx",
    "titulo": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
@@ -2977,22 +2993,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-17T20:35:19.481Z"
-  },
-  {
-   "id": "10ni0a1",
-   "titulo": "Deputados destacam proteção ao trabalhador e investimentos em habitação nos 60 anos de criação do FGTS",
-   "link": "https://www.camara.leg.br/noticias/1320243-deputados-destacam-protecao-ao-trabalhador-e-investimentos-em-habitacao-nos-60-anos-de-criacao-do-fgts",
-   "resumo": "Recursos não sacados pelos trabalhadores são investidos em programas de habitação, saneamento básico e infraestrutura urbana",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-17T19:50:00.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-17T20:05:19.679Z"
   }
  ]
 }
