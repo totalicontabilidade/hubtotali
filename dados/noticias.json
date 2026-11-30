@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-30T17:05:27.507Z",
+ "atualizadoEm": "2026-11-30T18:05:22.706Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,44 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T17:05:27.507Z"
+   "ultimaVez": "2026-11-30T18:05:22.706Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1oo5c5e",
+   "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz",
+   "resumo": "Participação em painel comemorativo dos 30 anos do PNEF reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-11-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-11-30T18:05:22.706Z"
+  },
+  {
+   "id": "1kdv0lq",
+   "titulo": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos",
+   "resumo": "As contribuições poderão ser enviadas até 9 de dezembro, quarta-feira da semana que vem",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-11-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-11-30T18:05:22.706Z"
+  },
   {
    "id": "j95ujc",
    "titulo": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
@@ -2954,38 +2988,6 @@
    "sigla": "Fenacon",
    "publicadoEm": "2026-11-18T04:48:02.000Z",
    "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T10:05:21.109Z"
-  },
-  {
-   "id": "1j2fr42",
-   "titulo": "Exclusão de IBS e CBS da base do ISS ganha força como ‘filhote’ de discussão do ICMS",
-   "link": "https://fenacon.org.br/noticias/exclusao-de-ibs-e-cbs-da-base-do-iss-ganha-forca-como-filhote-de-discussao-do-icms/",
-   "resumo": "Na Justiça, contribuintes argumentam que IBS e CBS não constituem receita, apenas transitam pelo caixa das empresas até serem repassados ao Fisco Por Silvia Pimentel A disputa judicial para impedir a incidência de “tributo sobre tributo”, considerada por muitos como uma…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-18T03:45:49.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T10:05:21.109Z"
-  },
-  {
-   "id": "1yqj7xe",
-   "titulo": "Reforma tributária: Receita descarta punição a erros de boa-fé",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-receita-descarta-punicao-a-erros-de-boa-fe/",
-   "resumo": "Secretário diz que riscos foram mapeados e empresas terão orientação O secretário da Receita Federal, Robinson Barreirinhas, afirmou nesta terça-feira (17) que os riscos e desafios da implementação da reforma tributária já foram identificados e que o governo pretende orientar…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-18T03:35:36.000Z",
-   "categorias": [
-    "reforma",
     "tributos"
    ],
    "relevancia": 3,
