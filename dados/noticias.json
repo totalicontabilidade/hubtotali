@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-30T01:14:39.755Z",
+ "atualizadoEm": "2026-11-30T10:05:20.814Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T01:14:39.755Z"
+   "ultimaVez": "2026-11-30T10:05:20.814Z"
   }
  ],
  "noticias": [
@@ -147,7 +147,7 @@
    "fonte": "fenacon",
    "fonteNome": "Fenacon",
    "sigla": "Fenacon",
-   "publicadoEm": "2026-11-30T01:09:23.000Z",
+   "publicadoEm": "2026-11-30T05:19:13.000Z",
    "categorias": [
     "reforma",
     "tributos"
@@ -163,7 +163,7 @@
    "fonte": "fenacon",
    "fonteNome": "Fenacon",
    "sigla": "Fenacon",
-   "publicadoEm": "2026-11-29T20:58:32.000Z",
+   "publicadoEm": "2026-11-30T03:58:00.000Z",
    "categorias": [
     "reforma",
     "tributos",
@@ -172,6 +172,38 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-29T21:05:18.383Z"
+  },
+  {
+   "id": "jrhqib",
+   "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-11-30T03:42:50.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-11-30T10:05:20.814Z"
+  },
+  {
+   "id": "ccq99i",
+   "titulo": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
+   "link": "https://fenacon.org.br/noticias/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios/",
+   "resumo": "Plataforma apresenta 11 medidas sobre faturamento, impostos e dívidas Microempreendedores individuais (MEIs) e donos de pequenos negócios podem consultar gratuitamente as mudanças previstas nas regras de faturamento, tributação e regularização de dívidas. O Radar das Mudanças…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-11-30T02:45:05.000Z",
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-11-30T10:05:20.814Z"
   },
   {
    "id": "1mvc59b",
@@ -327,22 +359,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-11-27T17:35:19.149Z"
-  },
-  {
-   "id": "1sg6jdb",
-   "titulo": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios",
-   "resumo": "Microempreendedores individuais (MEIs) e donos de pequenos negócios podem consultar gratuitamente as mudanças previstas nas regras de faturamento, tributação e regularização de dívidas. O Radar das Mudanças para Pequenos Negócios reúne 11 medidas relacionadas à reforma…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-27T17:26:00.000Z",
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-11-27T17:35:19.149Z"
   },
   {
@@ -2977,22 +2993,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-17T21:35:25.548Z"
-  },
-  {
-   "id": "blix3f",
-   "titulo": "No Senado, ministro da Fazenda defende novo tributo sobre o consumo",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-17T20:01:38.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-17T20:35:19.481Z"
   }
  ]
 }
