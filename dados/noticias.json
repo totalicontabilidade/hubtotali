@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-30T10:05:20.814Z",
+ "atualizadoEm": "2026-11-30T10:35:19.722Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T10:05:20.814Z"
+   "ultimaVez": "2026-11-30T10:35:19.722Z"
   }
  ],
  "noticias": [
+  {
+   "id": "o5mwju",
+   "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+   "resumo": "Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-11-30T10:18:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-11-30T10:35:19.722Z"
+  },
   {
    "id": "t1wkic",
    "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
@@ -2978,21 +2993,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-17T22:35:19.665Z"
-  },
-  {
-   "id": "vj5why",
-   "titulo": "Ministério quer aprimorar nexo técnico previdenciário e abre consulta pública",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/ministerio-da-previdencia-social-apresenta-projeto-que-vai-aprimorar-o-ntep",
-   "resumo": "Tema foi debatido na 331ª reunião do Conselho Nacional de Previdência Social realiza",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-17T21:07:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-17T21:35:25.548Z"
   }
  ]
 }
