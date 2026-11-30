@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-30T12:05:20.345Z",
+ "atualizadoEm": "2026-11-30T12:35:20.749Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-11-30T12:05:20.345Z"
+   "ultimaVez": "2026-11-30T12:35:20.749Z"
   }
  ],
  "noticias": [
+  {
+   "id": "j95ujc",
+   "titulo": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-contribui-para-a-construcao-de-estrategias-internacionais-de-cidadania-fiscal-em-encontro-do-ciat",
+   "resumo": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-11-30T12:35:22.840Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-11-30T12:35:20.749Z"
+  },
   {
    "id": "wzugkf",
    "titulo": "Receita Federal, Polícia Federal e Ministério Público Federal deflagram Operação Black Friday em Belo Horizonte",
@@ -2971,23 +2987,6 @@
    "categorias": [
     "reforma",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T10:05:21.109Z"
-  },
-  {
-   "id": "1smt9pb",
-   "titulo": "Comitê Gestor da NFS-e realiza nova etapa de homologação de funcionalidades para a Reforma Tributária em Belo Horizonte/MG",
-   "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-da-nfs-e-realiza-nova-etapa-de-homologacao-de-funcionalidades-para-a-reforma-tributaria-em-belo-horizonte-mg/",
-   "resumo": "Entre os dias 16 e 19 de novembro de 2026, o Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (CGNFS-e) promove, nas instalações do Serviço Federal de Processamento de Dados (Serpro), em Belo Horizonte/MG, mais uma rodada de homologações de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-18T03:31:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "empresas"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-18T10:05:21.109Z"
