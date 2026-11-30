@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-30T18:05:22.706Z",
+ "atualizadoEm": "2026-11-30T18:35:18.382Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "quantas": 2,
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T18:05:22.706Z"
+   "ultimaVez": "2026-11-30T18:35:18.382Z"
   }
  ],
  "noticias": [
+  {
+   "id": "17yjf7x",
+   "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+   "resumo": "O Brasil registrou a abertura de 3.271 postos de trabalho com carteira assinada em outubro. Os dados são do Cadastro Geral de Empregados e Desempregados (Caged), do Ministério do Trabalho e Emprego, divulgado nesta segunda-feira (30). O indicador mede a diferença entre…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-11-30T18:30:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "empresas"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-11-30T18:35:18.382Z"
+  },
+  {
+   "id": "l97m23",
+   "titulo": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
+   "link": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
+   "resumo": "Uma das questões, segundo o relator, são as novas regras para a aposentadoria de agentes de saúde, que aguardam regulamentação",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-11-30T18:18:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-11-30T18:35:18.382Z"
+  },
   {
    "id": "1oo5c5e",
    "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
@@ -2957,38 +2989,6 @@
     "reforma",
     "tributos",
     "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T10:05:21.109Z"
-  },
-  {
-   "id": "1hc1v9p",
-   "titulo": "PL 5854/26 – Fenacon alerta que aumento da tributação sobre dividendos pode inviabilizar pequenas e médias empresas",
-   "link": "https://fenacon.org.br/noticias/pl-5854-26-fenacon-alerta-que-aumento-da-tributacao-sobre-dividendos-pode-inviabilizar-pequenas-e-medias-empresas/",
-   "resumo": "Em nota pública, Federação manifesta preocupação e alerta para impactos sobre o empreendedorismo, os investimentos e a geração de empregos",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-18T05:13:00.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-17T13:35:20.223Z"
-  },
-  {
-   "id": "18datzy",
-   "titulo": "Receita Federal disponibiliza API para emissão do Recolhimento como Adquirente (RAD)",
-   "link": "https://fenacon.org.br/reforma-tributaria/virando-a-chave-na-reforma-tributaria-api-do-rad-documentacao-tecnica-ja-esta-disponivel/",
-   "resumo": "A solução viabiliza a automação dos processos relacionados ao RAD, reduzindo etapas operacionais e ampliando a eficiência na apropriação de créditos tributários A Receita Federal disponibilizou nesta terça-feira (17/11) a API (Application Programming Interface, ou interface…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-18T04:48:02.000Z",
-   "categorias": [
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-18T10:05:21.109Z"
