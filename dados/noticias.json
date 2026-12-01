@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T15:35:20.659Z",
+ "atualizadoEm": "2026-12-01T16:35:21.411Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T15:35:20.659Z"
+   "ultimaVez": "2026-12-01T16:35:21.411Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1hc84sa",
+   "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
+   "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
+   "resumo": "Vinicius Loures / Câmara dos Deputados Hauly: regulamentação tem que ser acompanhada de transparência A Comissão de Finanças e Tributação da Câmara dos Deputados cancelou a audiência pública que realizaria nesta quarta-feira (2), com o secretário especial da Receita Federal,…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-01T15:12:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-01T16:35:21.411Z"
+  },
   {
    "id": "uequ7m",
    "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
@@ -2973,21 +2990,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-18T18:05:20.121Z"
-  },
-  {
-   "id": "1u7o5qb",
-   "titulo": "CFC fortalece diálogo com Embaixada do Brasil na Coreia do Sul e amplia perspectivas de cooperação internacional",
-   "link": "https://cfc.org.br/noticias/cfc-fortalece-dialogo-com-embaixada-do-brasil-na-coreia-do-sul-e-amplia-perspectivas-de-cooperacao-internacional/",
-   "resumo": "Encontro em Seul destacou o papel da contabilidade na segurança dos investimentos e abriu espaço para novas parcerias entre os dois países A contabilidade brasileira pode desempenhar um papel estratégico na ampliação dos negócios e investimentos entre Brasil e Coreia do Sul.…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-18T17:08:47.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-18T17:35:19.795Z"
   }
  ]
 }
