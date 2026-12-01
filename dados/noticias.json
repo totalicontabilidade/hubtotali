@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T14:35:21.025Z",
+ "atualizadoEm": "2026-12-01T15:35:20.659Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T14:35:21.025Z"
+   "ultimaVez": "2026-12-01T15:35:20.659Z"
   }
  ],
  "noticias": [
+  {
+   "id": "uequ7m",
+   "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+   "resumo": "As equipes de atendimento, cadastro e demais áreas da Receita Federal deverão orientar os usuários sobre as novas funcionalidades.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-01T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T15:35:20.659Z"
+  },
   {
    "id": "1wvvahz",
    "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema de compensações fraudulentas que alcançou 22 estados e o DF",
@@ -2971,21 +2988,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-18T17:35:19.795Z"
-  },
-  {
-   "id": "1wfgwsm",
-   "titulo": "Capacitações da Plataforma EduCont do Sistema CFC/CRCs geram mais de 70 pontos para o PEPC",
-   "link": "https://cfc.org.br/noticias/capacitacoes-da-plataforma-educont-do-sistema-cfc-crcs-geram-mais-de-70-pontos-para-o-pepc/",
-   "resumo": "O prazo para o cumprimento dos 40 pontos no Programa de Educação Profissional Continuada do CFC é 31 de dezembro de 2026. Uma opção para os profissionais que ainda não atingiram o índice é a Plataforma EduCont do Sistema CFC/CRCs. O ambiente de ensino possui atualmente 41…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-18T15:50:01.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-18T16:05:18.970Z"
   }
  ]
 }
