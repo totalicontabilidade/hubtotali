@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T17:35:20.858Z",
+ "atualizadoEm": "2026-12-01T18:05:19.871Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 16,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "quantas": 17,
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-01T17:35:20.858Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-01T18:05:19.871Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1kf7fj6",
+   "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
+   "resumo": "Em entrevista ao vivo nesta quarta-feira (2/12), a partir das 8h, o titular da Previdência Social também comenta o fluxo de atendimento e o novo benefício do INSS destinado a mulheres em situação de violência",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-01T16:46:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-01T18:05:19.871Z"
+  },
   {
    "id": "1hc84sa",
    "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
@@ -204,6 +219,22 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-01T17:35:20.858Z"
+  },
+  {
+   "id": "8vayx1",
+   "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
+   "resumo": "Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-01T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "1wvvahz",
@@ -2958,39 +2989,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-18T21:05:20.638Z"
-  },
-  {
-   "id": "t8z95u",
-   "titulo": "CTFC vai apurar possíveis fraudes na Previdência e no crédito consignado",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/18/ctfc-vai-apurar-possiveis-fraudes-na-previdencia-e-no-credito-consignado",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-18T20:30:11.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-18T21:05:20.638Z"
-  },
-  {
-   "id": "140ayzh",
-   "titulo": "CAE debate redução da sonegação como saída para baixar alíquota da futura CBS",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/18/cae-debate-reducao-da-sonegacao-como-saida-para-baixar-aliquota-da-futura-cbs",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-18T20:20:25.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-18T20:35:18.899Z"
   }
  ]
 }
