@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T20:35:19.083Z",
+ "atualizadoEm": "2026-12-01T21:05:19.734Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T20:35:19.083Z"
+   "ultimaVez": "2026-12-01T21:05:19.734Z"
   }
  ],
  "noticias": [
@@ -235,6 +235,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-01T17:05:21.019Z"
+  },
+  {
+   "id": "173olzw",
+   "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
+   "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-01T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T21:05:19.734Z"
   },
   {
    "id": "wxog79",
@@ -2973,21 +2989,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T01:02:17.751Z"
-  },
-  {
-   "id": "b77jgp",
-   "titulo": "Prazo para contribuir com normas contábeis termina nesta quinta-feira (19)",
-   "link": "https://cfc.org.br/noticias/prazo-para-contribuir-com-normas-contabeis-termina-nesta-quinta-feira-19/",
-   "resumo": "Termina amanhã, 19 de novembro, o prazo para que profissionais de contabilidade e demais interessados enviem contribuições às minutas em audiência pública da Revisão da Norma Brasileira de Contabilidade (NBC) 50 a 53 e do Pronunciamento Técnico CPC 52 - Divulgações Para…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-18T21:39:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T18:56:15.853Z"
   }
  ]
 }
