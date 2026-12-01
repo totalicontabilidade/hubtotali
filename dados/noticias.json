@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T18:35:20.946Z",
+ "atualizadoEm": "2026-12-01T19:05:19.236Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T18:35:20.946Z"
+   "ultimaVez": "2026-12-01T19:05:19.236Z"
   }
  ],
  "noticias": [
+  {
+   "id": "vxr0os",
+   "titulo": "À Contas em Revista, presidente da Fenacon ressalta que reforma tributária exige integração além da contabilidade e do fiscal",
+   "link": "https://fenacon.org.br/noticias/contas-em-revista-presidente-fenacon-reforma-tributaria-integracao-alem-da-contabilidade-fiscal/",
+   "resumo": "Para o dirigente, preços, compras, vendas, tecnologia e finanças devem participar da adaptação e validar operações como notas, devoluções e créditos.",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T18:47:37.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T19:05:19.236Z"
+  },
   {
    "id": "1kf7fj6",
    "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
@@ -2973,22 +2990,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-18T21:35:20.801Z"
-  },
-  {
-   "id": "1epa3kp",
-   "titulo": "CFC, Fenacon, Receita Federal e Sebrae anunciam apoio direto a contadores e lançam canal para esclarecer dúvidas",
-   "link": "https://cfc.org.br/noticias/cfc-fenacon-receita-federal-e-sebrae-anunciam-apoio-direto-a-contadores-e-lancam-canal-para-esclarecer-duvidas/",
-   "resumo": "Segunda reunião da sala de situação apresenta medidas para auxiliar profissionais da contabilidade na adaptação das empresas às novas regras tributárias Os profissionais da contabilidade responsáveis por empresas enquadradas no regime regular receberão do Conselho Federal de…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-18T21:04:33.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T21:05:20.638Z"
   }
  ]
 }
