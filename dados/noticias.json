@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T21:05:19.734Z",
+ "atualizadoEm": "2026-12-01T21:35:23.441Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T21:05:19.734Z"
+   "ultimaVez": "2026-12-01T21:35:23.441Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1wynpne",
+   "titulo": "Fenacon destaca parceria com a Conecta LIR e segurança jurídica em evento sobre destinação de Imposto de Renda e reciclagem",
+   "link": "https://fenacon.org.br/noticias/fenacon-destaca-parceria-com-a-conecta-lir-e-seguranca-juridica-em-evento-sobre-destinacao-de-imposto-de-renda-e-reciclagem/",
+   "resumo": "Receita Federal mostra que há um potencial estadual de 98% de destinação",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T21:31:38.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T21:35:23.441Z"
+  },
   {
    "id": "c5xnaq",
    "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
@@ -2972,23 +2987,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "180u26q",
-   "titulo": "Debate na CAE aponta formas de reduzir alíquota de novo tributo, a CBS",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/11/debate-na-cae-aponta-formas-de-reduzir-aliquota-de-novo-tributo-a-cbs",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-18T22:36:00.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T01:02:17.751Z"
   }
  ]
 }
