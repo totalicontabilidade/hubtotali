@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-11-30T21:35:20.072Z",
+ "atualizadoEm": "2026-12-01T10:05:21.331Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,105 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-11-30T21:35:20.072Z"
+   "ultimaVez": "2026-12-01T10:05:21.331Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1hay6u5",
+   "titulo": "Fim da escala 6×1 exige atualização dos contratos de trabalho no eSocial",
+   "link": "https://fenacon.org.br/noticias/fim-da-escala-6x1-exige-atualizacao-dos-contratos-de-trabalho-no-esocial/",
+   "resumo": "Empregadores têm até 15 de janeiro de 2027 para informar as novas jornadas de todos os vínculos ativos, inclusive daqueles que já cumprem os limites estabelecidos. Por Comunicação Fenacon A Emenda Constitucional nº 141/2026, que extingue a escala 6×1, entra em vigor em 16 de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T05:43:37.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T10:05:21.331Z"
+  },
+  {
+   "id": "1mnohxd",
+   "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
+   "link": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
+   "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T05:24:20.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T10:05:21.331Z"
+  },
+  {
+   "id": "q5s9ef",
+   "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+   "link": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
+   "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T05:19:28.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T10:05:21.331Z"
+  },
+  {
+   "id": "1d8vf9q",
+   "titulo": "2027: um ano para os empresários da Contabilidade terem cautela, mas não medo",
+   "link": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
+   "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T03:39:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-01T10:05:21.331Z"
+  },
+  {
+   "id": "1102kyf",
+   "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
+   "link": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
+   "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T03:30:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T10:05:21.331Z"
+  },
+  {
+   "id": "1mvqoz8",
+   "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+   "link": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
+   "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-01T03:21:32.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-01T10:05:21.331Z"
+  },
   {
    "id": "r05jq7",
    "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
@@ -154,23 +249,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-30T21:05:17.563Z"
-  },
-  {
-   "id": "1pym1hu",
-   "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-   "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-   "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-30T20:13:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T20:35:20.875Z"
   },
   {
    "id": "17yjf7x",
@@ -929,23 +1007,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-26T15:35:19.249Z"
-  },
-  {
-   "id": "15kfvfc",
-   "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria",
-   "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-26T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T20:35:20.406Z"
   },
   {
    "id": "pkb3xg",
@@ -2925,73 +2986,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-18T16:05:18.970Z"
-  },
-  {
-   "id": "18pasox",
-   "titulo": "Ao vivo: CAE debate cálculo da alíquota da CBS - 18/11/26",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/11/ao-vivo-cae-debate-calculo-da-aliquota-da-cbs-18-11-26",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-18T15:09:54.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-18T15:35:21.603Z"
-  },
-  {
-   "id": "ebkwyh",
-   "titulo": "A Receita Federal divulga a atualização dos números referentes às solicitações de opção pelo Simples Nacional e pelo regime regular do IBS e da CBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-receita-federal-divulga-a-atualizacao-dos-numeros-referentes-as-solicitacoes-de-opcao-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-   "resumo": "Após o processamento dos pedidos, foram registradas mais de 657 mil solicitações pelo Simples Nacional e 1 milhão pelo regime regular do IBS e da CBS.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-18T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T20:05:18.868Z"
-  },
-  {
-   "id": "j6yege",
-   "titulo": "RFB e CGIBS alinham próximos passos da implementação da Reforma e reforçam compromisso com a conformidade tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-e-reforcam-compromisso-com-a-conformidade-tributaria",
-   "resumo": "Reunião reforçou a atuação conjunta, o programa de conformidade tributária e a oferta de canais de orientação e suporte aos contribuintes durante a transição para o novo modelo.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-18T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T22:35:20.704Z"
-  },
-  {
-   "id": "1i3cjcz",
-   "titulo": "Receita Federal apreende mais de R$ 1,5 milhão em mercadorias na BR-101, em Santa Catarina",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-apreende-mais-de-r-1-5-milhao-em-mercadorias-na-br-101-em-santa-catarina",
-   "resumo": "Ação de combate ao contrabando e ao descaminho resultou na retenção de eletrônicos, perfumes, cigarros eletrônicos e cigarros transportados em ônibus de turismo .",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-18T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-26T19:05:18.080Z"
   }
  ]
 }
