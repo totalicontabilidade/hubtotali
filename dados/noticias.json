@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T19:05:19.236Z",
+ "atualizadoEm": "2026-12-01T20:35:19.083Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T19:05:19.236Z"
+   "ultimaVez": "2026-12-01T20:35:19.083Z"
   }
  ],
  "noticias": [
+  {
+   "id": "c5xnaq",
+   "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
+   "link": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
+   "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-01T20:16:10.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-01T20:35:19.083Z"
+  },
   {
    "id": "vxr0os",
    "titulo": "À Contas em Revista, presidente da Fenacon ressalta que reforma tributária exige integração além da contabilidade e do fiscal",
@@ -2973,23 +2988,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T18:56:15.853Z"
-  },
-  {
-   "id": "aadlry",
-   "titulo": "No Senado, CFC defende transparência no cálculo da alíquota da CBS",
-   "link": "https://cfc.org.br/noticias/no-senado-cfc-defende-transparencia-no-calculo-da-aliquota-da-cbs/",
-   "resumo": "O vice-presidente do Conselho Federal de Contabilidade (CFC), Márcio Schuch, defendeu transparência e segurança técnica na definição da alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) para 2027. A manifestação ocorreu nesta quarta-feira (18), em…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-18T21:22:35.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-18T21:35:20.801Z"
   }
  ]
 }
