@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T17:35:20.744Z",
+ "atualizadoEm": "2026-12-02T18:05:19.780Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 17,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "quantas": 18,
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-02T17:35:20.744Z"
+   "ultimaVez": "2026-12-02T18:05:19.780Z"
   }
  ],
  "noticias": [
@@ -216,6 +216,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T17:35:20.744Z"
+  },
+  {
+   "id": "1yyigaw",
+   "titulo": "PGFN participa do IV Seminário Nacional de Tributação do Agronegócio",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-participa-do-iv-seminario-nacional-de-tributacao-do-agronegocio",
+   "resumo": "Procuradora-geral da Fazenda Nacional destacou desafios do contencioso no setor com a reforma tributária",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-02T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T18:05:19.780Z"
   },
   {
    "id": "nq9bfy",
@@ -2974,19 +2991,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-20T14:35:17.731Z"
-  },
-  {
-   "id": "1kwjggv",
-   "titulo": "Brasil tem 15,8 milhões de pessoas negras à frente do empreendedorismo",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/brasil-tem-15-8-milhoes-de-empreendedores-negros-a-frente-de-pequenos-negocios",
-   "resumo": "No Dia da Consciência Negra, o Governo Federal destaca iniciativas de qualificação, geração de renda e valorização da cultura afro-brasileira e dos saberes indígenas",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-20T13:15:00.000Z",
-   "categorias": [],
-   "relevancia": 1,
-   "vistaEm": "2026-11-20T13:35:19.519Z"
   }
  ]
 }
