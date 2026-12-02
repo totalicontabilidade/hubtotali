@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T14:05:22.181Z",
+ "atualizadoEm": "2026-12-02T14:35:19.548Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-02T14:05:22.181Z"
+   "ultimaVez": "2026-12-02T14:35:19.548Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1my3ewr",
+   "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+   "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
+   "resumo": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-02T14:11:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T14:35:19.548Z"
+  },
   {
    "id": "107znum",
    "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
@@ -2970,21 +2987,6 @@
    "categorias": [
     "legislacao",
     "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T20:05:18.715Z"
-  },
-  {
-   "id": "e24qt1",
-   "titulo": "Veja como será o cálculo da hora extra com a escala de trabalho 5x2",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/veja-como-sera-o-calculo-da-hora-extra-com-escala-de-trabalho-5x2",
-   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, explicou, nesta quinta-feira (19), que a gradual redução da jornada semanal de trabalho e a garantia de dois dias de descanso remunerado vão elevar o valor da hora trabalhada, aumentando o custo das horas extras, mesmo que sem…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-19T19:39:00.000Z",
-   "categorias": [
-    "trabalhista"
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T20:05:18.715Z"
