@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T17:05:19.592Z",
+ "atualizadoEm": "2026-12-02T17:35:20.744Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-02T17:05:19.592Z"
+   "ultimaVez": "2026-12-02T17:35:20.744Z"
   }
  ],
  "noticias": [
@@ -200,6 +200,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T15:35:19.676Z"
+  },
+  {
+   "id": "1s8snxc",
+   "titulo": "Receita Federal apresenta ferramenta de inteligência artificial generativa para orientar cidadãos sobre compras internacionais em linguagem simples",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apresenta-ferramenta-de-inteligencia-artificial-generativa-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
+   "resumo": "A nova IA Compras Internacionais responde livremente a dúvidas, explica cenários e orienta passo a passo com base direta nas normas e manuais oficiais do órgão",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-02T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T17:35:20.744Z"
   },
   {
    "id": "nq9bfy",
@@ -278,22 +294,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T14:05:22.181Z"
-  },
-  {
-   "id": "j0yp9j",
-   "titulo": "Receita Federal coloca Inteligência Artificial Generativa no ar para orientar cidadãos sobre compras internacionais em linguagem simples",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
-   "resumo": "Pioneira no atendimento público aduaneiro, a nova IA Compras Internacionais responde livremente a dúvidas, explica cenários e orienta passo a passo com base direta nas normas e manuais oficiais do órgão.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-02T13:35:22.817Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "1ik19u2",
