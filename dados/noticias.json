@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T11:05:19.281Z",
+ "atualizadoEm": "2026-12-02T11:35:19.506Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T11:05:19.281Z"
+   "ultimaVez": "2026-12-02T11:35:19.506Z"
   }
  ],
  "noticias": [
+  {
+   "id": "14rpvta",
+   "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema que causou prejuízo superior a R$ 1,2 bilhão",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
+   "resumo": "Operação Eh Spettro apura fraude tributária que envolveu 879 contribuintes de 347 municípios brasileiros.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-02T11:35:21.100Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-02T11:35:19.506Z"
+  },
   {
    "id": "1q1zngj",
    "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
@@ -2971,23 +2987,6 @@
    "semHora": true,
    "categorias": [
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-19T13:35:26.422Z"
-  },
-  {
-   "id": "15eqluc",
-   "titulo": "Classe contábil ganha novo canal para esclarecer dúvidas sobre a Reforma Tributária",
-   "link": "https://cfc.org.br/noticias/novo-canal-de-atendimento-orienta-profissionais-da-contabilidade-sobre-a-reforma-tributaria/",
-   "resumo": "O profissional da contabilidade passa a contar com um novo canal para encaminhar dúvidas sobre a reforma tributária e acompanhar os esclarecimentos relacionados à implementação das novas regras. O Conselho Federal de Contabilidade (CFC), em parceria com a Federação Nacional…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-19T13:10:23.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-19T13:35:26.422Z"
