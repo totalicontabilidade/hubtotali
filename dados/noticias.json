@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T16:35:19.993Z",
+ "atualizadoEm": "2026-12-02T17:05:19.592Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-02T16:35:19.993Z"
+   "quantas": 5,
+   "ultimaVez": "2026-12-02T17:05:19.592Z"
   }
  ],
  "noticias": [
@@ -200,6 +200,21 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T15:35:19.676Z"
+  },
+  {
+   "id": "nq9bfy",
+   "titulo": "'Povo vivendo mais é uma conquista civilizatória', afirma Wolney Queiroz",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/201co-povo-esta-vivendo-mais-mas-isso-nao-e-um-problema-e-uma-conquista-civilizatoria201d-afirma-wolney-queiroz-no-201cbom-dia-ministro201d",
+   "resumo": "Titular da Previdência Social abordou parceria entre ministério e TSE, que possibilitou a realização da prova de vida por mais de 22,4 milhões de pessoas, das quais 8 milhões têm mais de 70 anos",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-02T14:46:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T17:05:19.592Z"
   },
   {
    "id": "1opinxd",
@@ -2972,21 +2987,6 @@
    "categorias": [],
    "relevancia": 1,
    "vistaEm": "2026-11-20T13:35:19.519Z"
-  },
-  {
-   "id": "1qwu0fk",
-   "titulo": "CMN amplia controle sobre recolhimentos de tributos dos bancos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmn-amplia-controle-sobre-recolhimentos-de-tributos-dos-bancos",
-   "resumo": "O Conselho Monetário Nacional (CMN) aprovou uma nova regra para ampliar o acompanhamento das informações tributárias das instituições financeiras que operam no Brasil. A partir de 1º de janeiro de 2028, bancos e demais entidades autorizadas pelo Banco Central (BC) deverão…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-19T23:33:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-20T01:09:02.901Z"
   }
  ]
 }
