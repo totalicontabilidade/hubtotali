@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T07:49:51.898Z",
+ "atualizadoEm": "2026-12-02T10:05:25.066Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T07:49:51.898Z"
+   "ultimaVez": "2026-12-02T10:05:25.066Z"
   }
  ],
  "noticias": [
+  {
+   "id": "6az3kk",
+   "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
+   "link": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
+   "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T10:04:18.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T10:05:25.066Z"
+  },
   {
    "id": "1n9ziv4",
    "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
@@ -2967,22 +2984,6 @@
    "publicadoEm": "2026-11-19T06:04:32.000Z",
    "categorias": [],
    "relevancia": 2,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "vfbcok",
-   "titulo": "Reforma Tributária pelo Brasil promove debate sobre tecnologia e o papel do contador em São Luís",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-promove-debate-sobre-tecnologia-e-o-papel-do-contador-em-sao-luis/",
-   "resumo": "Seminário realizado na OAB/MA reuniu profissionais das áreas contábil, fiscal e jurídica para discutir os impactos da Reforma Tributária e as oportunidades para a profissão São Luís (MA) recebeu, nesta terça-feira (17), mais uma etapa do projeto Reforma Tributária pelo…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T05:24:12.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-11-19T10:05:20.731Z"
   }
  ]
