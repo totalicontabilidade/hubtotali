@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T18:35:26.484Z",
+ "atualizadoEm": "2026-12-02T19:05:22.412Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 5,
-   "ultimaVez": "2026-12-02T18:35:26.484Z"
+   "quantas": 6,
+   "ultimaVez": "2026-12-02T19:05:22.412Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ruh3j9",
+   "titulo": "INSS realiza atendimentos emergenciais na cidade de Tupanciretã",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-realiza-atendimentos-emergenciais-em-tupancireta-cidade-gaucha-atingida-por-tempestade",
+   "resumo": "Segurados do município estão sendo atendidos em um caminhão da Caixa Econômica Federal instalado na praça central do município",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-02T17:55:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T19:05:22.412Z"
+  },
   {
    "id": "1skyi5e",
    "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
@@ -2974,23 +2989,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-21T18:00:04.911Z"
-  },
-  {
-   "id": "1smfevf",
-   "titulo": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs",
-   "resumo": "Empresas de todo o Brasil poderão acessar o ambiente Piloto e conhecer as funcionalidades desenvolvidas para a Contribuição sobre Bens e Serviços (CBS).",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-20T14:35:19.278Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-20T14:35:17.731Z"
   }
  ]
 }
