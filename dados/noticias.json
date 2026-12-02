@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T20:05:21.336Z",
+ "atualizadoEm": "2026-12-02T20:35:19.660Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-02T20:05:21.336Z"
+   "ultimaVez": "2026-12-02T20:35:19.660Z"
   }
  ],
  "noticias": [
+  {
+   "id": "175b0c8",
+   "titulo": "Comissão aprova fim de adicional da CSLL ligado às regras globais de tributação",
+   "link": "https://www.camara.leg.br/noticias/1325115-comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao",
+   "resumo": "Proposta também amplia até 2030 o uso de créditos sobre lucros de controladas no exterior",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-02T20:20:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:35:19.660Z"
+  },
   {
    "id": "1d7p0vp",
    "titulo": "Simples: 30 anos de unificação tributária",
@@ -212,7 +228,7 @@
    "fonte": "govbr",
    "fonteNome": "Agência Gov (governo federal)",
    "sigla": "Gov",
-   "publicadoEm": "2026-12-02T18:42:00.000Z",
+   "publicadoEm": "2026-12-02T19:20:00.000Z",
    "categorias": [
     "trabalhista",
     "contabil",
@@ -235,6 +251,21 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T19:05:22.412Z"
+  },
+  {
+   "id": "3r523g",
+   "titulo": "Linguagem clara e uso responsável da inteligência artificial são desafios para a perícia contábil",
+   "link": "https://cfc.org.br/noticias/linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafios-para-a-pericia-contabil/",
+   "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF).…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T17:25:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "1skyi5e",
@@ -297,6 +328,24 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T15:35:19.676Z"
+  },
+  {
+   "id": "a9ldnj",
+   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-02T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T20:35:19.660Z"
   },
   {
    "id": "1s8snxc",
@@ -2945,53 +2994,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-23T10:35:21.152Z"
-  },
-  {
-   "id": "14gw5gb",
-   "titulo": "Sebrae abre inscrições para empreendedores negros",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/sebrae-abre-inscricoes-para-empreendedores-negros",
-   "resumo": "O Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) está com inscrições abertas para formar um grupo de empreendedores para atuar numa plataforma digital de negócios entre os mercados brasileiro e africano. A ideia é selecionar 100 empreendedores negros, que…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-23T10:00:00.000Z",
-   "categorias": [],
-   "relevancia": 1,
-   "vistaEm": "2026-11-23T10:35:21.152Z"
-  },
-  {
-   "id": "ufwv4z",
-   "titulo": "Reforma Tributária pelo Brasil reúne 200 profissionais em Natal",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-200-profissionais-em-natal/",
-   "resumo": "Edição no Rio Grande do Norte promoveu atualização sobre as mudanças no sistema tributário, planejamento para 2027 e impactos para empresas e profissionais da contabilidade Natal (RN) recebeu, no dia 13 de novembro, mais uma edição do projeto Reforma Tributária pelo Brasil,…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T05:38:04.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T10:05:18.483Z"
-  },
-  {
-   "id": "1tnq4c5",
-   "titulo": "Pleito atendido: profissionais da contabilidade já podem acessar o ambiente de teste da CBS",
-   "link": "https://fenacon.org.br/reforma-tributaria/pleito-atendido-profissionais-da-contabilidade-ja-podem-acessar-o-ambiente-de-teste-da-cbs/",
-   "resumo": "Contadores de todo o Brasil já podem acessar o Ambiente de Produção Restrita do Piloto da Contribuição sobre Bens e Serviços (CBS), desde que possuam procuração dos clientes. A medida dispensa a indicação por entidades representativas ou a solicitação prévia de participação.…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T05:16:11.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T10:05:18.483Z"
   }
  ]
 }
