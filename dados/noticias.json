@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T19:35:19.697Z",
+ "atualizadoEm": "2026-12-02T20:05:21.336Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,92 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-02T19:35:19.697Z"
+   "ultimaVez": "2026-12-02T20:05:21.336Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1d7p0vp",
+   "titulo": "Simples: 30 anos de unificação tributária",
+   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/simples-30-anos-de-unificacao-tributaria",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-02T19:59:01.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:05:21.336Z"
+  },
+  {
+   "id": "jmfefk",
+   "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-02T19:49:06.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:05:21.336Z"
+  },
+  {
+   "id": "dml4p7",
+   "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
+   "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A medida consta de…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-02T19:41:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:05:21.336Z"
+  },
+  {
+   "id": "1r58si1",
+   "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
+   "link": "https://cfc.org.br/noticias/painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao-cientifica-na-pericia-contabil/",
+   "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T19:40:30.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:05:21.336Z"
+  },
+  {
+   "id": "81oe5c",
+   "titulo": "Cinco mil mulheres vítimas de violência requerem Benefício de Afastamento Protetivo",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/segundo-wolney-queiroz-beneficio-de-afastamento-protetivo-contribui-para-enfrentar-a-violencia-contra-a-mulher",
+   "resumo": "Wolney Queiroz, da Previdência Social, faz balanço dos primeiros três meses do BAP-Lei Maria da Penha, estabelecido em lei no dia 9 de outubro. O benefício garante seis meses de afastamento remunerado a mulheres afastadas do trabalho, em decisão judicial, por violência",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-02T18:42:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T20:05:21.336Z"
+  },
   {
    "id": "ruh3j9",
    "titulo": "INSS realiza atendimentos emergenciais na cidade de Tupanciretã",
@@ -2910,85 +2992,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-23T10:05:18.483Z"
-  },
-  {
-   "id": "102oa99",
-   "titulo": "Empresários pedem mais tempo para adaptação à escala 5×2 com 42 horas semanais",
-   "link": "https://fenacon.org.br/noticias/empresarios-pedem-mais-tempo-para-adaptacao-a-escala-5x2-com-42-horas-semanais/",
-   "resumo": "O início da vigência da escala 5×2, assim como a carga de trabalho de 42 horas semanais, está previsto para 16 de dezembro próximo Empresários que participaram de seminário na Câmara dos Deputados sobre o fim da escala 6×1 disseram que, a princípio, não são contrários às…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T04:50:20.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-23T10:05:18.483Z"
-  },
-  {
-   "id": "vdvihx",
-   "titulo": "Senado aprova PLP nº 299/2026 e CNC mantém atuação para aperfeiçoar texto na Câmara",
-   "link": "https://fenacon.org.br/noticias/senado-aprova-plp-no-299-2026-e-cnc-mantem-atuacao-para-aperfeicoar-texto-na-camara/",
-   "resumo": "Entidade defendeu mudanças em dispositivos relacionados à compensação tributária e à redução de benefícios fiscais; proposta segue agora para análise dos deputados O Plenário do Senado Federal aprovou, em 18 de novembro, o Projeto de Lei Complementar (PLP) nº 299/2026, que…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T03:17:00.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T10:05:18.483Z"
-  },
-  {
-   "id": "nmu20l",
-   "titulo": "Governo do Brasil regulamenta jornada de trabalho na escala 5×2",
-   "link": "https://fenacon.org.br/noticias/governo-do-brasil-regulamenta-jornada-de-trabalho-na-escala-5x2/",
-   "resumo": "Decreto estabelece regras para a transição das jornadas, garante a manutenção dos salários e prevê normas complementares do MTE O governo anunciou, nesta quinta-feira (19), a publicação do decreto que regulamenta a Emenda Constitucional nº 141/2026, responsável por instituir…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T03:16:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T10:05:18.483Z"
-  },
-  {
-   "id": "1ush6ap",
-   "titulo": "Nota orientativa simplifica recolhimento do FGTS sobre o 13º salário nas rescisões",
-   "link": "https://fenacon.org.br/noticias/nota-orientativa-simplifica-recolhimento-do-fgts-sobre-o-13o-salario-nas-rescisoes/",
-   "resumo": "A Nota Orientativa FGTS Digital nº 13/2026 substitui a orientação anterior e dispensa ajustes na folha anual do eSocial para antecipação do vencimento do FGTS A Secretaria de Inspeção do Trabalho publicou a Nota Orientativa FGTS Digital nº 13/2026, que substitui e revoga…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T03:07:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T10:05:18.483Z"
-  },
-  {
-   "id": "1g3y381",
-   "titulo": "Programa Semana Gov destaca o início da escala 5x2 e a devolução de impostos",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/programa-semana-gov-destaca-o-inicio-da-escala-5x2-e-a-devolucao-de-impostos",
-   "resumo": "Programa do Canal Gov/EBC traz o resumo das principais ações do Governo do Brasil. Além do fim da escala 6X1, edição fala do cashback, mecanismo de devolução de impostos que começará a vigorar no ano que vem com a Reforma Tributária",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-21T12:15:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-21T18:00:04.911Z"
   }
  ]
 }
