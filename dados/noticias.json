@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T10:05:25.066Z",
+ "atualizadoEm": "2026-12-02T10:35:20.570Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T10:05:25.066Z"
+   "ultimaVez": "2026-12-02T10:35:20.570Z"
   }
  ],
  "noticias": [
+  {
+   "id": "hg0ogb",
+   "titulo": "Receita Federal realiza primeira grande apreensão na nova Aduana da Ponte Tancredo Neves, com mercadorias avaliadas em R$ 1 milhão",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-primeira-grande-apreensao-na-nova-aduana-da-ponte-tancredo-neves-com-mercadorias-avaliadas-em-r-1-milhao",
+   "resumo": "Fiscalização em ônibus argentino, menos de 24 horas após a inauguração da estrutura, identificou cigarros eletrônicos, cosméticos, cabelo humano e sucatas",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-02T10:35:21.982Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-02T10:35:20.570Z"
+  },
   {
    "id": "6az3kk",
    "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
@@ -155,6 +171,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-02T10:05:25.066Z"
+  },
+  {
+   "id": "1h7di4s",
+   "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
+   "resumo": "A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-02T10:02:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "1n9ziv4",
@@ -2956,35 +2988,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T11:35:20.188Z"
-  },
-  {
-   "id": "p42bci",
-   "titulo": "Senado pede explicações a TCU sobre alíquota de 11,3% da CBS",
-   "link": "https://fenacon.org.br/reforma-tributaria/senado-pede-explicacoes-a-tcu-sobre-aliquota-de-113-da-cbs/",
-   "resumo": "CAE quer obter cálculos; especialistas defendem percentual menor Após dois dias de audiência pública, a Comissão de Assuntos Econômicos (CAE) do Senado aprovou nesta quarta-feira (18) um requerimento para pedir explicações ao Tribunal de Contas da União (TCU) sobre a alíquota…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T06:14:10.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "13d4nn5",
-   "titulo": "Fenacon participa de reunião da Diretoria da CNC com pautas estratégicas para o setor produtivo",
-   "link": "https://fenacon.org.br/noticias/fenacon-participa-de-reuniao-da-diretoria-da-cnc-com-pautas-estrategicas-para-o-setor-produtivo/",
-   "resumo": "Encontro em Brasília reuniu lideranças empresariais e parlamentares para debater o ambiente de negócios, a agenda legislativa, a qualificação profissional e iniciativas de interesse do setor O presidente da Fenacon, Reynaldo Lima Jr., participou, nesta quarta-feira (18), da…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T06:04:32.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
   }
  ]
 }
