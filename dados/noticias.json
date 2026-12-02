@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-01T22:05:20.890Z",
+ "atualizadoEm": "2026-12-02T07:49:51.898Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,72 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-01T22:05:20.890Z"
+   "ultimaVez": "2026-12-02T07:49:51.898Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1n9ziv4",
+   "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
+   "link": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
+   "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio A tributação deixou de ser vista apenas como uma obrigação…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-02T05:25:37.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T07:49:51.898Z"
+  },
+  {
+   "id": "1lftvdo",
+   "titulo": "CNC: às vésperas do fim da escala 6×1 e da reforma tributária, confiança do comércio recua ao menor nível desde 2021",
+   "link": "https://fenacon.org.br/noticias/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
+   "resumo": "Icec caiu 0,9% em novembro e atingiu 95,7 pontos; concorrência desleal das importações diretas, redução da jornada semanal e indefinições das novas alíquotas aumentam receio no setor Pressionado pela iminência de mudanças estruturais nos custos operacionais e tributários, o…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-02T03:02:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T07:49:51.898Z"
+  },
+  {
+   "id": "xomi8a",
+   "titulo": "A eutanásia estatal do lucro presumido",
+   "link": "https://fenacon.org.br/noticias/a-eutanasia-estatal-do-lucro-presumido/",
+   "resumo": "Aos poucos, o governo mina as empresas desse regime com aumentos de carga tributária. Segundo advogados tributaristas, a intenção é esvaziá-lo, direcionando as companhias para a única opção restante, o lucro real, que é mais complexo. A situação deve provocar uma onda de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-02T03:01:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T07:49:51.898Z"
+  },
+  {
+   "id": "hl3bbl",
+   "titulo": "Agenda tributária de dezembro de 2026: confira os prazos e obrigações fiscais",
+   "link": "https://fenacon.org.br/noticias/agenda-tributaria-de-dezembro-de-2026-confira-os-prazos-e-obrigacoes-fiscais/",
+   "resumo": "Consulte as entregas para o mês de dezembro e fique em dia com as obrigações junto ao Fisco",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-02T00:54:01.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T07:49:51.898Z"
+  },
   {
    "id": "1wynpne",
    "titulo": "Fenacon destaca parceria com a Conecta LIR e segurança jurídica em evento sobre destinação de Imposto de Renda e reciclagem",
@@ -2919,71 +2981,6 @@
    "categorias": [
     "reforma",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "u86t8v",
-   "titulo": "Seminário reúne profissionais da contabilidade no Vale do Taquari (RS)",
-   "link": "https://fenacon.org.br/noticias/seminario-reune-profissionais-da-contabilidade-no-vale-do-taquari-rs/",
-   "resumo": "Evento contou com cinco palestras de especialistas sobre os impactos, desafios e oportunidades do novo sistema tributário para profissionais, escritórios e empresas Na última quinta-feira (12), a região foi palco de mais uma edição do projeto, reunindo profissionais da…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T05:00:16.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "vno32w",
-   "titulo": "Palmas reúne 150 especialistas e empresários para debater os impactos da Reforma",
-   "link": "https://fenacon.org.br/noticias/palmas-reune-150-especialistas-e-empresarios-para-debater-os-impactos-da-reforma/",
-   "resumo": "Seminário Reforma Tributária pelo Brasil abordou o novo papel da contabilidade, os reflexos tributários no mercado imobiliário, mudanças na Nota Fiscal e os impactos práticos para as empresas, com debate técnico para esclarecimento de dúvidas Em Tocantins também teve Reforma…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T04:52:53.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil",
-    "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "8fk25i",
-   "titulo": "Senado completa votação, e ajuste fiscal segue para a Câmara",
-   "link": "https://fenacon.org.br/noticias/senado-completa-votacao-e-ajuste-fiscal-segue-para-a-camara/",
-   "resumo": "O Senado completou, nesta quarta-feira (18), a votação do projeto do ajuste fiscal (PLP 299/2026). O texto principal já havia sido aprovado na última quinta-feira (12). A matéria, aprovada em turno suplementar com 69 votos a favor e dois contrários, segue agora para a análise…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T03:36:00.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T10:05:20.731Z"
-  },
-  {
-   "id": "bil4fi",
-   "titulo": "Projeto prevê parcelamento de dívidas e perdão de débitos para entidades sem fins lucrativos",
-   "link": "https://fenacon.org.br/noticias/projeto-preve-parcelamento-de-dividas-e-perdao-de-debitos-para-entidades-sem-fins-lucrativos/",
-   "resumo": "Proposta prevê descontos de até 100% em juros e multas e parcelamento em até 240 meses O Projeto de Lei 3088/26 cria o Programa Nacional de Regularização e Fortalecimento das Entidades do Terceiro Setor, chamado Refis Social do Terceiro Setor. A proposta prevê descontos de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-19T03:28:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-19T10:05:20.731Z"
