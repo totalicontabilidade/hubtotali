@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T10:35:20.570Z",
+ "atualizadoEm": "2026-12-02T11:05:19.281Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,28 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T10:35:20.570Z"
+   "ultimaVez": "2026-12-02T11:05:19.281Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1q1zngj",
+   "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-02T11:05:21.212Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-02T11:05:19.281Z"
+  },
   {
    "id": "hg0ogb",
    "titulo": "Receita Federal realiza primeira grande apreensão na nova Aduana da Ponte Tancredo Neves, com mercadorias avaliadas em R$ 1 milhão",
@@ -2973,21 +2991,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-19T13:35:26.422Z"
-  },
-  {
-   "id": "ud341u",
-   "titulo": "Operação Foco Fiscal da Sefaz recupera quase R$ 400 mil para os cofres de Sergipe",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2883",
-   "resumo": "Title: Operação Foco Fiscal da Sefaz recupera quase R$ 400 mil para os cofres de Sergipe Publicacao: 19/11/2026 08:30 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/19-11-2026/1.jpg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-11-19T11:35:04.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T11:35:20.188Z"
   }
  ]
 }
