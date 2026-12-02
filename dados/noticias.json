@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T15:05:20.904Z",
+ "atualizadoEm": "2026-12-02T15:35:19.676Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-02T15:05:20.904Z"
+   "ultimaVez": "2026-12-02T15:35:19.676Z"
   }
  ],
  "noticias": [
+  {
+   "id": "hx66oz",
+   "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-02T15:06:07.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T15:35:19.676Z"
+  },
   {
    "id": "1opinxd",
    "titulo": "Manipulação de provas por inteligência artificial acende alerta para peritos contábeis",
@@ -2972,23 +2988,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T17:05:28.585Z"
-  },
-  {
-   "id": "1x6pnc6",
-   "titulo": "Especialistas debatem perspectivas para 2027 em etapa da Reforma Tributária pelo Brasil no Rio Grande do Sul",
-   "link": "https://cfc.org.br/noticias/especialistas-debatem-perspectivas-para-2027-em-etapa-da-reforma-tributaria-pelo-brasil-no-rio-grande-do-sul/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) deu continuidade nesta semana ao programa Reforma Tributária pelo Brasil promovendo mais uma edição da iniciativa, desta vez em Porto Alegre. Em parceria com a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-19T20:07:38.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-19T20:35:17.113Z"
   }
  ]
 }
