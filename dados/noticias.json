@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T13:35:20.261Z",
+ "atualizadoEm": "2026-12-02T14:05:22.181Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,42 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-02T13:35:20.261Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-02T14:05:22.181Z"
   }
  ],
  "noticias": [
+  {
+   "id": "107znum",
+   "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
+   "link": "https://cfc.org.br/noticias/cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-seguranca-juridica-em-conferencia-nacional/",
+   "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T13:58:34.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T14:05:22.181Z"
+  },
+  {
+   "id": "1d6lqni",
+   "titulo": "Fila de espera do INSS continua zerada, afirma ministro",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro",
+   "resumo": "Titular da Previdência Social, Wolney Queiroz, ressaltou que perícias médicas, atendimentos e pedidos de aposentadoria estão dentro do prazo legal de 45 dias desde agosto",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-02T13:40:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T14:05:22.181Z"
+  },
   {
    "id": "j0yp9j",
    "titulo": "Receita Federal coloca Inteligência Artificial Generativa no ar para orientar cidadãos sobre compras internacionais em linguagem simples",
@@ -154,6 +185,21 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-02T13:35:20.261Z"
+  },
+  {
+   "id": "1ik19u2",
+   "titulo": "02.12.2026 (Brasília - DF) Programa Bom dia, Ministro recebe Wolney Queiroz, ministro da Previdência Social",
+   "link": "https://agenciagov.ebc.com.br/distribuicao/atividades-do-governo/261202095735_02-12-26-distribuicao-bdm-wolney-queiroz-inss",
+   "resumo": "",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-02T13:24:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T14:05:22.181Z"
   },
   {
    "id": "14rpvta",
@@ -2941,53 +2987,6 @@
     "trabalhista"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-11-19T20:05:18.715Z"
-  },
-  {
-   "id": "ud341v",
-   "titulo": "Governo do Estado publica decreto do 'Regulariza Sergipe' com descontos de até 95% em juros e multas para ICMS, IPVA e ITCMD",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2884",
-   "resumo": "Title: Governo do Estado publica decreto do 'Regulariza Sergipe' com descontos de até 95% em juros e multas para ICMS, IPVA e ITCMD Publicacao: 19/11/2026 13:20 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/19-11-2026/2.jpeg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-11-19T16:21:08.000Z",
-   "categorias": [
-    "legislacao",
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T16:35:22.980Z"
-  },
-  {
-   "id": "1l8roeh",
-   "titulo": "Internet e capacitação digital abre mercado para mulheres empreendedoras",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/internet-abre-mercado-para-mulheres-empreendedoras-e-impulsiona-negocios-ate-em-comunidades-ribeirinhas",
-   "resumo": "No Dia Mundial do Empreendedorismo Feminino, mulheres paraenses e pernambucanas mostram como programas do Ministério das Comunicações levaram conectividade e capacitação digital para ampliar vendas, conquistar clientes e gerar renda",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-19T15:16:00.000Z",
-   "categorias": [],
-   "relevancia": 1,
-   "vistaEm": "2026-11-19T16:05:18.925Z"
-  },
-  {
-   "id": "1rvqi6x",
-   "titulo": "Receita Federal, CGIBS e CFC vão orientar mais de 25 mil profissionais da contabilidade sobre destaque de CBS/IBS em documentos fiscais",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais",
-   "resumo": "Profissionais de contabilidade têm papel relevante na promoção da conformidade tributária.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-19T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-11-19T20:05:18.715Z"
   }
  ]
