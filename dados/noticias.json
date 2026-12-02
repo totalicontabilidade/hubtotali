@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T13:05:19.485Z",
+ "atualizadoEm": "2026-12-02T13:35:20.261Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-02T13:05:19.485Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-02T13:35:20.261Z"
   }
  ],
  "noticias": [
+  {
+   "id": "j0yp9j",
+   "titulo": "Receita Federal coloca Inteligência Artificial Generativa no ar para orientar cidadãos sobre compras internacionais em linguagem simples",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-coloca-inteligencia-artificial-generativa-no-ar-para-orientar-cidadaos-sobre-compras-internacionais-em-linguagem-simples",
+   "resumo": "Pioneira no atendimento público aduaneiro, a nova IA Compras Internacionais responde livremente a dúvidas, explica cenários e orienta passo a passo com base direta nas normas e manuais oficiais do órgão.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-02T13:35:22.817Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-02T13:35:20.261Z"
+  },
   {
    "id": "14rpvta",
    "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema que causou prejuízo superior a R$ 1,2 bilhão",
@@ -154,6 +170,21 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-02T11:35:19.506Z"
+  },
+  {
+   "id": "1kf7fj6",
+   "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
+   "resumo": "Em entrevista ao vivo nesta quarta-feira (2/12), a partir das 8h, o titular da Previdência Social também comenta o fluxo de atendimento e o novo benefício do INSS destinado a mulheres em situação de violência",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-02T11:15:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "idbm51",
@@ -345,21 +376,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-01T19:05:19.236Z"
-  },
-  {
-   "id": "1kf7fj6",
-   "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
-   "resumo": "Em entrevista ao vivo nesta quarta-feira (2/12), a partir das 8h, o titular da Previdência Social também comenta o fluxo de atendimento e o novo benefício do INSS destinado a mulheres em situação de violência",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-01T16:46:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-01T18:05:19.871Z"
   },
   {
    "id": "1hc84sa",
@@ -2970,22 +2986,6 @@
     "reforma",
     "tributos",
     "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-19T20:05:18.715Z"
-  },
-  {
-   "id": "19z7y3p",
-   "titulo": "Atuação integrada da Alfândega de Viracopos garante entrega de insumos essenciais ao tratamento de idosa",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/atuacao-integrada-da-alfandega-de-viracopos-garante-entrega-de-insumos-essenciais-ao-tratamento-de-idosa",
-   "resumo": "Atuação integrada das equipes permitiu a liberação de remessa internacional com seringas destinadas ao tratamento de uma idosa diabética.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-19T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-19T20:05:18.715Z"
