@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T15:35:19.676Z",
+ "atualizadoEm": "2026-12-02T16:05:21.776Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-02T15:35:19.676Z"
+   "ultimaVez": "2026-12-02T16:05:21.776Z"
   }
  ],
  "noticias": [
+  {
+   "id": "12zt3pl",
+   "titulo": "CFC publica nova norma sobre ativos mantidos para venda e operações descontinuadas no setor público",
+   "link": "https://cfc.org.br/noticias/cfc-publica-nova-norma-sobre-ativos-mantidos-para-venda-e-operacoes-descontinuadas-no-setor-publico/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou a Norma Brasileira de Contabilidade Técnica Aplicada ao Setor Público (NBC TSP) 36 – Ativo Não Circulante Mantido para Venda e Operação Descontinuada. O normativo foi divulgado no Diário Oficial da União (DOU) de 27 de…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T15:41:16.000Z",
+   "categorias": [
+    "contabil",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T16:05:21.776Z"
+  },
+  {
+   "id": "qtouut",
+   "titulo": "Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
+   "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que os serviços prestados pelo Instituto Nacional do Seguro Social (INSS) devem continuar passando por ajustes para melhoraria da eficiência do sistema. Ele lembrou, no entanto, que o presidente…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-02T15:38:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T16:05:21.776Z"
+  },
   {
    "id": "hx66oz",
    "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
@@ -2956,38 +2987,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T11:35:18.280Z"
-  },
-  {
-   "id": "mc1ivj",
-   "titulo": "Comissão aprova fim de carência para salário-maternidade de três categorias",
-   "link": "https://www.camara.leg.br/noticias/1321151-comissao-aprova-fim-de-carencia-para-salario-maternidade-de-tres-categorias",
-   "resumo": "O projeto continua em análise na Câmara dos Deputados",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-19T21:23:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T21:35:19.810Z"
-  },
-  {
-   "id": "ja3s",
-   "titulo": "'Estamos humanizando o mundo do trabalho', diz Lula ao regulamentar o fim da escala 6x1",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/estamos-humanizanso-o-mundo-do-trabalho-diz-lula-ao-regulamentar-o-fim-da-escala-6x1",
-   "resumo": "Medida regulamenta a Emenda Constitucional nº 141/2026, estabelece duas folgas semanais sem redução salarial e prevê jornada máxima de 40 horas semanais a partir de dezembro de 2027",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-19T21:00:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T17:05:28.585Z"
   }
  ]
 }
