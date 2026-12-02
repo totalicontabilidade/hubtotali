@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T16:05:21.776Z",
+ "atualizadoEm": "2026-12-02T16:35:19.993Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-02T16:05:21.776Z"
+   "ultimaVez": "2026-12-02T16:35:19.993Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1skyi5e",
+   "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master",
+   "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que o governo federal alertou gestores de regimes próprios de previdência de estados e municípios sobre os riscos de investimentos no Banco Master. Segundo ele, a maior parte dos fundos seguiu a…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-02T16:09:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T16:35:19.993Z"
+  },
   {
    "id": "12zt3pl",
    "titulo": "CFC publica nova norma sobre ativos mantidos para venda e operações descontinuadas no setor público",
@@ -2972,21 +2987,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-20T01:09:02.901Z"
-  },
-  {
-   "id": "jr1pqj",
-   "titulo": "Plataforma Crescimento Sustentável facilita a elaboração de relatórios de sustentabilidade para pequenos negócios",
-   "link": "https://cfc.org.br/noticias/plataforma-crescimento-sustentavel-facilita-a-elaboracao-de-relatorios-de-sustentabilidade-para-pequenos-negocios/",
-   "resumo": "Os profissionais da contabilidade contam com uma ferramenta tecnológica para auxiliar micro, pequenas e médias empresas na organização e na divulgação de informações de sustentabilidade. A Plataforma Crescimento Sustentável, iniciativa do Sebrae Nacional, desenvolvida em…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-19T22:09:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T11:35:18.280Z"
   }
  ]
 }
