@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T17:05:21.691Z",
+ "atualizadoEm": "2026-12-03T17:35:27.332Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T17:05:21.691Z"
+   "ultimaVez": "2026-12-03T17:35:27.332Z"
   }
  ],
  "noticias": [
+  {
+   "id": "cilhup",
+   "titulo": "Palestra magna aborda rigor técnico e responsabilidade na elaboração do laudo pericial contábil",
+   "link": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/",
+   "resumo": "A qualidade do laudo pericial contábil e sua contribuição para as decisões judiciais foram o tema da palestra magna “Laudo pericial contábil: qualidade da prova e contribuição para a justiça”, realizada nesta quinta-feira (3), durante a 1ª Conferência Nacional de Perícia…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-03T17:09:47.000Z",
+   "categorias": [
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-03T17:35:27.332Z"
+  },
   {
    "id": "1h0mge",
    "titulo": "Câmara analisa incentivos à Copa do Mundo Feminina de Futebol; acompanhe",
@@ -2974,21 +2990,6 @@
     "tributos",
     "trabalhista",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T10:05:21.598Z"
-  },
-  {
-   "id": "1c9s9cy",
-   "titulo": "FGTS Digital: atualizadas regras para recolhimento em processos trabalhistas",
-   "link": "https://fenacon.org.br/noticias/fgts-digital-atualizadas-regras-para-recolhimento-em-processos-trabalhistas/",
-   "resumo": "Valores reconhecidos em decisões judiciais e acordos devem ser depositados na conta vinculada do trabalhador O Ministério do Trabalho e Emprego, por meio da Secretaria de Inspeção do Trabalho (SIT), publicou, no dia 16 de novembro, a Nota Orientativa nº 12/2026, com…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T03:09:00.000Z",
-   "categorias": [
-    "trabalhista"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-24T10:05:21.598Z"
