@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T13:05:27.867Z",
+ "atualizadoEm": "2026-12-03T13:35:24.987Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,43 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-03T13:05:27.867Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-03T13:35:24.987Z"
   }
  ],
  "noticias": [
+  {
+   "id": "14a5ag5",
+   "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs",
+   "resumo": "Medida oferece mais segurança na adaptação das sociedades cooperativas às novas regras da Reforma Tributária do Consumo e valerá para o ano-calendário de 2027.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-03T13:35:26.663Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T13:35:24.987Z"
+  },
+  {
+   "id": "duo2yx",
+   "titulo": "BPC garante proteção social e renda a pessoas com deficiência",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/bpc-garante-protecao-social-e-renda-a-pessoas-com-deficiencia",
+   "resumo": "Benefício pago pelo INSS assegura um salário mínimo por mês a pessoas com deficiência em situação de vulnerabilidade que atendam aos critérios legais",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-03T12:37:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T13:35:24.987Z"
+  },
   {
    "id": "2l40i9",
    "titulo": "Contabilidade ganha destaque no mercado e abre caminho para carreiras com salários de até R$ 93,5 mil em 2027",
@@ -2962,39 +2994,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-11-24T02:31:32.475Z"
-  },
-  {
-   "id": "19d5ap2",
-   "titulo": "Jornada 5x2: veja como ficam regras de salário, folgas e horas extras",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/jornada-5x2-veja-como-ficam-regras-de-salario-folgas-e-horas-extras",
-   "resumo": "O ministério do Trabalho publicou, nesta segunda-feira (23), uma portaria com regras complementares ao decreto assinado na última quinta-feira (19), que regulamentou a jornada de trabalho 5x2, com cinco dias de trabalho e dois de descanso , a partir de 16 de dezembro. Entenda…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-23T23:40:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T02:31:32.475Z"
-  },
-  {
-   "id": "1y35moi",
-   "titulo": "Fenacon e CFC disponibilizam canal para esclarecer dúvidas sobre a Reforma Tributária",
-   "link": "https://fenacon.org.br/noticias/fenacon-e-cfc-disponibilizam-canal-para-esclarecer-duvidas-sobre-a-reforma-tributaria/",
-   "resumo": "Iniciativa conjunta com a Receita Federal e o Sebrae fortalece o diálogo com os profissionais da contabilidade e busca oferecer mais segurança durante a transição para o novo sistema tributário Os profissionais da contabilidade passam a contar com um novo canal de atendimento…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-23T21:07:56.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T21:35:19.040Z"
   }
  ]
 }
