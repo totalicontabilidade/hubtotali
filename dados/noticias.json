@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T15:05:22.380Z",
+ "atualizadoEm": "2026-12-03T15:35:22.269Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "camara",
@@ -108,16 +108,16 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-03T14:35:21.694Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T15:05:22.380Z"
+   "ultimaVez": "2026-12-03T15:35:22.269Z"
   }
  ],
  "noticias": [
+  {
+   "id": "fjyveq",
+   "titulo": "Inovação tecnológica e valorização dos honorários periciais pautam debate na Conferência Nacional de Perícia Contábil",
+   "link": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
+   "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-03T15:09:10.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T15:35:22.269Z"
+  },
+  {
+   "id": "1kel9y1",
+   "titulo": "CNPC: Perícia contábil amplia atuação na Justiça e exige conhecimento técnico, investigação e atualização profissional",
+   "link": "https://cfc.org.br/noticias/cnpc-pericia-contabil-amplia-atuacao-na-justica-e-exige-conhecimento-tecnico-investigacao-e-atualizacao-profissional/",
+   "resumo": "A perícia contábil vai muito além da elaboração de cálculos. A atividade exige investigação, domínio de métodos científicos, análise de provas e capacidade de transformar informações complexas em elementos que subsidiem decisões judiciais. Esses desafios estiveram no centro…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-03T14:55:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T15:35:22.269Z"
+  },
   {
    "id": "14a5ag5",
    "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
@@ -2961,38 +2992,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-11-24T02:31:32.475Z"
-  },
-  {
-   "id": "pufjs6",
-   "titulo": "Presidente da Fenacon participa do 8º Congresso de Direito Tributário do Codecon",
-   "link": "https://fenacon.org.br/noticias/presidente-da-fenacon-participa-do-8o-congresso-de-direito-tributario-do-codecon/",
-   "resumo": "Reynaldo Lima Jr. estará entre os especialistas que debaterão os rumos e desafios do cenário tributário atual, em evento realizado em 25 de novembro, na sede da FecomercioSP, em São Paulo. O presidente da Fenacon, Reynaldo Lima Jr., participará do 8º Congresso de Direito…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T01:52:52.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T02:31:32.475Z"
-  },
-  {
-   "id": "1fm77wc",
-   "titulo": "Reforma Tributária pelo Brasil promove debate e capacitação em Teresina",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-promove-debate-e-capacitacao-em-teresina/",
-   "resumo": "Seminário reuniu profissionais da contabilidade e especialistas para discutir os impactos, desafios e oportunidades do novo sistema tributário para empresas e escritórios contábeis Teresina (PI) recebeu, na quarta-feira (18), mais uma edição do seminário Reforma Tributária…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T00:57:38.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 1,
    "vistaEm": "2026-11-24T02:31:32.475Z"
   }
  ]
