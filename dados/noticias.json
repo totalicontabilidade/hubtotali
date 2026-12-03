@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T15:35:22.269Z",
+ "atualizadoEm": "2026-12-03T16:35:47.289Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-03T15:35:22.269Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-03T16:35:47.289Z"
   }
  ],
  "noticias": [
@@ -154,6 +154,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T15:35:22.269Z"
+  },
+  {
+   "id": "loe32",
+   "titulo": "Governo é cliente de MEI: Contrata+Brasil supera R$ 100 milhões em contratações",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/o-governo-tambem-e-cliente-do-pequeno-negocio-contrata-brasil-supera-r-100-milhoes-em-contratacoes",
+   "resumo": "Com 45 mil fornecedores cadastrados, plataforma criada pelo Ministério da Gestão e da Inovação amplia o acesso de microempreendedores e agricultores familiares às compras públicas e passa a utilizar inteligência artificial para facilitar o cadastro de MEIs pelo WhatsApp",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-03T15:03:00.000Z",
+   "categorias": [
+    "simples",
+    "empresas"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "1kel9y1",
@@ -2977,22 +2993,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-24T10:05:21.598Z"
-  },
-  {
-   "id": "jrpaie",
-   "titulo": "Às vésperas da reforma tributária, escritórios contábeis têm apagão de mão de obra",
-   "link": "https://fenacon.org.br/reforma-tributaria/as-vesperas-da-reforma-tributaria-escritorios-contabeis-tem-apagao-de-mao-de-obra/",
-   "resumo": "A coluna Painel S.A., da Folha de S.Paulo, repercutiu a Sondagem de RH Contábil, realizada pela Omie em parceria com o Sescon-SP. O levantamento aponta que 87% dos escritórios contábeis paulistas enfrentam dificuldades para contratar, em meio às demandas da reforma…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T02:31:01.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T02:31:32.475Z"
   }
  ]
 }
