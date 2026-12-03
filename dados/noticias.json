@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T20:35:26.775Z",
+ "atualizadoEm": "2026-12-03T21:05:20.183Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T20:35:26.775Z"
+   "ultimaVez": "2026-12-03T21:05:20.183Z"
   }
  ],
  "noticias": [
@@ -283,6 +283,23 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T20:05:19.592Z"
+  },
+  {
+   "id": "1co9vfb",
+   "titulo": "Receita Disponibiliza módulo de Receitas Anteriores do PGDAS-D",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d",
+   "resumo": "Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-03T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T21:05:20.183Z"
   },
   {
    "id": "1kel9y1",
@@ -2977,19 +2994,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T19:05:18.092Z"
-  },
-  {
-   "id": "2gn26z",
-   "titulo": "Presidente da Fenacon, Reynaldo Lima Jr., toma posse na nova diretoria da CNC para o mandato 2026–2030",
-   "link": "https://fenacon.org.br/noticias/presidente-da-fenacon-reynaldo-lima-jr-toma-posse-na-nova-diretoria-da-cnc-para-o-mandato-2026-2030/",
-   "resumo": "Solenidade marcou o início de uma nova gestão da Confederação, sob a presidência de José Roberto Tadros, e reforçou a representatividade do setor de serviços contábeis no cenário nacional O presidente da Federação Nacional das Empresas de Serviços Contábeis e das Empresas de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T06:03:56.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T20:35:17.663Z"
   }
  ]
 }
