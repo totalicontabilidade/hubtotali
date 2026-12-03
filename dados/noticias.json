@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T19:05:19.638Z",
+ "atualizadoEm": "2026-12-03T20:05:19.592Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T19:05:19.638Z"
+   "ultimaVez": "2026-12-03T20:05:19.592Z"
   }
  ],
  "noticias": [
@@ -249,6 +249,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-03T16:35:47.289Z"
+  },
+  {
+   "id": "dhcgie",
+   "titulo": "Módulo de Receitas Anteriores do PGDAS-D entra em produção",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
+   "resumo": "Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-03T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T20:05:19.592Z"
   },
   {
    "id": "1kel9y1",
@@ -2970,24 +2987,6 @@
     "legislacao"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-11-24T10:05:21.598Z"
-  },
-  {
-   "id": "rszsch",
-   "titulo": "Receita amplia participação em piloto da CBS para todas as empresas",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-amplia-participacao-em-piloto-da-cbs-para-todas-as-empresas/",
-   "resumo": "Portaria abre acesso a ambiente de testes da Reforma Tributária Qualquer empresa inscrita no Cadastro Nacional da Pessoa Jurídica (CNPJ) poderá participar do ambiente de testes do piloto da Reforma Tributária referente à Contribuição sobre Bens e Serviços (CBS). De acordo com…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T05:10:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "empresas",
-    "legislacao"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-11-24T10:05:21.598Z"
   }
  ]
