@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T16:35:47.289Z",
+ "atualizadoEm": "2026-12-03T17:05:21.691Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-03T16:35:47.289Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-03T17:05:21.691Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1h0mge",
+   "titulo": "Câmara analisa incentivos à Copa do Mundo Feminina de Futebol; acompanhe",
+   "link": "https://www.camara.leg.br/noticias/1325649-camara-analisa-incentivos-a-copa-do-mundo-feminina-de-futebol-acompanhe",
+   "resumo": "Thiago Cristino / Câmara dos Deputados Sessão deliberativa no Plenário da Câmara A Câmara dos Deputados iniciou a Ordem do Dia e analisa agora o Projeto de Lei 5742/26, do Poder Executivo, que concede isenções tributárias a bens, mercadorias, bens duráveis e serviços…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-03T16:49:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T17:05:21.691Z"
+  },
   {
    "id": "fjyveq",
    "titulo": "Inovação tecnológica e valorização dos honorários periciais pautam debate na Conferência Nacional de Perícia Contábil",
@@ -173,7 +189,7 @@
   },
   {
    "id": "1kel9y1",
-   "titulo": "CNPC: Perícia contábil amplia atuação na Justiça e exige conhecimento técnico, investigação e atualização profissional",
+   "titulo": "Perícia contábil amplia atuação na Justiça e exige conhecimento técnico, investigação e atualização profissional",
    "link": "https://cfc.org.br/noticias/cnpc-pericia-contabil-amplia-atuacao-na-justica-e-exige-conhecimento-tecnico-investigacao-e-atualizacao-profissional/",
    "resumo": "A perícia contábil vai muito além da elaboração de cálculos. A atividade exige investigação, domínio de métodos científicos, análise de provas e capacidade de transformar informações complexas em elementos que subsidiem decisões judiciais. Esses desafios estiveram no centro…",
    "fonte": "cfc",
@@ -2973,23 +2989,6 @@
    "publicadoEm": "2026-11-24T03:09:00.000Z",
    "categorias": [
     "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T10:05:21.598Z"
-  },
-  {
-   "id": "1ct535a",
-   "titulo": "Reforma Tributária e Simples Nacional: saiba quais as novidades o empreendedor terá ao gerar a guia de novembro",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-e-simples-nacional-saiba-quais-as-novidades-o-empreendedor-tera-ao-gerar-a-guia-de-novembro/",
-   "resumo": "Alterações têm o objetivo de garantir cálculos corretos dos tributos. As informações serão utilizadas para definir as alíquotas a partir de janeiro de 2027 As microempresas (ME) e as empresas de pequeno porte (EPP) que estão no Simples Nacional e que forem apurar os tributos…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T03:00:00.000Z",
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-24T10:05:21.598Z"
