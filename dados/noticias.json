@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T11:35:21.121Z",
+ "atualizadoEm": "2026-12-03T12:28:12.048Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T11:35:21.121Z"
+   "ultimaVez": "2026-12-03T12:28:12.048Z"
   }
  ],
  "noticias": [
+  {
+   "id": "2l40i9",
+   "titulo": "Contabilidade ganha destaque no mercado e abre caminho para carreiras com salários de até R$ 93,5 mil em 2027",
+   "link": "https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/",
+   "resumo": "Levantamento aponta diretor financeiro entre os cargos mais bem remunerados do país; tecnologia, qualificação e visão estratégica ampliam oportunidades para profissionais da área A contabilidade está entre as áreas profissionais de destaque para 2027. De acordo com o Guia…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-03T12:20:58.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T12:28:12.048Z"
+  },
   {
    "id": "1my3ewr",
    "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
@@ -2979,22 +2995,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-23T21:35:19.040Z"
-  },
-  {
-   "id": "1p24zfd",
-   "titulo": "Comissão aprova proposta que equipara enteado a filho em plano de saúde e na Previdência Social",
-   "link": "https://www.camara.leg.br/noticias/1321955-comissao-aprova-proposta-que-equipara-enteado-a-filho-em-plano-de-saude-e-na-previdencia-social",
-   "resumo": "Texto segue em análise na Câmara dos Deputados",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-23T20:41:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T21:05:19.742Z"
   }
  ]
 }
