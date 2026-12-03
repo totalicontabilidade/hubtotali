@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T10:05:20.043Z",
+ "atualizadoEm": "2026-12-03T11:35:21.121Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "quantas": 5,
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T10:05:20.043Z"
+   "ultimaVez": "2026-12-03T11:35:21.121Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1my3ewr",
+   "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+   "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
+   "resumo": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-03T11:13:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-02T14:35:19.548Z"
+  },
+  {
+   "id": "rf3qep",
+   "titulo": "Veja quem tem direito ao décimo terceiro salário",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
+   "resumo": "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. Foi instituído em 1962 e corresponde a uma gratificação anual, cujo valor pode ser de um salário integral ou proporcional ao tempo…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-03T11:02:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T11:35:21.121Z"
+  },
   {
    "id": "15rnfq8",
    "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
@@ -554,23 +586,6 @@
    ],
    "relevancia": 0,
    "vistaEm": "2026-12-02T15:05:20.904Z"
-  },
-  {
-   "id": "1my3ewr",
-   "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
-   "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
-   "resumo": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-02T14:11:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T14:35:19.548Z"
   },
   {
    "id": "107znum",
@@ -2980,23 +2995,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-23T21:05:19.742Z"
-  },
-  {
-   "id": "1o1cwey",
-   "titulo": "Paim defende mudança na contribuição das empresas para financiar Previdência",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/paim-defende-mudanca-na-contribuicao-das-empresas-para-financiar-previdencia",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-23T18:56:11.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T19:05:19.710Z"
   }
  ]
 }
