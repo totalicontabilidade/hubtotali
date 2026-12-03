@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T18:35:20.146Z",
+ "atualizadoEm": "2026-12-03T19:05:19.638Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-03T18:35:20.146Z"
+   "ultimaVez": "2026-12-03T19:05:19.638Z"
   }
  ],
  "noticias": [
+  {
+   "id": "3ffsl3",
+   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
+   "link": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
+   "resumo": "Brasil sediará o evento no ano que vem",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-03T18:36:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T19:05:19.638Z"
+  },
   {
    "id": "1unelbg",
    "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
@@ -2969,22 +2985,6 @@
     "reforma",
     "tributos",
     "empresas",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T10:05:21.598Z"
-  },
-  {
-   "id": "1pjumf8",
-   "titulo": "Governo publica portaria com regras complementares para a escala 5×2",
-   "link": "https://fenacon.org.br/noticias/governo-publica-portaria-com-regras-complementares-para-a-escala-5x2-confira/",
-   "resumo": "Norma detalha aplicação dos novos limites de jornada, dois dias de descanso semanal, cálculo do salário-hora, regras para negociação coletiva e segurança e saúde no trabalho O Governo Federal publicou, nesta segunda-feira, 23 de novembro, uma portaria que estabelece regras…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T04:29:15.000Z",
-   "categorias": [
-    "trabalhista",
     "legislacao"
    ],
    "relevancia": 3,
