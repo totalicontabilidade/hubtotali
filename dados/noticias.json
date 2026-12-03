@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-02T22:35:19.495Z",
+ "atualizadoEm": "2026-12-03T10:05:20.043Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "govbr",
@@ -135,25 +135,172 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-02T22:35:19.495Z"
+   "ultimaVez": "2026-12-03T10:05:20.043Z"
   }
  ],
  "noticias": [
   {
-   "id": "175b0c8",
+   "id": "15rnfq8",
+   "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
+   "link": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+   "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T05:06:53.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "os4kfd",
+   "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
+   "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T04:48:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "z7m8j9",
+   "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
+   "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T04:23:57.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "156urym",
    "titulo": "Comissão aprova fim de adicional da CSLL ligado às regras globais de tributação",
-   "link": "https://www.camara.leg.br/noticias/1325115-comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao",
-   "resumo": "Proposta também amplia até 2030 o uso de créditos sobre lucros de controladas no exterior",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-02T20:20:00.000Z",
+   "link": "https://fenacon.org.br/noticias/comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao/",
+   "resumo": "Proposta também amplia até 2030 o uso de créditos sobre lucros de controladas no exterior A Comissão de Desenvolvimento Econômico da Câmara dos Deputados aprovou o Projeto de Lei 1666/25, dos deputados Gilson Marques (Novo-SC), Adriana Ventura (Novo-SP) e Marcel van Hattem…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T03:46:25.000Z",
    "categorias": [
     "tributos",
     "legislacao"
    ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "oqmzgk",
+   "titulo": "Receita Federal esclarece critérios para enquadrar atividades com inteligência artificial como inovação tecnológica",
+   "link": "https://fenacon.org.br/noticias/receita-federal-esclarece-criterios-para-enquadrar-atividades-com-inteligencia-artificial-como-inovacao-tecnologica/",
+   "resumo": "Solução de Consulta Cosit nº 193/2026 admite que análise e melhoria de processos, automação e integração de IA possam se enquadrar nos incentivos da Lei do Bem, desde que atendidos requisitos específicos Por Comunicação Fenacon A Receita Federal publicou, no Diário Oficial da…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T03:46:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "au68sf",
+   "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+   "link": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
+   "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T03:38:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "xih08y",
+   "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
+   "link": "https://fenacon.org.br/noticias/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco/",
+   "resumo": "Apesar de crescimento, 62% de fornecedores não destacam tributo A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-03T02:40:43.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "3hlx5q",
+   "titulo": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
+   "resumo": "A Caixa Econômica Federal divulgou o calendário do saque-aniversário do FGTS 2027. Os trabalhadores que aderiram à modalidade já podem consultar as datas de liberação do dinheiro e se programar para retirar parte do saldo disponível no Fundo de Garantia do Tempo de Serviço. O…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-03T00:43:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
    "relevancia": 2,
-   "vistaEm": "2026-12-02T20:35:19.660Z"
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "1nf8jzm",
+   "titulo": "Instalada comissão mista que vai analisar MP do Imposto Seletivo",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/instalada-comissao-mista-que-vai-analisar-mp-do-imposto-seletivo",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-02T23:43:35.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
+  },
+  {
+   "id": "2ygbcn",
+   "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
+   "link": "https://cfc.org.br/noticias/pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-conferencia-nacional/",
+   "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T21:24:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "1d7p0vp",
@@ -166,23 +313,6 @@
    "publicadoEm": "2026-12-02T19:59:01.000Z",
    "categorias": [
     "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T20:05:21.336Z"
-  },
-  {
-   "id": "jmfefk",
-   "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-02T19:49:06.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
     "tributos"
    ],
    "relevancia": 2,
@@ -266,6 +396,21 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T20:35:19.660Z"
+  },
+  {
+   "id": "1xtoin",
+   "titulo": "Peritos contábeis ganham destaque como agentes estratégicos no combate à corrupção na CNPC",
+   "link": "https://cfc.org.br/noticias/peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-corrupcao-na-cnpc/",
+   "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-02T16:41:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-03T10:05:20.043Z"
   },
   {
    "id": "1skyi5e",
@@ -569,22 +714,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-02T10:05:25.066Z"
-  },
-  {
-   "id": "1h7di4s",
-   "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
-   "resumo": "A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-02T10:02:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T10:35:20.570Z"
   },
   {
    "id": "1n9ziv4",
@@ -2868,132 +2997,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-23T19:05:19.710Z"
-  },
-  {
-   "id": "ud341w",
-   "titulo": "Contribuintes já podem aderir ao Regulariza Sergipe com descontos de até 95% em juros e multas para ICMS, IPVA e ITCMD",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2885",
-   "resumo": "Title: Contribuintes já podem aderir ao Regulariza Sergipe com descontos de até 95% em juros e multas para ICMS, IPVA e ITCMD Publicacao: 23/11/2026 15:05 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/23-11-2026/1.jpg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-11-23T18:10:00.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T18:35:19.578Z"
-  },
-  {
-   "id": "1a46b1q",
-   "titulo": "Receita Federal comenta nesta terça-feira (24/11) a arrecadação do mês de outubro",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-comenta-nesta-terca-feira-24-11-a-arrecadacao-do-mes-de-outubro",
-   "resumo": "Coletiva sobre a arrecadação de setembro será realizada nesta terça-feira, às 11h, com transmissão ao vivo pelo YouTube.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-23T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T17:05:22.954Z"
-  },
-  {
-   "id": "11dn322",
-   "titulo": "Unidade da PGFN em Maceió (AL) tem atendimento presencial suspenso por causa de incêndio",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/unidade-da-pgfn-em-maceio-al-tem-atendimento-presencial-suspenso-por-causa-de-incendio",
-   "resumo": "Ocorrência foi no domingo e área precisou ser isolada",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-23T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T19:35:23.257Z"
-  },
-  {
-   "id": "6poenb",
-   "titulo": "Receita Federal apreende mais de 700 ampolas de medicamentos emagrecedores em motocicleta na Aduana da Ponte da Amizade",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-apreende-mais-de-700-ampolas-de-medicamentos-emagrecedores-em-motocicleta-na-aduana-da-ponte-da-amizade",
-   "resumo": "Motorista brasileiro foi detido com 720 ampolas de medicamento emagrecedor de comercialização proibida no Brasil.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-23T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-23T17:35:23.013Z"
-  },
-  {
-   "id": "d2yal2",
-   "titulo": "Receita Federal e Polícia Federal apreendem medicamentos ocultos em veículo no norte do Paraná",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-federal-apreendem-medicamentos-ocultos-em-veiculo-no-norte-do-parana",
-   "resumo": "Fiscalização conjunta localizou cerca de 1.000 unidades de medicamentos, entre emagrecedores e anabolizantes, escondidas em compartimento oculto.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-23T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-23T19:35:23.257Z"
-  },
-  {
-   "id": "1gstltu",
-   "titulo": "Começa nesta terça (24) o pagamento do 13º salário e de benefícios e auxílios referentes ao mês de novembro",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/comeca-nesta-terca-24-o-pagamento-do-13o-salario-e-de-beneficios-e-auxilios-referentes-ao-mes-de-novembro",
-   "resumo": "Para conferir a data de pagamento, o cidadão deve considerar o número final do cartão de benefício",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-23T13:38:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T15:35:16.473Z"
-  },
-  {
-   "id": "qz9gdy",
-   "titulo": "Receita Federal retém 1 tonelada de maconha oculta em carga de milho em Ponta Grossa",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-retem-1-tonelada-de-maconha-oculta-em-carga-de-milho-em-ponta-grossa",
-   "resumo": "Destino do entorpecente seria o estado de Santa Catarina.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-23T12:05:19.681Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-23T12:05:17.907Z"
-  },
-  {
-   "id": "1e9qabl",
-   "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta segunda-feira (23)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-segunda-feira-23",
-   "resumo": "Lote é composto por 223.793 restituições, destinadas a contribuintes prioritários e não prioritários, com valor total de R$ 666.285.077,46. Crédito bancário será realizado ao longo do dia 30 de novembro.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-23T10:35:22.986Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-23T10:35:21.152Z"
   }
  ]
 }
