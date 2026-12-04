@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T12:05:18.239Z",
+ "atualizadoEm": "2026-12-04T13:05:19.802Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-04T12:05:18.239Z"
+   "ultimaVez": "2026-12-04T13:05:19.802Z"
   }
  ],
  "noticias": [
+  {
+   "id": "drn9vc",
+   "titulo": "CFC e TSE discutem cooperação para a transparência nas contas partidárias e eleitorais",
+   "link": "https://cfc.org.br/noticias/cfc-e-tse-discutem-cooperacao-para-a-transparencia-nas-contas-partidarias-e-eleitorais/",
+   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, reuniu-se com o presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, na manhã desta quinta-feira (3), na sede do tribunal, em Brasília. A audiência foi dedicada ao diálogo…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-04T12:43:06.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T13:05:19.802Z"
+  },
   {
    "id": "1ggsjai",
    "titulo": "Presidente do CFC convoca instituições do MCCE para aliança em defesa da sociedade e destaca papel da contabilidade no fortalecimento do controle social",
@@ -2974,21 +2989,6 @@
    "categorias": [
     "legislacao",
     "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T13:35:19.945Z"
-  },
-  {
-   "id": "ykyn0",
-   "titulo": "Marinho, sobre a 5x2: 'É grande o clamor, especialmente da juventude e das trabalhadoras'",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/e-grande-o-clamor-especialmente-da-juventude-trabalhadora-da-mulher-trabalhadora-diz-luiz-marinho-sobre-escala-5x2",
-   "resumo": "Entrevistado nesta terça-feira (24) no Bom Dia, Ministro, titular da pasta do Trabalho e Emprego esclareceu diversos pontos relativos ao fim da escala 6x1 no Brasil, que começa a vigorar em 16 de dezembro",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-24T13:18:00.000Z",
-   "categorias": [
-    "trabalhista"
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T13:35:19.945Z"
