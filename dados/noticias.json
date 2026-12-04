@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T20:05:23.486Z",
+ "atualizadoEm": "2026-12-04T21:05:28.881Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T20:05:23.486Z"
+   "ultimaVez": "2026-12-04T21:05:28.881Z"
   }
  ],
  "noticias": [
@@ -186,6 +186,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T19:05:21.937Z"
+  },
+  {
+   "id": "12xa3c3",
+   "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+   "resumo": "",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-04T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-04T21:05:28.881Z"
   },
   {
    "id": "6r0qfq",
@@ -2978,21 +2995,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T18:35:20.975Z"
-  },
-  {
-   "id": "2pcptz",
-   "titulo": "Adequação de acordos e convenções à nova jornada de trabalho é prioridade do MTE",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/adequacao-de-acordos-e-convencoes-a-nova-jornada-e-prioridade-do-mte",
-   "resumo": "Semana Nacional de Promoção da Negociação Coletiva reúne trabalhadores, empregadores, governo e instituições para discutir os desafios das relações de trabalho",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-24T17:07:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T18:05:24.548Z"
   }
  ]
 }
