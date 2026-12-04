@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T08:07:13.747Z",
+ "atualizadoEm": "2026-12-04T10:05:20.393Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T08:07:13.747Z"
+   "ultimaVez": "2026-12-04T10:05:20.393Z"
   }
  ],
  "noticias": [
@@ -235,6 +235,21 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "hi0w2h",
+   "titulo": "Simulação de casos práticos das rotinas dos peritos é apresentada na CNPC",
+   "link": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
+   "resumo": "Os participantes da Conferência Nacional de Perícia Contábil (CNPC) tiveram acesso a casos práticos da área. Após a conclusão da agenda teórica do evento, o público pôde assistir à simulação de situações do dia a dia, como as audiências, e observar a aplicação do conhecimento…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-03T22:25:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T10:05:20.393Z"
   },
   {
    "id": "3ffsl3",
@@ -2973,22 +2988,6 @@
    "categorias": [
     "reforma",
     "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T12:05:25.655Z"
-  },
-  {
-   "id": "1kbaz0c",
-   "titulo": "COMUNICADO – Regularização do envio de mensagens pela Caixa Postal",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-2013-regularizacao-do-envio-de-mensagens-pela-caixa-postal",
-   "resumo": "Mensagens que não ficaram disponíveis para consulta entre 9 e 11 de novembro serão reenviadas pela Caixa Postal; demais comunicações não foram afetadas.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-24T12:05:27.350Z",
-   "semHora": true,
-   "categorias": [
     "tributos"
    ],
    "relevancia": 3,
