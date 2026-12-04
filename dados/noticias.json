@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-03T21:35:20.491Z",
+ "atualizadoEm": "2026-12-04T08:07:13.747Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "govbr",
@@ -135,26 +135,106 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-03T21:35:20.491Z"
+   "ultimaVez": "2026-12-04T08:07:13.747Z"
   }
  ],
  "noticias": [
   {
-   "id": "1qav18b",
+   "id": "kqyatz",
+   "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+   "link": "https://fenacon.org.br/reforma-tributaria/programa-de-conformidade-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs/",
+   "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal O presidente do CGIBS, Flávio César, participou de entrevista na GloboNews ao lado de Robinson Sakiyama Barreirinhas, secretário especial da Receita Federal do…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-04T06:14:59.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "mlo4o5",
+   "titulo": "DeRE: ambiente de produção beta começa a receber eventos mensais nesta sexta-feira (4)",
+   "link": "https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/",
+   "resumo": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-04T06:10:40.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "lpmzi7",
    "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-   "link": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte",
-   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-03T20:06:00.000Z",
+   "link": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/",
+   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou na quarta-feira (2) a admissibilidade da Proposta de Emenda à Constituição…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-04T05:35:40.000Z",
    "categorias": [
     "reforma",
     "tributos",
     "legislacao"
    ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "e3itsy",
+   "titulo": "Fenacon participa da abertura da Conferência Nacional de Perícia Contábil, em Brasília",
+   "link": "https://fenacon.org.br/noticias/fenacon-participa-da-abertura-da-conferencia-nacional-de-pericia-contabil-em-brasilia/",
+   "resumo": "Diretora Cleide Rodrigues Barreto Matheus representou a Federação no evento, que reúne profissionais e especialistas para debater a qualificação, os desafios e as perspectivas da perícia contábil A Fenacon participou, nesta quarta-feira (2), da abertura da Conferência…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-04T04:12:01.000Z",
+   "categorias": [
+    "contabil"
+   ],
    "relevancia": 2,
-   "vistaEm": "2026-12-03T20:35:26.775Z"
+   "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "sz9b21",
+   "titulo": "Reforma Tributária pelo Brasil realiza edição em Minas Gerais",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-em-minas-gerais/",
+   "resumo": "O projeto Reforma Tributária pelo Brasil, iniciativa da Fenacon em parceria com o Conselho Federal de Contabilidade (CFC), realizou mais uma edição nesta quinta-feira (3), em Minas Gerais. O encontro reuniu empresários e profissionais da contabilidade para discutir os…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-04T03:50:26.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "t8bin0",
+   "titulo": "O governo também é cliente do pequeno negócio: Contrata+Brasil supera R$ 100 milhões em contratações",
+   "link": "https://fenacon.org.br/noticias/o-governo-tambem-e-cliente-do-pequeno-negocio-contratabrasil-supera-r-100-milhoes-em-contratacoes/",
+   "resumo": "Com 45 mil fornecedores cadastrados, plataforma criada pelo MGI amplia o acesso de microempreendedores e agricultores familiares às compras públicas e passa a utilizar inteligência artificial para facilitar o cadastro de MEIs pelo WhatsApp Magali de Sousa trabalha no ramo de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-04T03:09:00.000Z",
+   "categorias": [
+    "simples",
+    "trabalhista",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-04T08:07:13.747Z"
   },
   {
    "id": "3ffsl3",
@@ -250,22 +330,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T15:35:22.269Z"
-  },
-  {
-   "id": "loe32",
-   "titulo": "Governo é cliente de MEI: Contrata+Brasil supera R$ 100 milhões em contratações",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/o-governo-tambem-e-cliente-do-pequeno-negocio-contrata-brasil-supera-r-100-milhoes-em-contratacoes",
-   "resumo": "Com 45 mil fornecedores cadastrados, plataforma criada pelo Ministério da Gestão e da Inovação amplia o acesso de microempreendedores e agricultores familiares às compras públicas e passa a utilizar inteligência artificial para facilitar o cadastro de MEIs pelo WhatsApp",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-03T15:03:00.000Z",
-   "categorias": [
-    "simples",
-    "empresas"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T16:35:47.289Z"
   },
   {
    "id": "dhcgie",
@@ -2929,71 +2993,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-24T12:05:25.655Z"
-  },
-  {
-   "id": "1ca9l2w",
-   "titulo": "Comissão pode votar alívio na contribuição previdenciária dos militares",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/11/comissao-pode-votar-alivio-na-contribuicao-previdenciaria-dos-militares",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-24T11:58:53.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T12:05:25.655Z"
-  },
-  {
-   "id": "15o2mmr",
-   "titulo": "Comissão debate alíquota-base da Contribuição sobre Bens e Serviços",
-   "link": "https://www.camara.leg.br/noticias/1320994-comissao-debate-aliquota-base-da-contribuicao-sobre-bens-e-servicos",
-   "resumo": "Alíquota foi fixada em 11,3%",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-24T11:45:00.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-23T12:05:17.907Z"
-  },
-  {
-   "id": "10tn0gc",
-   "titulo": "Sistema CFC/CRCs atua no Congresso para evitar aumento da carga tributária e preservar direitos dos contribuintes",
-   "link": "https://cfc.org.br/noticias/sistema-cfc-crcs-atua-no-congresso-para-evitar-aumento-da-carga-tributaria-e-preservar-direitos-dos-contribuintes/",
-   "resumo": "Com o objetivo de garantir maior segurança jurídica, previsibilidade tributária e melhores condições para o planejamento econômico-financeiro das empresas brasileiras, o Conselho Federal de Contabilidade (CFC), em conjunto com os 27 Conselhos Regionais de Contabilidade…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-24T11:20:04.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T11:35:17.758Z"
-  },
-  {
-   "id": "1c3r5p9",
-   "titulo": "Comissão debate participação das mulheres na previdência complementar; participe",
-   "link": "https://www.camara.leg.br/noticias/1320986-comissao-debate-participacao-das-mulheres-na-previdencia-complementar-participe",
-   "resumo": "Audiência pública será realizada nesta terça-feira (24), às 10 horas, com participação do público",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-24T11:20:00.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-19T19:05:18.092Z"
   }
  ]
 }
