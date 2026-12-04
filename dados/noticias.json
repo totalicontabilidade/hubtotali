@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T11:05:18.169Z",
+ "atualizadoEm": "2026-12-04T12:05:18.239Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-04T11:05:18.169Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-04T12:05:18.239Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ggsjai",
+   "titulo": "Presidente do CFC convoca instituições do MCCE para aliança em defesa da sociedade e destaca papel da contabilidade no fortalecimento do controle social",
+   "link": "https://cfc.org.br/noticias/__trashed/",
+   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou, na última quarta-feira (2), da reunião de encerramento do Comitê Nacional do Movimento de Combate à Corrupção Eleitoral (MCCE) em 2026. Realizado na sede do CFC, em Brasília, o encontro…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-04T11:38:31.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T12:05:18.239Z"
+  },
   {
    "id": "kqyatz",
    "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
@@ -250,6 +265,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T10:05:20.393Z"
+  },
+  {
+   "id": "1mwqeot",
+   "titulo": "Lula assina Medida Provisória com medidas de apoio ao setor aéreo e financiamento de até R$ 3 bilhões",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/presidente-lula-assina-mp-com-medidas-de-apoio-ao-setor-aereo-e-financiamento-de-ate-r-3-bilhoes",
+   "resumo": "Medida mantém em 3% o Imposto de Renda sobre operações de leasing de aeronaves em 2027 e autoriza linha de crédito para capital de giro das companhias aéreas",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-03T21:51:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T12:05:18.239Z"
   },
   {
    "id": "3ffsl3",
@@ -2961,37 +2992,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T13:35:19.945Z"
-  },
-  {
-   "id": "1mb7fec",
-   "titulo": "Revista Fenacon está de volta com nova edição disponível para leitura",
-   "link": "https://fenacon.org.br/noticias/revista-fenacon-esta-de-volta-com-nova-edicao-disponivel-para-leitura/",
-   "resumo": "Publicação retoma sua circulação e reforça o compromisso da Federação com a informação, o conhecimento e o diálogo sobre os principais desafios do setor empresarial brasileiro A Revista Fenacon está de volta! Após um período sem circulação, a publicação retoma sua trajetória…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-24T12:41:46.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T13:05:19.441Z"
-  },
-  {
-   "id": "ca47nr",
-   "titulo": "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-   "resumo": "As mudanças envolvem procedimentos de declaração, apuração de receitas, repartição dos tributos e adaptações necessárias para a transição ao novo modelo tributário.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-24T12:05:27.350Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-24T12:05:25.655Z"
   }
  ]
 }
