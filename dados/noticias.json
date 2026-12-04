@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T16:35:19.855Z",
+ "atualizadoEm": "2026-12-04T17:05:17.285Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-04T16:35:19.855Z"
+   "ultimaVez": "2026-12-04T17:05:17.285Z"
   }
  ],
  "noticias": [
+  {
+   "id": "zdeveh",
+   "titulo": "Receita Federal realiza mais uma apreensão inusitada na nova Aduana da Ponte Tancredo Neves: galhadas e peles de veado são retidas",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-mais-uma-apreensao-inusitada-na-nova-aduana-da-ponte-tancredo-neves-galhadas-e-peles-de-veado-sao-retidas",
+   "resumo": "Esta é mais uma apreensão realizada na nova estrutura aduaneira; mercadorias de origem animal estavam no compartimento de carga de veículo que vinha da Argentina.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-04T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-04T17:05:17.285Z"
+  },
   {
    "id": "1l984um",
    "titulo": "EQT 2/2026: resultado preliminar da prova discursiva já está disponível",
@@ -2975,22 +2991,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T14:05:20.196Z"
-  },
-  {
-   "id": "5sn1h5",
-   "titulo": "COMUNICADO",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-de-novo-concurso-da-carreira-tributaria-e-aduaneira",
-   "resumo": "Receita Federal avança na contratação da FGV para organização de novo concurso público da Carreira Tributária e Aduaneira.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-24T13:35:22.243Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-24T13:35:19.945Z"
   }
  ]
 }
