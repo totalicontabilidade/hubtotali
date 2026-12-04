@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T19:05:21.937Z",
+ "atualizadoEm": "2026-12-04T19:35:19.749Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 17,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "quantas": 18,
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T19:05:21.937Z"
+   "ultimaVez": "2026-12-04T19:35:19.749Z"
   }
  ],
  "noticias": [
+  {
+   "id": "17c7ix7",
+   "titulo": "Dezembro é o último mês para o cumprimento da pontuação do PEPC",
+   "link": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/",
+   "resumo": "O prazo para o cumprimento dos 40 pontos anuais do Programa de Educação Profissional Continuada (PEPC) é 31 de dezembro de 2026. Os profissionais obrigados que ainda não atingiram a meta precisam fechar a pontuação até o último dia do mês. Cursos concluídos após essa data não…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-04T19:31:23.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T19:35:19.749Z"
+  },
   {
    "id": "xkz0uf",
    "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
@@ -154,6 +169,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T19:05:21.937Z"
+  },
+  {
+   "id": "6r0qfq",
+   "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
+   "resumo": "Medida definida pela Portaria PGFN/MF nº 3.546/2026 agiliza o fim de processos sem perspectiva de recuperação",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-04T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "zdeveh",
@@ -312,6 +344,21 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-04T08:07:13.747Z"
+  },
+  {
+   "id": "slk9on",
+   "titulo": "Entidades contábeis assinam moção em reconhecimento à perícia contábil brasileira",
+   "link": "https://cfc.org.br/noticias/entidades-contabeis-assinam-mocao-em-reconhecimento-a-pericia-contabil-brasileira/",
+   "resumo": "“É a ciência que vai prevalecer”, afirmou o presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, na cerimônia de assinatura da moção conjunta pela valorização da função pericial. O ato marcou o encerramento da Conferência Nacional de Perícia Contábil…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-04T00:18:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-04T19:35:19.749Z"
   },
   {
    "id": "hi0w2h",
@@ -2945,53 +2992,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T16:05:19.925Z"
-  },
-  {
-   "id": "3irfvy",
-   "titulo": "Receita Federal e Polícia Federal apreendem meia tonelada de carne in natura na região da Ponte Tancredo Neves",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-federal-apreendem-meia-tonelada-de-carne-in-natura-na-regiao-da-ponte-tancredo-neves",
-   "resumo": "A carga, avaliada em aproximadamente R$ 50 mil, estava dividida em 21 caixas transportadas em um veículo cujo motorista tentou fugir da fiscalização.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-24T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-24T17:35:20.496Z"
-  },
-  {
-   "id": "7ttmoe",
-   "titulo": "Receita Federal avança na contratação da FGV para organização do concurso da Carreira Tributária e Aduaneira",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-avanca-na-contratacao-da-fgv-para-organizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
-   "resumo": "Publicação de ato no Portal Nacional de Contratações Públicas autoriza a contratação direta da Fundação Getúlio Vargas e marca mais uma etapa do processo que antecede a divulgação do edital",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-24T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-11-28T12:05:18.246Z"
-  },
-  {
-   "id": "ud341x",
-   "titulo": "Sefaz divulga calendário do IPVA para 2027",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2886",
-   "resumo": "Title: Sefaz divulga calendário do IPVA para 2027 Publicacao: 24/11/2026 11:25 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/24-11-2026/1.jpg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-11-24T14:26:48.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T14:35:20.454Z"
   }
  ]
 }
