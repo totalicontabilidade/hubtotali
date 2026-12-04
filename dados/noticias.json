@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T18:54:58.230Z",
+ "atualizadoEm": "2026-12-04T19:05:21.937Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T18:54:58.230Z"
+   "ultimaVez": "2026-12-04T19:05:21.937Z"
   }
  ],
  "noticias": [
+  {
+   "id": "xkz0uf",
+   "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+   "resumo": "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no Diário Oficial da União estabelece regras para atividades consideradas regimes especiais após a promulgação da emenda à Constituição que acabou com a escala 6x1 e instituiu dois dias de folga…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-04T18:50:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T19:05:21.937Z"
+  },
   {
    "id": "zdeveh",
    "titulo": "Receita Federal realiza mais uma apreensão inusitada na nova Aduana da Ponte Tancredo Neves: galhadas e peles de veado são retidas",
@@ -2976,21 +2992,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T14:35:20.454Z"
-  },
-  {
-   "id": "7rcb3h",
-   "titulo": "INSS começa a pagar décimo terceiro salário nesta terça-feira (24)",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inss-comeca-pagar-decimo-terceiro-salario-nesta-terca-feira-24",
-   "resumo": "O Instituto Nacional do Seguro Social (INSS) começa a depositar, nesta terça-feira (24), os benefícios e auxílios referentes a novembro, além da parcela única do décimo terceiro salário para quem passou a receber o abono anual depois de abril deste ano. Os depósitos seguem…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-24T13:54:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T14:05:20.196Z"
   }
  ]
 }
