@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T19:35:19.749Z",
+ "atualizadoEm": "2026-12-04T20:05:23.486Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T19:35:19.749Z"
+   "ultimaVez": "2026-12-04T20:05:23.486Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1kh4hsy",
+   "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-04T19:45:25.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-04T20:05:23.486Z"
+  },
   {
    "id": "17c7ix7",
    "titulo": "Dezembro é o último mês para o cumprimento da pontuação do PEPC",
@@ -2976,22 +2993,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T18:05:24.548Z"
-  },
-  {
-   "id": "gm80i3",
-   "titulo": "Projeto garante salário 25% maior para professor com ensino superior",
-   "link": "https://www.camara.leg.br/noticias/1313229-projeto-garante-salario-25-maior-para-professor-com-ensino-superior",
-   "resumo": "Proposta está em análise na Câmara dos Deputados",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-24T15:56:00.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T16:05:19.925Z"
   }
  ]
 }
