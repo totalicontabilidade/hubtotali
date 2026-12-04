@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-04T14:35:25.917Z",
+ "atualizadoEm": "2026-12-04T15:05:18.942Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 383,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-04T14:35:25.917Z"
+   "ultimaVez": "2026-12-04T15:05:18.942Z"
   }
  ],
  "noticias": [
@@ -143,7 +143,7 @@
    "id": "1l984um",
    "titulo": "EQT 2/2026: resultado preliminar da prova discursiva já está disponível",
    "link": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/",
-   "resumo": "Os candidatos que participaram da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 já podem consultar o resultado definitivo da prova discursiva, disponível no site da Fundação Getulio Vargas (FGV), banca organizadora do certame. Os candidatos podem conferir o…",
+   "resumo": "A consulta ao resultado definitivo da prova discursiva da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 já está disponível no site da Fundação Getulio Vargas (FGV), banca organizadora do certame. Os candidatos podem conferir o desempenho individual aqui. Quem…",
    "fonte": "cfc",
    "fonteNome": "Conselho Federal de Contabilidade",
    "sigla": "CFC",
