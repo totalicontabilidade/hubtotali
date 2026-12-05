@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-05T10:05:23.966Z",
+ "atualizadoEm": "2026-12-05T14:05:25.217Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-05T10:05:23.966Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-05T14:05:25.217Z"
   }
  ],
  "noticias": [
+  {
+   "id": "12sgneu",
+   "titulo": "Prazo para pedir revisão de benefício previdenciário é único e de dez anos, define STJ",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/stj-define-prazo-unico-para-revisao-de-beneficios-previdenciarios",
+   "resumo": "A pedido da AGU, tribunal rejeitou tese do “10 + 10”, pela qual haveria prazo de dez anos para a revisão administrativa pelo INSS e mais dez anos para recorrer à Justiça",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-05T13:45:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-05T14:05:25.217Z"
+  },
   {
    "id": "1bqkb62",
    "titulo": "Ministro de Vargas, Jango propôs dobrar salário mínimo e inflamou golpistas",
@@ -2976,21 +2991,6 @@
    "fonteNome": "Conselho Federal de Contabilidade",
    "sigla": "CFC",
    "publicadoEm": "2026-11-24T18:53:24.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T19:05:17.418Z"
-  },
-  {
-   "id": "g3m3zg",
-   "titulo": "CFC amplia pontuação da Conferência Nacional de Perícia Contábil",
-   "link": "https://cfc.org.br/noticias/cfc-amplia-pontuacao-da-conferencia-nacional-de-pericia-contabil/",
-   "resumo": "Os peritos que participarem da Conferência Nacional de Perícia Contábil (CNPC) somarão mais pontos no Programa de Educação Profissional Continuada (PEPC). A partir de atualizações na agenda do evento, a pontuação para esse grupo foi ampliada para 13. A iniciativa acontece nos…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-24T18:37:22.000Z",
    "categorias": [
     "contabil"
    ],
