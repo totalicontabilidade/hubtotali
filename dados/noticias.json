@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-05T14:05:25.217Z",
+ "atualizadoEm": "2026-12-05T14:35:17.933Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-05T14:05:25.217Z"
+   "ultimaVez": "2026-12-05T14:35:17.933Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ugy1n",
+   "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
+   "link": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
+   "resumo": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-05T14:12:26.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-05T14:35:17.933Z"
+  },
   {
    "id": "12sgneu",
    "titulo": "Prazo para pedir revisão de benefício previdenciário é único e de dez anos, define STJ",
@@ -2981,21 +2996,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-24T21:35:19.991Z"
-  },
-  {
-   "id": "fw722o",
-   "titulo": "TCU convida sociedade a definir prioridades de fiscalização para 2027",
-   "link": "https://cfc.org.br/noticias/tcu-convida-sociedade-a-definir-prioridades-de-fiscalizacao-para-2027/",
-   "resumo": "Os profissionais da contabilidade e a sociedade em geral têm até 1º de fevereiro de 2027 para participar da consulta pública “Você escolhe, o TCU fiscaliza!”, promovida pelo Tribunal de Contas da União (TCU). A iniciativa tem como objetivo ampliar a participação social na…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-24T18:53:24.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T19:05:17.418Z"
   }
  ]
 }
