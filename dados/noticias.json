@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T17:05:20.433Z",
+ "atualizadoEm": "2026-12-07T18:05:18.012Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T17:05:20.433Z"
+   "ultimaVez": "2026-12-07T18:05:18.012Z"
   }
  ],
  "noticias": [
@@ -155,6 +155,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-07T17:05:20.433Z"
+  },
+  {
+   "id": "18gt9kg",
+   "titulo": "COMUNICADO: Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
+   "resumo": "Contrato prevê a organização do concurso público com 146 vagas para auditor-fiscal e analista-tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-07T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-07T18:05:18.012Z"
   },
   {
    "id": "i6i3ld",
@@ -2984,19 +3000,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-25T04:04:47.663Z"
-  },
-  {
-   "id": "1pn693w",
-   "titulo": "Confiança das micro e pequenas empresas volta a crescer em outubro, impulsionada pelo Comércio e Indústria",
-   "link": "https://fenacon.org.br/noticias/confianca-das-micro-e-pequenas-empresas-volta-a-crescer-em-outubro-impulsionada-pelo-comercio-e-industria/",
-   "resumo": "Pesquisa do Sebrae em parceria com a FGV aponta boas expectativas em relação às vendas de final de ano A confiança das micro e pequenas empresas brasileiras voltou a crescer no último mês de outubro e alcançou 86,9 pontos, registrando um avanço de 1,3 ponto em relação a…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-25T03:12:00.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T10:05:20.718Z"
   }
  ]
 }
