@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T19:05:20.526Z",
+ "atualizadoEm": "2026-12-07T19:35:19.034Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T19:05:20.526Z"
+   "ultimaVez": "2026-12-07T19:35:19.034Z"
   }
  ],
  "noticias": [
@@ -186,6 +186,24 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-07T17:05:20.433Z"
+  },
+  {
+   "id": "35uvhi",
+   "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+   "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-07T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-07T19:35:19.034Z"
   },
   {
    "id": "18gt9kg",
@@ -2984,22 +3002,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-19T18:35:20.328Z"
-  },
-  {
-   "id": "fjz1x7",
-   "titulo": "Receita Federal participa da Operação Jogo do Ouro",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-da-operacao-jogo-do-ouro",
-   "resumo": "Operação busca apurar indícios da atuação de organização criminosa supostamente voltada à aquisição, transporte e comercialização de ouro de origem ilícita. Informações fiscais dos envolvidos revelam indícios de movimentação financeira incompatível da ordem de R$ 400 milhões.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-25T11:05:23.625Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T11:05:19.040Z"
   }
  ]
 }
