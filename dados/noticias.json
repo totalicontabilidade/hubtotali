@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T21:05:18.297Z",
+ "atualizadoEm": "2026-12-07T21:35:18.848Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-07T21:05:18.297Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-07T21:35:18.848Z"
   }
  ],
  "noticias": [
@@ -251,6 +251,23 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-07T19:35:19.034Z"
+  },
+  {
+   "id": "3h0yyu",
+   "titulo": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
+   "resumo": "",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-07T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-07T21:35:18.848Z"
   },
   {
    "id": "18gt9kg",
@@ -2987,22 +3004,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T15:05:20.132Z"
-  },
-  {
-   "id": "19fgz8e",
-   "titulo": "Cancelada reunião para votar parecer sobre ampliação do limite de faturamento de MEIs",
-   "link": "https://www.camara.leg.br/noticias/1321031-cancelada-reuniao-para-votar-parecer-sobre-ampliacao-do-limite-de-faturamento-de-meis",
-   "resumo": "Foi cancelada a reunião desta quarta-feira (25) da comissão especial da Câmara dos Deputados que analisa o aumento do limite anual de faturamento do Microempreendedor Individual ( MEI ). A expectativa era discutir o parecer do relator, deputado Jorge Goetten…",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-25T13:15:00.000Z",
-   "categorias": [
-    "legislacao",
-    "simples"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T13:35:19.619Z"
   }
  ]
 }
