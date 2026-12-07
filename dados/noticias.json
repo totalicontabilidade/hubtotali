@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T11:05:18.224Z",
+ "atualizadoEm": "2026-12-07T11:35:18.318Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T11:05:18.224Z"
+   "ultimaVez": "2026-12-07T11:35:18.318Z"
   }
  ],
  "noticias": [
+  {
+   "id": "zemi4x",
+   "titulo": "CDH envia ao governo sugestões sobre salários e auxílio-saúde de servidores",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-envia-ao-governo-sugestoes-sobre-salarios-e-auxilio-saude-de-servidores",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-07T11:21:23.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T11:35:18.318Z"
+  },
   {
    "id": "1wwg99q",
    "titulo": "Contribuinte poderá solicitar retirada de pauta de processo incluído em sessão de julgamento para o período entre 20 de dezembro e 20 de janeiro",
@@ -2976,21 +2992,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-11-25T04:04:47.663Z"
-  },
-  {
-   "id": "1tqwxq0",
-   "titulo": "Lei do ajuste fiscal é sancionada sem vetos e já está em vigor",
-   "link": "https://fenacon.org.br/noticias/lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor/",
-   "resumo": "Norma permite ao governo limitar a execução de despesas para alcançar as metas de superávit primário a partir de 2027 O Projeto de Lei Complementar (PLP) 299/26, aprovado na madrugada desta terça-feira (24) pela Câmara, foi sancionado sem vetos pelo presidente Luiz Inácio…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-25T03:08:00.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-11-25T04:04:47.663Z"
   }
  ]
