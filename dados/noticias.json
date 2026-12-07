@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T21:35:18.848Z",
+ "atualizadoEm": "2026-12-07T22:05:19.636Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T21:35:18.848Z"
+   "ultimaVez": "2026-12-07T22:05:19.636Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1phpi1x",
+   "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+   "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+   "resumo": "Kayo Magalhães / Câmara dos Deputados Deputado Paulo Guedes, que pediu a audiência A Comissão de Finanças e Tributação da Câmara dos Deputados debate, nesta terça-feira (8), a implementação da reforma tributária do consumo. A audiência pública será as 14 horas, em plenário a…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-07T22:01:00.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T22:05:19.636Z"
+  },
   {
    "id": "t47fs2",
    "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
@@ -2989,21 +3006,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-11-25T18:05:18.628Z"
-  },
-  {
-   "id": "1p5lfq7",
-   "titulo": "CFC assina recomendação para implementação do Guia de Custos para o Setor Público no Brasil",
-   "link": "https://cfc.org.br/destaque/cfc-assina-recomendacao-para-implementacao-do-guia-de-custos-para-o-setor-publico/",
-   "resumo": "A contabilidade pública brasileira avança na adoção de instrumentos que permitem mensurar os custos dos serviços prestados à sociedade e aprimorar a aplicação dos recursos públicos. Nesta quarta-feira (25), o Conselho Federal de Contabilidade (CFC) assinou recomendação…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-25T14:02:41.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T15:05:20.132Z"
   }
  ]
 }
