@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-06T22:35:22.269Z",
+ "atualizadoEm": "2026-12-07T10:05:19.024Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,72 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-06T22:35:22.269Z"
+   "ultimaVez": "2026-12-07T10:05:19.024Z"
   }
  ],
  "noticias": [
+  {
+   "id": "wkqngo",
+   "titulo": "Governo regulamenta jornadas especiais e repouso semanal após mudanças na escala de trabalho",
+   "link": "https://fenacon.org.br/noticias/governo-regulamenta-jornadas-especiais-e-repouso-semanal-apos-mudancas-na-escala-de-trabalho/",
+   "resumo": "Portaria estabelece regras para categorias com legislação específica, prevê compensação por acordo coletivo e define condições para o diferimento de folgas em atividades realizadas fora da base contratual ou do domicílio Por Comunicação Fenacon O Ministério do Trabalho e…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-07T05:14:22.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-07T10:05:19.024Z"
+  },
+  {
+   "id": "1cbdnt9",
+   "titulo": "Fenacon participa da última Reunião de Diretoria da CNC em 2026",
+   "link": "https://fenacon.org.br/noticias/fenacon-participa-da-ultima-reuniao-de-diretoria-da-cnc-em-2026/",
+   "resumo": "Presidente Reynaldo Lima Jr. esteve presente no encontro, que apresentou o balanço das ações realizadas ao longo do ano e as perspectivas estratégicas para 2027 A Fenacon participou, na quinta-feira (3), em São Paulo, da última Reunião de Diretoria de 2026 da Confederação…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-07T04:10:07.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T10:05:19.024Z"
+  },
+  {
+   "id": "1t0s2m1",
+   "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
+   "link": "https://fenacon.org.br/noticias/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae/",
+   "resumo": "A Comissão de Assuntos Econômicos (CAE) deve analisar na próxima terça-feira (8), a partir das 10h, o cálculo do Tribunal de Contas da União (TCU) para a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027. O tribunal chegou a uma alíquota de 11,3%. O…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-07T03:47:19.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-07T10:05:19.024Z"
+  },
+  {
+   "id": "787bvb",
+   "titulo": "Abertura de empresas no país cresce 4,7% em 2026 em sete setores analisados",
+   "link": "https://fenacon.org.br/noticias/abertura-de-empresas-no-pais-cresce-47-em-2026-em-sete-setores-analisados/",
+   "resumo": "As lojas de roupas lideraram em volume de aberturas, com 163.149 novos registros, crescimento de 5,2% em relação ao ano anterior A abertura de empresas de sete setores analisados cresceu 4,7% no Brasil entre 1º de janeiro e 15 de novembro de 2026, na comparação com o mesmo…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-07T03:33:15.000Z",
+   "categorias": [
+    "empresas"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T10:05:19.024Z"
+  },
   {
    "id": "1ugy1n",
    "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
@@ -184,23 +246,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T21:35:17.776Z"
-  },
-  {
-   "id": "1kh4hsy",
-   "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-04T19:45:25.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T20:05:23.486Z"
   },
   {
    "id": "17c7ix7",
@@ -2946,56 +2991,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-25T04:04:47.663Z"
-  },
-  {
-   "id": "15jqyp9",
-   "titulo": "Especialistas defendem aumento do número de mulheres em cargos de direção do sistema de previdência",
-   "link": "https://www.camara.leg.br/noticias/1322513-especialistas-defendem-aumento-do-numero-de-mulheres-em-cargos-de-direcao-do-sistema-de-previdencia",
-   "resumo": "Assunto foi debatido nesta terça-feira pela Comissão de Direitos Humanos da Câmara",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-24T21:59:00.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T22:05:18.436Z"
-  },
-  {
-   "id": "18pof1i",
-   "titulo": "Reforma Tributária: CFC debate desafios e impactos na gestão dos conselhos profissionais",
-   "link": "https://cfc.org.br/noticias/reforma-tributaria-cfc-debate-desafios-e-impactos-na-gestao-dos-conselhos-profissionais/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) realizou nesta terça-feira (24), na sede da entidade em Brasília (DF), o Seminário “Reforma Tributária e seus Impactos nos Conselhos de Profissões Regulamentadas”. A iniciativa é promovida pela Escola de Governança e Gestão dos…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-24T21:30:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T19:05:20.570Z"
-  },
-  {
-   "id": "1jfbmzd",
-   "titulo": "Câmara aprova pensão especial para parentes das vítimas da chacina de Acari",
-   "link": "https://www.camara.leg.br/noticias/1322494-camara-aprova-pensao-especial-para-parentes-das-vitimas-da-chacina-de-acari",
-   "resumo": "Benefício de um salário mínimo será pago a familiares das 11 vítimas de 1990; texto inscreve Mães de Acari no Livro dos Heróis e vai ao Senado",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-24T21:16:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-24T21:35:19.991Z"
   }
  ]
 }
