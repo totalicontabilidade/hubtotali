@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T18:05:18.012Z",
+ "atualizadoEm": "2026-12-07T19:05:20.526Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T18:05:18.012Z"
+   "ultimaVez": "2026-12-07T19:05:20.526Z"
   }
  ],
  "noticias": [
+  {
+   "id": "opesgw",
+   "titulo": "3ª edição do Exame de Suficiência: confira os locais de prova e as orientações para este domingo",
+   "link": "https://cfc.org.br/noticias/3a-edicao-do-exame-de-suficiencia-confira-os-locais-de-prova-e-as-orientacoes-para-este-domingo/",
+   "resumo": "A Fundação Getulio Vargas (FGV), responsável pela aplicação do Exame de Suficiência do Conselho Federal de Contabilidade (CFC), divulga, nesta segunda-feira (7), os locais de prova da terceira edição do certame. Os locais, a data e o horário para a realização da prova…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-07T18:36:55.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T19:05:20.526Z"
+  },
+  {
+   "id": "1i6ztes",
+   "titulo": "INSS amplia atendimentos de avaliação social e perícia médica conectadas no estado do RJ",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-amplia-atendimentos-de-avaliacao-social-e-pericia-medica-conectadas-no-estado-do-rj",
+   "resumo": "Serviços são oferecidos em 46 Agências da Previdência Social, com atendimento remoto",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-07T18:15:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T19:05:20.526Z"
+  },
   {
    "id": "1upejn9",
    "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da CSLL",
@@ -2969,37 +3000,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-25T11:05:19.040Z"
-  },
-  {
-   "id": "1g1bhbs",
-   "titulo": "Empresas têm até 30 de novembro para pagar primeira parcela do 13º",
-   "link": "https://fenacon.org.br/noticias/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o/",
-   "resumo": "Benefício corresponde à metade do valor devido e não tem descontos Empresas e órgãos públicos têm até a próxima segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 aos trabalhadores que têm direito ao benefício. A gratificação natalina pode ser…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-25T03:31:23.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T04:04:47.663Z"
-  },
-  {
-   "id": "1fsj81w",
-   "titulo": "Parlamentares vão à Fazenda na quinta-feira destravar impasses da reforma tributária",
-   "link": "https://fenacon.org.br/reforma-tributaria/parlamentares-vao-a-fazenda-na-quinta-feira-destravar-impasses-da-reforma-tributaria/",
-   "resumo": "Em reunião da Frente Parlamentar do Empreendedorismo nesta terça-feira, 24, tributaristas defenderam que a alíquota da CBS seja de no máximo 10% para manter a neutralidade Parlamentares de frentes representativas do empreendedorismo e do setor de comércio e serviços vão se…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-25T03:30:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T04:04:47.663Z"
   }
  ]
 }
