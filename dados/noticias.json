@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T13:35:19.101Z",
+ "atualizadoEm": "2026-12-07T14:05:21.043Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T13:35:19.101Z"
+   "ultimaVez": "2026-12-07T14:05:21.043Z"
   }
  ],
  "noticias": [
+  {
+   "id": "i6i3ld",
+   "titulo": "Reforma Tributária e protagonismo dos profissionais da contabilidade são destaques da RBC nº 281",
+   "link": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
+   "resumo": "A ampliação do papel estratégico dos profissionais da contabilidade na implementação da Reforma Tributária do Consumo é o principal destaque da edição nº 281 da Revista Brasileira de Contabilidade (RBC), publicação editada pelo Conselho Federal de Contabilidade (CFC). A…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-07T13:58:56.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-07T14:05:21.043Z"
+  },
   {
    "id": "zemi4x",
    "titulo": "CDH envia ao governo sugestões sobre salários e auxílio-saúde de servidores",
@@ -2969,21 +2986,6 @@
    "titulo": "Mensagens atingidas por falha em Caixa Postal da Receita Federal serão reenviadas",
    "link": "https://fenacon.org.br/noticias/mensagens-atingidas-por-falha-em-caixa-postal-da-receita-federal-serao-reenviadas/",
    "resumo": "Problema foi identificado entre 9 e 11 de novembro; demais comunicações não foram afetadas A Receita Federal identificou uma falha que afetou o envio de algumas mensagens por meio da Caixa Postal, no período de 9/11, às 11h29, a 11/11, às 16h20. Em razão dessa falha, algumas…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-25T03:09:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T04:04:47.663Z"
-  },
-  {
-   "id": "1qnp9xg",
-   "titulo": "Receita Federal esclarece regras de compensação de tributos no RET e em sociedades em conta de participação",
-   "link": "https://fenacon.org.br/noticias/receita-federal-esclarece-regras-de-compensacao-de-tributos-no-ret-e-em-sociedades-em-conta-de-participacao/",
-   "resumo": "Solução de Consulta Cosit nº 184/2026 permite o uso de créditos próprios da incorporadora para quitar débitos do Regime Especial de Tributação, mas veda a compensação de débitos de SCP com créditos da sócia ostensiva Por Comunicação Fenacon A Receita Federal publicou, no…",
    "fonte": "fenacon",
    "fonteNome": "Fenacon",
    "sigla": "Fenacon",
