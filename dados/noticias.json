@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T20:35:18.936Z",
+ "atualizadoEm": "2026-12-07T21:05:18.297Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T20:35:18.936Z"
+   "ultimaVez": "2026-12-07T21:05:18.297Z"
   }
  ],
  "noticias": [
+  {
+   "id": "t47fs2",
+   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+   "resumo": "O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-07T20:49:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T21:05:18.297Z"
+  },
   {
    "id": "srsnfh",
    "titulo": "Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
@@ -2987,19 +3003,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T13:35:19.619Z"
-  },
-  {
-   "id": "brpmdv",
-   "titulo": "Confaz divulga preços médios de combustíveis para cálculo do ICMS",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/confaz-divulga-precos-medios-de-combustiveis-para-calculo-do-icms",
-   "resumo": "O Conselho Nacional de Política Fazendária (Confaz) publicou os novos valores do Preço Médio Ponderado ao Consumidor Final de combustíveis que serão usados pelos estados e pelo Distrito Federal a partir de 1º de dezembro de 2026. Os preços servem de referência para o cálculo…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-25T12:40:00.000Z",
-   "categorias": [],
-   "relevancia": 1,
-   "vistaEm": "2026-11-25T13:05:23.351Z"
   }
  ]
 }
