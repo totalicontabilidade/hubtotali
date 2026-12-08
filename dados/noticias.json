@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T19:05:19.784Z",
+ "atualizadoEm": "2026-12-08T19:35:19.363Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T19:05:19.784Z"
+   "ultimaVez": "2026-12-08T19:35:19.363Z"
   }
  ],
  "noticias": [
@@ -218,6 +218,39 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-08T16:05:20.873Z"
+  },
+  {
+   "id": "r5wdxd",
+   "titulo": "Receita Federal prorroga consulta pública sobre produtos da Zona Franca de Manaus para definição das alíquotas do IPI a partir de 2027",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027",
+   "resumo": "Contribuições poderão ser encaminhadas até 14 de dezembro de 2026.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-08T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T19:35:19.363Z"
+  },
+  {
+   "id": "re0ek",
+   "titulo": "Receita Federal prorroga prazo da consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+   "resumo": "As contribuições poderão ser encaminhadas até 13 de dezembro de 2026.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-08T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T19:35:19.363Z"
   },
   {
    "id": "ocuksk",
@@ -2972,37 +3005,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-26T12:35:19.009Z"
-  },
-  {
-   "id": "lyceyc",
-   "titulo": "CGNFS-e informa: disponibilizado no ambiente de testes o Release 2 das evoluções da Nota Técnica 009",
-   "link": "https://fenacon.org.br/reforma-tributaria/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009/",
-   "resumo": "A Secretaria-Executiva do Comitê Gestor da NFS-e (SE/CGNFS-e) informa que foi disponibilizado, em ambiente de Produção Restrita (homologação/testes), o Release 2 das evoluções previstas na Nota Técnica nº 009, versão 1.01, dando continuidade à implementação das adequações da…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T05:18:47.000Z",
-   "categorias": [
-    "reforma",
-    "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-26T10:05:20.813Z"
-  },
-  {
-   "id": "1pibh2l",
-   "titulo": "CCJ confirma aprovação de crime de fraude contábil no mercado de capitais",
-   "link": "https://fenacon.org.br/noticias/ccj-confirma-aprovacao-de-crime-de-fraude-contabil-no-mercado-de-capitais/",
-   "resumo": "A Comissão de Constituição e Justiça (CCJ) confirmou em turno suplementar, nesta quarta-feira (25), a aprovação do projeto que cria crime específico para a fraude contábil no mercado de valores mobiliários (como a bolsa de valores), com pena de dois a seis anos de reclusão, e…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T04:46:24.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T10:05:20.813Z"
   }
  ]
 }
