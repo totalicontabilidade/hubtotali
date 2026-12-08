@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T16:05:20.873Z",
+ "atualizadoEm": "2026-12-08T16:35:20.187Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T16:05:20.873Z"
+   "ultimaVez": "2026-12-08T16:35:20.187Z"
   }
  ],
  "noticias": [
@@ -169,6 +169,24 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-08T16:05:20.873Z"
+  },
+  {
+   "id": "ocuksk",
+   "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+   "resumo": "Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a população de baixa renda, simplificação de cadastros e…",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-08T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T16:35:20.187Z"
   },
   {
    "id": "14zqn3v",
@@ -2982,23 +3000,6 @@
    "categorias": [
     "reforma",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-26T10:05:20.813Z"
-  },
-  {
-   "id": "1lxbd78",
-   "titulo": "Vice-presidente da Fenacon analisa os riscos do aumento da carga tributária para o futuro do Brasil",
-   "link": "https://fenacon.org.br/noticias/vice-presidente-da-fenacon-analisa-os-riscos-do-aumento-da-carga-tributaria-para-o-futuro-do-brasil/",
-   "resumo": "O vice-presidente institucional da Fenacon, Diogo Chamun, assina o artigo “Brasil: um futuro em risco”, publicado no caderno Contab, do Jornal do Comércio. No texto, ele analisa o cenário de ampliação da carga tributária e seus possíveis efeitos sobre empresas, trabalhadores…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T03:00:30.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "contabil"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-26T10:05:20.813Z"
