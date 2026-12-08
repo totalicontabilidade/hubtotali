@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T21:35:18.854Z",
+ "atualizadoEm": "2026-12-08T21:52:39.194Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-08T21:35:18.854Z"
+   "ultimaVez": "2026-12-08T21:52:39.194Z"
   }
  ],
  "noticias": [
+  {
+   "id": "kvc3s7",
+   "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+   "link": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
+   "resumo": "Segundo representante da Receita Federal, cerca de 80% das empresas já destacam a contribuição nos documentos fiscais",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-08T21:33:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T21:52:39.194Z"
+  },
   {
    "id": "fs4sur",
    "titulo": "Atuação brasileira na AIC fortalece cooperação internacional e amplia perspectivas para a profissão contábil",
@@ -2988,22 +3004,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-26T18:35:17.748Z"
-  },
-  {
-   "id": "113mxw6",
-   "titulo": "Receita Federal e Polícia Militar de Minas Gerais flagram fábrica clandestina de cigarros em Capinópolis/MG",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-militar-de-minas-gerais-flagram-fabrica-clandestina-de-cigarros-em-capinopolis-mg",
-   "resumo": "Ação conjunta é realizada na zona rural do município para desarticular a estrutura e interromper a fabricação ilegal de cigarros.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-26T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-26T15:35:19.249Z"
   }
  ]
 }
