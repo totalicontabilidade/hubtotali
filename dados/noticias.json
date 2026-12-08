@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T17:35:18.949Z",
+ "atualizadoEm": "2026-12-08T18:05:19.994Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T17:35:18.949Z"
+   "ultimaVez": "2026-12-08T18:05:19.994Z"
   }
  ],
  "noticias": [
+  {
+   "id": "4uvaoq",
+   "titulo": "Honra e reconhecimento: CFC homenageia personalidades que contribuem para o fortalecimento da contabilidade brasileira",
+   "link": "https://cfc.org.br/noticias/honra-e-reconhecimento-cfc-homenageia-personalidades-que-contribuem-para-o-fortalecimento-da-contabilidade-brasileira/",
+   "resumo": "A defesa das prerrogativas profissionais, o protagonismo da contabilidade na Reforma Tributária, o aprimoramento da gestão pública e a construção de alianças estratégicas marcaram a sessão plenária especial do Conselho Federal de Contabilidade (CFC), realizada na manhã desta…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-08T17:58:01.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-08T18:05:19.994Z"
+  },
   {
    "id": "n2u3xe",
    "titulo": "Daniel Coêlho é homenageado pelo CFC por sua contribuição à classe contábil",
@@ -2983,23 +3000,6 @@
    "categorias": [
     "reforma",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-26T10:05:20.813Z"
-  },
-  {
-   "id": "t6l19z",
-   "titulo": "Susep apresenta orientações ao mercado sobre impactos da Reforma Tributária",
-   "link": "https://fenacon.org.br/reforma-tributaria/susep-apresenta-orientacoes-ao-mercado-sobre-impactos-da-reforma-tributaria/",
-   "resumo": "Grupo de Trabalho analisou efeitos das novas regras sobre os mercados supervisionados e definiu medidas para orientar a adaptação das entidades A Superintendência de Seguros Privados (Susep) concluiu os trabalhos do Grupo de Trabalho (GT) instituído para analisar os impactos…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T03:22:33.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "trabalhista"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-26T10:05:20.813Z"
