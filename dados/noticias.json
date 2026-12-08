@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T13:35:21.540Z",
+ "atualizadoEm": "2026-12-08T14:05:21.588Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 17,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "quantas": 16,
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T13:35:21.540Z"
+   "ultimaVez": "2026-12-08T14:05:21.588Z"
   }
  ],
  "noticias": [
+  {
+   "id": "l9d45j",
+   "titulo": "Do contrabando ao campo: Receita Federal inaugura projeto pioneiro de sustentabilidade no Espírito Santo",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/do-contrabando-ao-campo-receita-federal-inaugura-projeto-pioneiro-de-sustentabilidade-no-espirito-santo",
+   "resumo": "Iniciativa do Programa Receita Cidadã possibilitará o reaproveitamento de cigarros apreendidos para a produção de fertilizantes orgânicos, beneficiando a pesquisa científica e a agricultura familiar.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-08T14:05:24.216Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-08T14:05:21.588Z"
+  },
   {
    "id": "16qiez6",
    "titulo": "Ao vivo: CAE debate cálculo da alíquota da CBS - 8/12/26",
@@ -2988,22 +3004,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T19:35:18.657Z"
-  },
-  {
-   "id": "i0ppvb",
-   "titulo": "Comissão de Orçamento aprova relatório que eleva em R$ 37,1 bilhões a previsão de receita para 2027",
-   "link": "https://www.camara.leg.br/noticias/1322856-comissao-de-orcamento-aprova-relatorio-que-eleva-em-r-371-bilhoes-a-previsao-de-receita-para-2027",
-   "resumo": "Relatório prevê redução dos recursos administrados pela Receita Federal e aumento da receita com royalties de petróleo",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-25T18:27:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T18:35:23.406Z"
   }
  ]
 }
