@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-07T22:35:26.408Z",
+ "atualizadoEm": "2026-12-08T10:05:23.349Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,105 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-07T22:35:26.408Z"
+   "ultimaVez": "2026-12-08T10:05:23.349Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ljxsxh",
+   "titulo": "NFS-e: releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 08 de dezembro",
+   "link": "https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/",
+   "resumo": "A Secretaria-Executiva do Comitê Gestor da NFS-e (SE/CGNFS-e) informa que as evoluções previstas na Nota Técnica 009 (NT009) avançam para uma nova etapa de implantação. Conforme cronograma divulgado aqui, os Releases 1, 2 e 3 serão disponibilizados em ambiente de Produção em…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T06:18:12.000Z",
+   "categorias": [
+    "reforma",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T10:05:23.349Z"
+  },
+  {
+   "id": "lwhj1o",
+   "titulo": "Fenacon assina moção conjunta pela valorização da perícia contábil",
+   "link": "https://fenacon.org.br/noticias/fenacon-assina-mocao-conjunta-pela-valorizacao-da-pericia-contabil/",
+   "resumo": "Diretora Cleide Barreto representou a Federação na assinatura do documento, realizada durante o encerramento da Conferência Nacional de Perícia Contábil, em Brasília A Fenacon participou da assinatura da Moção Conjunta das Entidades Representativas da Profissão Contábil pela…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T05:37:18.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T10:05:23.349Z"
+  },
+  {
+   "id": "1mal8zj",
+   "titulo": "Instrução normativa reúne regras para pedidos de benefícios fiscais e regimes especiais",
+   "link": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/",
+   "resumo": "Publicada pela Receita Federal, IN RFB nº 2.352/2026 define procedimentos digitais e critérios de análise para solicitações relacionadas a incentivos tributários e créditos financeiros Por Comunicação Fenacon A Receita Federal publicou, em 4 de dezembro de 2026, a Instrução…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T04:56:35.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T10:05:23.349Z"
+  },
+  {
+   "id": "13u0yg1",
+   "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
+   "link": "https://fenacon.org.br/noticias/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/",
+   "resumo": "Governo estima economia de até R$ 78 bilhões com novas medidas A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T04:28:26.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T10:05:23.349Z"
+  },
+  {
+   "id": "15a8fkc",
+   "titulo": "Receita Federal defere 376 mil pedidos de opção pelo Simples Nacional para 2027",
+   "link": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/",
+   "resumo": "Solicitações aceitas representam cerca de 57% do total recebido; empresas ainda podem cancelar a escolha pelo regime até 20 de dezembro Por Comunicação Fenacon A Receita Federal deferiu 376 mil solicitações de opção pelo Simples Nacional para 2027, de um total de 657 mil…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T04:08:46.000Z",
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T10:05:23.349Z"
+  },
+  {
+   "id": "56fgpk",
+   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+   "link": "https://fenacon.org.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
+   "resumo": "Decreto abrangerá novas aplicações e busca regular mercado de títulos O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T03:05:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T10:05:23.349Z"
+  },
   {
    "id": "1phpi1x",
    "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
@@ -157,22 +252,6 @@
    "vistaEm": "2026-12-07T22:05:19.636Z"
   },
   {
-   "id": "t47fs2",
-   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
-   "resumo": "O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-07T20:49:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T21:05:18.297Z"
-  },
-  {
    "id": "srsnfh",
    "titulo": "Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
    "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
@@ -187,21 +266,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-07T20:35:18.936Z"
-  },
-  {
-   "id": "3u2jb1",
-   "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
-   "resumo": "A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano está sendo anunciado pelo ministro do Planejamento e Orçamento, Bruno Moretti, o ministro da…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-07T19:40:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T20:05:20.450Z"
   },
   {
    "id": "opesgw",
@@ -2938,73 +3002,6 @@
     "trabalhista"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-11-25T18:05:18.628Z"
-  },
-  {
-   "id": "1mumafp",
-   "titulo": "Delegacia de Maiores Contribuintes no Rio de Janeiro recebe liderança global da Shell e reforça avanços do Programa Confia",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/delegacia-de-maiores-contribuintes-no-rio-de-janeiro-recebe-lideranca-global-da-shell-e-reforca-avancos-do-programa-confia",
-   "resumo": "Encontro destacou os benefícios da conformidade cooperativa, a segurança jurídica e o fortalecimento da relação de confiança entre a Receita Federal e grandes contribuintes.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-25T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T19:05:20.570Z"
-  },
-  {
-   "id": "1gl55t1",
-   "titulo": "Receita Federal realiza live sobre o novo PGDAS no contexto da Reforma Tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-realiza-live-sobre-o-novo-pgdas-no-contexto-da-reforma-tributaria",
-   "resumo": "Transmissão ao vivo nesta quinta-feira (26), às 15h, abordará a implementação do sistema, os impactos para optantes pelo Simples Nacional e as adequações necessárias nos sistemas contábeis e fiscais.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-25T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T19:52:13.154Z"
-  },
-  {
-   "id": "1gb4a8j",
-   "titulo": "PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã/RS por calamidade pública",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica",
-   "resumo": "Medidas valem para contribuintes domiciliados no município gaúcho e incluem adiamento de parcelas para 2027 e suspensão de protestos por 90 dias",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-25T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T22:05:18.108Z"
-  },
-  {
-   "id": "dxddz5",
-   "titulo": "A RFB e a Receita e Alfândega de Sua Majestade (HMRC), do Reino Unido, assinaram hoje, em Fortaleza, um novo acordo de cooperação aduaneira",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/a-rfb-e-a-receita-e-alfandega-de-sua-majestade-hmrc-do-reino-unido-assinaram-hoje-em-fortaleza-um-novo-acordo-de-cooperacao-aduaneira",
-   "resumo": "A iniciativa fortalece a parceria estratégica entre os dois países, amplia a troca de informações e reforça o combate a fraudes e ilícitos no comércio internacional.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-25T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
    "vistaEm": "2026-11-25T18:05:18.628Z"
   }
  ]
