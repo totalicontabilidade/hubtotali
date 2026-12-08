@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T15:05:19.148Z",
+ "atualizadoEm": "2026-12-08T16:05:20.873Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T15:05:19.148Z"
+   "ultimaVez": "2026-12-08T16:05:20.873Z"
   }
  ],
  "noticias": [
+  {
+   "id": "58omxq",
+   "titulo": "Prazo para recursos contra resultado da prova discursiva nesta terça-feira",
+   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-resultado-da-prova-discursiva-nesta-terca-feira/",
+   "resumo": "Os participantes da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 têm até as 19h (horário de Brasília) desta terça-feira, 8 de dezembro, para protocolar recursos contra o resultado preliminar da prova discursiva. O pedido deve ser enviado exclusivamente pelo…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-08T15:47:48.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T16:05:20.873Z"
+  },
+  {
+   "id": "4edgpc",
+   "titulo": "Transação Tributária - Receita Federal amplia opções de negociação de débitos e simplifica procedimentos",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
+   "resumo": "Novas medidas permitem mais flexibilidade para regularização fiscal, ampliam o alcance da negociação simplificada e fortalecem a segurança dos acordos celebrados.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-08T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-08T16:05:20.873Z"
+  },
   {
    "id": "14zqn3v",
    "titulo": "Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo dos programas Operador Econômico Autorizado (OEA)",
@@ -2971,39 +3002,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-26T10:05:20.813Z"
-  },
-  {
-   "id": "j9hcxz",
-   "titulo": "Presidente da Fenacon assina capítulo em livro da Academia Paulista de Contabilidade",
-   "link": "https://fenacon.org.br/noticias/presidente-da-fenacon-assina-capitulo-em-livro-da-academia-paulista-de-contabilidade/",
-   "resumo": "Nova publicação da Academia Paulista de Contabilidade! O livro “Desafios Contemporâneos na Contabilidade” traz análises essenciais sobre temas de grande relevância para o setor, como a Reforma Tributária, Inteligência Artificial e Sustentabilidade. O presidente da Fenacon…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T02:18:58.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-26T02:44:30.181Z"
-  },
-  {
-   "id": "pll08f",
-   "titulo": "Conselhos federais e ministros do TCU discutem regras de fiscalização em mesa-redonda na FGV",
-   "link": "https://cfc.org.br/noticias/conselhos-federais-e-ministros-do-tcu-discutem-regras-de-fiscalizacao-em-mesa-redonda-na-fgv/",
-   "resumo": "Promovido pela FGV Conhecimento em parceria com o CFC, encontro debateu diretrizes de controle externo, governança e segurança jurídica dos conselhos profissionais. Presidentes de conselhos federais de profissões regulamentadas e ministros do Tribunal de Contas da União (TCU)…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-25T21:25:04.000Z",
-   "categorias": [
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T21:35:17.924Z"
   }
  ]
 }
