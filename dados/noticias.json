@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T12:05:20.190Z",
+ "atualizadoEm": "2026-12-08T12:35:18.414Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T12:05:20.190Z"
+   "ultimaVez": "2026-12-08T12:35:18.414Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1safspp",
+   "titulo": "Proposta de cidadã obriga divulgação de salário em vaga de emprego",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proposta-de-cidada-obriga-divulgacao-de-salario-em-vaga-de-emprego",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-08T12:32:20.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T12:35:18.414Z"
+  },
   {
    "id": "1phpi1x",
    "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
@@ -2986,22 +3002,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T15:35:24.856Z"
-  },
-  {
-   "id": "1smkspb",
-   "titulo": "Receita Federal encontra 7 pistolas de 9 mm em caixas de sabão em pó e em módulo de som durante fiscalização de remessas postais em Foz do Iguaçu",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-encontra-7-pistolas-de-9-mm-em-caixas-de-sabao-em-po-e-em-modulo-de-som-durante-fiscalizacao-de-remessas-postais-em-foz-do-iguacu",
-   "resumo": "A fiscalização identificou sete armas de diferentes origens e 12 carregadores ocultos em encomendas destinadas aos estados do Rio de Janeiro e de Minas Gerais.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-25T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T17:35:18.365Z"
   }
  ]
 }
