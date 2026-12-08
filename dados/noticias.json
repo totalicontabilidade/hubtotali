@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T12:35:18.414Z",
+ "atualizadoEm": "2026-12-08T13:05:20.079Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-08T12:35:18.414Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-08T13:05:20.079Z"
   }
  ],
  "noticias": [
@@ -154,6 +154,21 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-08T12:35:18.414Z"
+  },
+  {
+   "id": "hsoieb",
+   "titulo": "BPC faz 30 anos com recorde de beneficiados e menor tempo entre pedido e concessão",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/bpc-completa-30-anos-e-tempo-medio-de-decisao-cai-para-37-dias",
+   "resumo": "Benefício garante um salário mínimo por mês a pessoas idosas e com deficiência de baixa renda. Prazo médio de análise era de 104 dias e caiu para 37. Hoje, são 689.101 beneficiados. Saiba quem tem direito e como solicitar.",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-08T12:30:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T13:05:20.079Z"
   },
   {
    "id": "1phpi1x",
@@ -2987,21 +3002,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T18:35:23.406Z"
-  },
-  {
-   "id": "1ccihw6",
-   "titulo": "CFC disponibiliza capacitação completa sobre Contabilidade Imobiliária e de Construtoras",
-   "link": "https://cfc.org.br/noticias/cfc-disponibiliza-capacitacao-completa-sobre-contabilidade-imobiliaria-e-de-construtoras/",
-   "resumo": "O último módulo da Qualificação Avançada em Contabilidade Imobiliária e Construtoras – Aspectos Relevantes e Modelagem está liberado na Plataforma EduCont do Sistema CFC/CRCs. Composta de sete aulas, a formação completa soma 7 pontos no Programa de Educação Profissional…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-25T15:12:49.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T15:35:24.856Z"
   }
  ]
 }
