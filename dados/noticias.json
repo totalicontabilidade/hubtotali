@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T18:05:19.994Z",
+ "atualizadoEm": "2026-12-08T19:05:19.784Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T18:05:19.994Z"
+   "ultimaVez": "2026-12-08T19:05:19.784Z"
   }
  ],
  "noticias": [
+  {
+   "id": "svndsf",
+   "titulo": "Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas",
+   "link": "https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas",
+   "resumo": "Em audiência, representantes de organizações da sociedade civil criticaram a cobrança de tributos",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-08T18:36:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T19:05:19.784Z"
+  },
   {
    "id": "4uvaoq",
    "titulo": "Honra e reconhecimento: CFC homenageia personalidades que contribuem para o fortalecimento da contabilidade brasileira",
@@ -2986,22 +3002,6 @@
     "legislacao"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-11-26T10:05:20.813Z"
-  },
-  {
-   "id": "1gji6io",
-   "titulo": "CNC alerta para impactos da alíquota de 11,3% da CBS no setor de serviços",
-   "link": "https://fenacon.org.br/reforma-tributaria/cnc-alerta-para-impactos-da-aliquota-de-113-da-cbs-no-setor-de-servicos/",
-   "resumo": "Em audiência pública na Câmara dos Deputados, Confederação questionou critérios utilizados no cálculo da alíquota de referência para 2027 e defendeu maior segurança jurídica na implementação da reforma tributária Os possíveis impactos da reforma tributária no setor de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T03:49:23.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-11-26T10:05:20.813Z"
   }
  ]
