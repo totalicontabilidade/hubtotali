@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T20:05:20.794Z",
+ "atualizadoEm": "2026-12-08T20:35:18.275Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 16,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "quantas": 17,
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,58 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-08T20:05:20.794Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-08T20:35:18.275Z"
   }
  ],
  "noticias": [
+  {
+   "id": "e3jygu",
+   "titulo": "CFC encerra calendário de reuniões plenárias de 2026 com avanços para a profissão contábil",
+   "link": "https://cfc.org.br/noticias/cfc-encerra-calendario-de-reunioes-plenarias-de-2026-com-avancos-para-a-profissao-contabil/",
+   "resumo": "Na 1.139ª Reunião Plenária Ordinária, vice-presidências apresentaram as principais entregas do ano e as perspectivas de atuação para 2027 Ampliação das ações de qualificação profissional, crescimento no número de profissionais registrados, modernização da gestão e…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-08T20:29:01.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T20:35:18.275Z"
+  },
+  {
+   "id": "1ulzzlt",
+   "titulo": "Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
+   "link": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
+   "resumo": "Paulo Pimenta afirma que medidas miram altas rendas, prevê votação ainda nesta semana e anuncia projeto para regulamentar supersalários",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-08T20:18:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T20:35:18.275Z"
+  },
+  {
+   "id": "e3nnck",
+   "titulo": "INSS divulga o calendário de pagamentos de aposentadorias e pensões de 2027",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
+   "resumo": "O Instituto já definiu as datas. Confira também como consultar. Versão em formato PDF pode ser acessada também pelo aplicativo Meu INSS",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-08T19:01:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T20:35:18.275Z"
+  },
   {
    "id": "1uzmw0j",
    "titulo": "Ideias para regulamentar imposto das altas rendas e dos lucros? Receita quer saber",
@@ -2958,54 +3005,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-11-26T20:05:18.821Z"
-  },
-  {
-   "id": "1hdpppu",
-   "titulo": "Sem surpresas na alfândega: Receita Federal publica quadro inédito de bagagem e esclarece limites de compras na chegada ao Brasil",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/sem-surpresas-na-alfandega-receita-federal-publica-quadro-inedito-de-bagagem-e-esclarece-limites-de-compras-na-chegada-ao-brasil",
-   "resumo": "Nova versão do Guia do Viajante traz passo a passo para todas as situações com bagagens, consolida regras para equipamentos de mobilidade e embarcações recreativas, renova a versão em inglês (Traveller's Guide) e anuncia futura Inteligência Artificial.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-26T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-26T20:35:20.406Z"
-  },
-  {
-   "id": "40fl6l",
-   "titulo": "CFC defende regulamentação do Conselho de Gestão Fiscal para aprimorar a qualidade do gasto público",
-   "link": "https://cfc.org.br/noticias/cfc-defende-regulamentacao-do-conselho-de-gestao-fiscal-para-aprimorar-a-qualidade-do-gasto-publico/",
-   "resumo": "A regulamentação do Conselho de Gestão Fiscal (CGF) foi tema da audiência pública realizada na manhã desta quinta-feira (26), no Senado Federal. O Conselho Federal de Contabilidade (CFC) foi representado pelo conselheiro José Luiz Marques Barreto. Promovida pela Comissão de…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-26T14:22:03.000Z",
-   "categorias": [
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T14:35:19.478Z"
-  },
-  {
-   "id": "1fhszvh",
-   "titulo": "CFC publica resultado do Prêmio Olivio Koliver e destaca pesquisa sobre hedge no agronegócio",
-   "link": "https://cfc.org.br/noticias/cfc-publica-resultado-do-premio-olivio-koliver-e-destaca-pesquisa-sobre-hedge-no-agronegocio/",
-   "resumo": "“Estratégias de proteção do resultado no agronegócio: prática do hedge econômico e adoção do hedge accounting” é o artigo vencedor da edição 2025 do Prêmio Olivio Koliver, promovido pelo Conselho Federal de Contabilidade (CFC). O resultado foi publicado no Diário Oficial da…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-26T13:14:48.000Z",
-   "categorias": [
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T13:35:19.106Z"
   }
  ]
 }
