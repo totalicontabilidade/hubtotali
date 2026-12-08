@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T10:05:23.349Z",
+ "atualizadoEm": "2026-12-08T10:35:18.867Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T10:05:23.349Z"
+   "ultimaVez": "2026-12-08T10:35:18.867Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1r3pcof",
+   "titulo": "Receita Federal transforma mercadorias apreendidas em soluções de mobilidade e inclusão social em MS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-transforma-mercadorias-apreendidas-em-solucoes-de-mobilidade-e-inclusao-social-em-ms",
+   "resumo": "Parceria com a Uems e empresas de Mundo Novo viabiliza a entrega de 20 cadeiras de rodas motorizadas e dez motos adaptadas, beneficiando pessoas com deficiência e catadores autônomos.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-08T10:35:20.449Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-08T10:35:18.867Z"
+  },
   {
    "id": "1ljxsxh",
    "titulo": "NFS-e: releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 08 de dezembro",
@@ -2986,23 +3002,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-25T17:35:18.365Z"
-  },
-  {
-   "id": "e9sohn",
-   "titulo": "Brazil’s Federal Revenue Service and His Majesty’s Revenue and Customs (HMRC) signed a new customs cooperation agreement today in Fortaleza",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/brazil2019s-federal-revenue-service-and-his-majesty2019s-revenue-and-customs-hmrc-signed-a-new-customs-cooperation-agreement-today-in-fortaleza",
-   "resumo": "The initiative strengthens the strategic partnership between the two countries, expands information sharing, and reinforces efforts to combat fraud and illicit activities in international trade.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-25T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-25T18:05:18.628Z"
   }
  ]
 }
