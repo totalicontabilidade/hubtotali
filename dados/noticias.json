@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T10:35:18.867Z",
+ "atualizadoEm": "2026-12-08T11:05:19.959Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T10:35:18.867Z"
+   "ultimaVez": "2026-12-08T11:05:19.959Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1phpi1x",
+   "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+   "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+   "resumo": "Kayo Magalhães / Câmara dos Deputados Deputado Paulo Guedes, que pediu a audiência A Comissão de Finanças e Tributação da Câmara dos Deputados debate, nesta terça-feira (8), a implementação da reforma tributária do consumo. A audiência pública será as 14 horas, no plenário 4,…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-08T10:40:00.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-07T22:05:19.636Z"
+  },
   {
    "id": "1r3pcof",
    "titulo": "Receita Federal transforma mercadorias apreendidas em soluções de mobilidade e inclusão social em MS",
@@ -249,23 +266,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "1phpi1x",
-   "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
-   "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
-   "resumo": "Kayo Magalhães / Câmara dos Deputados Deputado Paulo Guedes, que pediu a audiência A Comissão de Finanças e Tributação da Câmara dos Deputados debate, nesta terça-feira (8), a implementação da reforma tributária do consumo. A audiência pública será as 14 horas, no plenário 4,…",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-07T22:01:00.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T22:05:19.636Z"
   },
   {
    "id": "srsnfh",
