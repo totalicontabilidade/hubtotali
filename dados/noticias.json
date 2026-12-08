@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T16:35:20.187Z",
+ "atualizadoEm": "2026-12-08T17:05:21.247Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T16:35:20.187Z"
+   "ultimaVez": "2026-12-08T17:05:21.247Z"
   }
  ],
  "noticias": [
+  {
+   "id": "n2u3xe",
+   "titulo": "Daniel Coêlho é homenageado pelo CFC por sua contribuição à classe contábil",
+   "link": "https://fenacon.org.br/noticias/daniel-coelho-e-homenageado-pelo-cfc-por-sua-contribuicao-a-classe-contabil/",
+   "resumo": "Reconhecimento integra as comemorações pelos 80 anos do Sistema CFC/CRCs e destaca a trajetória de liderança e representatividade institucional do presidente da Fenacon Gestão 2022-2026 Durante o Momento Institucional da Reunião Plenária do Conselho Federal de Contabilidade…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-08T16:38:39.000Z",
+   "categorias": [
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-08T17:05:21.247Z"
+  },
   {
    "id": "58omxq",
    "titulo": "Prazo para recursos contra resultado da prova discursiva nesta terça-feira",
@@ -2984,22 +3000,6 @@
     "reforma",
     "tributos",
     "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-26T10:05:20.813Z"
-  },
-  {
-   "id": "1odi47n",
-   "titulo": "Reforma Tributária pelo Brasil encerra agenda na Região Sul com encontro em Capivari de Baixo",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-encerra-agenda-na-regiao-sul-com-encontro-em-capivari-de-baixo/",
-   "resumo": "Evento em Santa Catarina reuniu profissionais e empresários contábeis para discutir os impactos práticos das mudanças tributárias e os desafios para empresas e escritórios A última etapa do projeto Reforma Tributária pelo Brasil na Região Sul foi realizada nesta terça-feira…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-26T03:11:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-26T10:05:20.813Z"
