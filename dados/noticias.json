@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T20:35:18.275Z",
+ "atualizadoEm": "2026-12-08T21:05:18.592Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-08T20:35:18.275Z"
+   "ultimaVez": "2026-12-08T21:05:18.592Z"
   }
  ],
  "noticias": [
+  {
+   "id": "fs4sur",
+   "titulo": "Atuação brasileira na AIC fortalece cooperação internacional e amplia perspectivas para a profissão contábil",
+   "link": "https://cfc.org.br/noticias/atuacao-brasileira-na-aic-fortalece-cooperacao-internacional-e-amplia-perspectivas-para-a-profissao-contabil/",
+   "resumo": "O diretor nacional da Associação Interamericana de Contabilidade (AIC) e vice-presidente Técnico do Conselho Federal de Contabilidade (CFC) na gestão de 2022 a 2025, Wellington do Carmo Cruz, apresentou na reunião Plenária do CFC um balanço das atividades desenvolvidas pela…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-08T20:39:36.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T21:05:18.592Z"
+  },
   {
    "id": "e3jygu",
    "titulo": "CFC encerra calendário de reuniões plenárias de 2026 com avanços para a profissão contábil",
@@ -348,6 +363,22 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-08T15:05:19.148Z"
+  },
+  {
+   "id": "1576zi",
+   "titulo": "Parada Programada do Serviços de Compartilhamento de Dados Fiscais (Compartilha Receita)",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/parada-programada-do-servicos-de-compartilhamento-de-dados-fiscais-compartilha-receita",
+   "resumo": "A Receita Federal informa que o Serpro realizará uma manutenção programada em sua infraestrutura tecnológica com o objetivo de modernizar a infraestrutura e aprimorar a sustentação dos serviços.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-08T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-08T21:05:18.592Z"
   },
   {
    "id": "sxhzd6",
@@ -2973,38 +3004,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-26T15:35:19.249Z"
-  },
-  {
-   "id": "pkb3xg",
-   "titulo": "Receita Federal e Polícia Civil apreendem 700 kg de skunk ocultos em carga de sucata plástica em Fortaleza",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-policia-civil-apreendem-700-kg-de-skunk-ocultos-em-carga-de-sucata-plastica-em-fortaleza",
-   "resumo": "A Operação Rotas Amazônicas resulta em apreensão de drogas do tipo skunk, em ação integrada da Receita Federal e Polícia Civil do Estado do Ceará.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-26T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-26T16:35:20.558Z"
-  },
-  {
-   "id": "jdbfn5",
-   "titulo": "Receita Federal apreende mil remessas internacionais com entorpecentes na Alfândega de Viracopos em 2026",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-apreende-mil-remessas-internacionais-com-entorpecentes-na-alfandega-de-viracopos-em-2026",
-   "resumo": "Resultado supera em mais de 66% o recorde registrado em 2025 e totaliza 1,6 tonelada de drogas apreendidas.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-26T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-26T20:05:18.821Z"
   }
  ]
 }
