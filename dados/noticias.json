@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T19:35:19.363Z",
+ "atualizadoEm": "2026-12-08T20:05:20.794Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-08T19:35:19.363Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-08T20:05:20.794Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1uzmw0j",
+   "titulo": "Ideias para regulamentar imposto das altas rendas e dos lucros? Receita quer saber",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+   "resumo": "Órgão prolonga até domingo, 13 de dezembro, para interessados enviarem propostas para consulta pública sobre o tema. Saiba como participar.",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-08T19:00:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T20:05:20.794Z"
+  },
   {
    "id": "svndsf",
    "titulo": "Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas",
@@ -2990,21 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-26T13:35:19.106Z"
-  },
-  {
-   "id": "gjhbx5",
-   "titulo": "Evento debate desafios e perspectivas da contabilidade regulatória no Brasil",
-   "link": "https://cfc.org.br/noticias/evento-debate-desafios-e-perspectivas-da-contabilidade-regulatoria-no-brasil/",
-   "resumo": "Os profissionais da contabilidade que atuam em empresas com atividades sujeitas à regulação tarifária terão a oportunidade de aprofundar seus conhecimentos sobre a IFRS 20 e os desafios relacionados à sua implementação. No dia 1º de dezembro de 2026, a Fundação de Apoio aos…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-26T12:12:18.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T12:35:19.009Z"
   }
  ]
 }
