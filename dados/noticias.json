@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T13:05:20.079Z",
+ "atualizadoEm": "2026-12-08T13:35:21.540Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-08T13:05:20.079Z"
+   "ultimaVez": "2026-12-08T13:35:21.540Z"
   }
  ],
  "noticias": [
+  {
+   "id": "16qiez6",
+   "titulo": "Ao vivo: CAE debate cálculo da alíquota da CBS - 8/12/26",
+   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-debate-calculo-da-aliquota-da-cbs-8-12-26",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-08T13:08:59.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-08T13:35:21.540Z"
+  },
   {
    "id": "1safspp",
    "titulo": "Proposta de cidadã obriga divulgação de salário em vaga de emprego",
@@ -2984,21 +3001,6 @@
    "categorias": [
     "tributos",
     "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-25T18:35:23.406Z"
-  },
-  {
-   "id": "1vqq2dx",
-   "titulo": "Falta uma semana para evento nacional de perícia contábil",
-   "link": "https://cfc.org.br/noticias/falta-uma-semana-para-evento-nacional-de-pericia-contabil/",
-   "resumo": "Na próxima quarta-feira (2), acontece a Conferência Nacional de Perícia Contábil (CNPC). Realizado na modalidade híbrida, com atividades presenciais em Brasília/DF, o evento gera 13 pontos para o Programa de Educação Profissional Continuada (PEPC) para peritos. Ao todo, a…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-25T18:06:44.000Z",
-   "categorias": [
-    "contabil"
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-25T18:35:23.406Z"
