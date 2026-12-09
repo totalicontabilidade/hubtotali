@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T22:05:21.160Z",
+ "atualizadoEm": "2026-12-09T22:35:20.155Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "sefaz-se",
@@ -99,16 +99,16 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-09T21:35:19.159Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T22:05:21.160Z"
+   "ultimaVez": "2026-12-09T22:35:20.155Z"
   }
  ],
  "noticias": [
+  {
+   "id": "16d7o3b",
+   "titulo": "Isenção para transporte aquaviário no Norte e no Nordeste vai à sanção",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/isencao-para-transporte-aquaviario-no-norte-e-no-nordeste-vai-a-sancao",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-09T22:25:37.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T22:35:20.155Z"
+  },
   {
    "id": "1adl99a",
    "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
@@ -2987,21 +3003,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-27T20:05:19.086Z"
-  },
-  {
-   "id": "2z6tb7",
-   "titulo": "Ibracon promove Hackathon para promover desafios entre alunos e professores de Ciências Contábeis",
-   "link": "https://cfc.org.br/noticias/ibracon-promove-hackathon-para-desafiar-estudantes-de-ciencias-contabeis/",
-   "resumo": "Instituições de Ensino Superior já podem inscrever suas equipes na competição Transformar ideias em soluções para os desafios da Auditoria Independente é a proposta da 5ª edição do Hackathon do Ibracon, que está com inscrições abertas para Instituições de Ensino Superior…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-27T19:27:36.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-27T19:35:21.877Z"
   }
  ]
 }
