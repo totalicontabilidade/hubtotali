@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T12:35:17.654Z",
+ "atualizadoEm": "2026-12-09T14:05:20.502Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T12:35:17.654Z"
+   "ultimaVez": "2026-12-09T14:05:20.502Z"
   }
  ],
  "noticias": [
+  {
+   "id": "qb1z4j",
+   "titulo": "Câmara pode votar projeto do novo pacote fiscal nesta quarta-feira",
+   "link": "https://www.camara.leg.br/noticias/1327581-camara-pode-votar-projeto-do-novo-pacote-fiscal-nesta-quarta-feira",
+   "resumo": "Também estão na pauta do Plenário o Estatuto do Aprendiz e a proposta que concede isenções tributárias a serviços ligados à Copa do Mundo Feminina de Futebol",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-09T13:57:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T14:05:20.502Z"
+  },
+  {
+   "id": "4vf22k",
+   "titulo": "Unidade, protagonismo e valorização profissional norteiam estratégias do Sistema CFC/CRCs para 2027",
+   "link": "https://cfc.org.br/noticias/unidade-protagonismo-e-valorizacao-profissional-norteiam-estrategias-do-sistema-cfc-crcs-para-2027/",
+   "resumo": "Ampliar a valorização dos profissionais da contabilidade, fortalecer a representatividade da classe contábil e consolidar a participação da profissão nas grandes decisões do País estão entre as prioridades do Sistema CFC/CRCs para 2027. Essas diretrizes marcaram a abertura da…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T13:44:16.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T14:05:20.502Z"
+  },
   {
    "id": "uoc050",
    "titulo": "Dia Internacional de Combate à Corrupção reforça compromisso com a integridade",
@@ -2969,35 +3000,6 @@
     "legislacao"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-11-27T10:05:17.684Z"
-  },
-  {
-   "id": "17rqui1",
-   "titulo": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
-   "link": "https://fenacon.org.br/reforma-tributaria/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga/",
-   "resumo": "A Instituição Fiscal Independente (IFI) entregou nesta quinta-feira (26) à assessoria do senador Eduardo Braga (MDB-AM) uma Nota Técnica sobre a alíquota da Contribuição sobre Bens e Serviços (CBS), instituída pela Reforma Tributária. O texto tem o objetivo de aumentar a…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T03:23:01.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T10:05:17.684Z"
-  },
-  {
-   "id": "1sx16yk",
-   "titulo": "Trabuco aceita convite de Lula para comandar a Fazenda, diz Planalto",
-   "link": "https://fenacon.org.br/noticias/trabuco-aceita-convite-de-lula-para-comandar-a-fazenda-diz-planalto/",
-   "resumo": "Presidente do conselho do Bradesco assume pasta no 4º mandato de Lula O Palácio do Planalto confirmou, em nota, que o banqueiro Luiz Carlos Trabuco Cappi, de 75 anos, aceitou o convite do presidente Luiz Inácio Lula da Silva para comandar o Ministério da Fazenda no próximo…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T03:07:04.000Z",
-   "categorias": [],
-   "relevancia": 2,
    "vistaEm": "2026-11-27T10:05:17.684Z"
   }
  ]
