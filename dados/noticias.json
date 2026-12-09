@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T15:35:26.192Z",
+ "atualizadoEm": "2026-12-09T16:05:28.513Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T15:35:26.192Z"
+   "ultimaVez": "2026-12-09T16:05:28.513Z"
   }
  ],
  "noticias": [
+  {
+   "id": "z2kqbj",
+   "titulo": "Comissão debate impactos de regras do Banco Central para operações com ativos virtuais",
+   "link": "https://www.camara.leg.br/noticias/1327096-comissao-debate-impactos-de-regras-do-banco-central-para-operacoes-com-ativos-virtuais",
+   "resumo": "Vinicius Loures / Câmara dos Deputados Murilo Galdino propôs a realização da audiência A Comissão de Finanças e Tributação realiza audiência pública na quinta-feira (10) para discutir os impactos das regras definidas pelo Banco Central para o mercado de ativos virtuais no…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-09T16:00:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T16:05:28.513Z"
+  },
   {
    "id": "1nyrcd3",
    "titulo": "Vai à sanção Dia Nacional da Previdência Complementar",
@@ -2990,19 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-27T12:35:18.128Z"
-  },
-  {
-   "id": "1b86rk6",
-   "titulo": "Black Friday da 22ª Conescap oferece condições especiais para grupos e descontos para ingressos individuais",
-   "link": "https://fenacon.org.br/noticias/black-friday-22a-conescap-condicoes-especiais-grupos-descontos-ingressos-individuais/",
-   "resumo": "Promoção é por tempo limitado e duram até esta sexta-feira (27) para compras em grupo e até domingo (29) para compras individuais",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T05:09:23.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T17:05:18.558Z"
   }
  ]
 }
