@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T17:05:18.948Z",
+ "atualizadoEm": "2026-12-09T17:35:18.171Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-09T17:05:18.948Z"
   },
   {
@@ -53,15 +53,15 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-09T17:05:18.948Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 17,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-09T17:05:18.948Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-09T17:05:18.948Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-09T17:35:18.171Z"
   }
  ],
  "noticias": [
+  {
+   "id": "phfvoh",
+   "titulo": "Prêmio CFC Inspira reconhece talentos e valoriza iniciativas que transformam a gestão institucional",
+   "link": "https://cfc.org.br/noticias/premio-cfc-inspira-reconhece-talentos-e-valoriza-iniciativas-que-transformam-a-gestao-institucional/",
+   "resumo": "Com oito projetos inscritos e sete finalistas, iniciativa estimula a inovação, a eficiência operacional e o compartilhamento de boas práticas no Sistema CFC/CRCs A capacidade de identificar desafios, desenvolver soluções e transformar rotinas de trabalho em oportunidades de…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T17:21:11.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T17:35:18.171Z"
+  },
   {
    "id": "z2kqbj",
    "titulo": "Comissão debate impactos de regras do Banco Central para operações com ativos virtuais",
@@ -2986,23 +3002,6 @@
    "publicadoEm": "2026-11-27T12:54:45.000Z",
    "categorias": [
     "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-27T13:05:20.714Z"
-  },
-  {
-   "id": "1h2np8e",
-   "titulo": "IFI analisa cenários para alíquota da CBS e impacto de isenções fiscais no tributo",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/11/ifi-analisa-cenarios-para-aliquota-da-cbs-e-impacto-de-isencoes-fiscais-no-tributo",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-27T12:52:39.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-27T13:05:20.714Z"
