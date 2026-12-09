@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T20:05:27.485Z",
+ "atualizadoEm": "2026-12-09T20:35:18.922Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "camara",
@@ -108,16 +108,16 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-09T19:35:18.989Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T20:05:27.485Z"
+   "ultimaVez": "2026-12-09T20:35:18.922Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ivokvt",
+   "titulo": "Proposta que incentiva autonomia e empreendedorismo feminino vai à CAE",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/proposta-que-incentiva-autonomia-e-empreendedorismo-feminino-vai-a-cae",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-09T20:34:30.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-09T20:35:18.922Z"
+  },
   {
    "id": "14lgvg4",
    "titulo": "INSS orienta sobre prova de vida e alerta para golpes",
@@ -2991,23 +3006,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-27T17:05:19.379Z"
-  },
-  {
-   "id": "35pz8t",
-   "titulo": "Prorrogados os prazos de vencimento do Simples e Simei em Tupanciretã/RS",
-   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=16abb122-4ee3-46c9-b12d-a019b94833bf",
-   "resumo": "Alterados os vencimentos do Simples e MEI dos períodos de apuração outubro, novembro e Dezembro de 2026 e das parcelas de parcelamento de novembro e dezembro de 2026 e janeiro/2027",
-   "fonte": "simples",
-   "fonteNome": "Simples Nacional",
-   "sigla": "SN",
-   "publicadoEm": "2026-11-27T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T22:05:22.490Z"
   }
  ]
 }
