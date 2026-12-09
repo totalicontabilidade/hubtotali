@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T18:05:20.310Z",
+ "atualizadoEm": "2026-12-09T18:35:26.752Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T18:05:20.310Z"
+   "ultimaVez": "2026-12-09T18:35:26.752Z"
   }
  ],
  "noticias": [
+  {
+   "id": "85m0x",
+   "titulo": "CFC participa de sessão solene em homenagem ao Dia Internacional Contra a Corrupção",
+   "link": "https://cfc.org.br/noticias/cfc-participa-de-sessao-solene-em-homenagem-ao-dia-internacional-contra-a-corrupcao/",
+   "resumo": "A Câmara dos Deputados realizou, na manhã desta quarta-feira (9), em Brasília (DF), sessão solene em homenagem ao Dia Internacional Contra a Corrupção. O Conselho Federal de Contabilidade (CFC) esteve representado pela vice-presidente de Fiscalização, Ética e Disciplina,…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T18:22:02.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-09T18:35:26.752Z"
+  },
   {
    "id": "gvqa6z",
    "titulo": "Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
@@ -2992,22 +3007,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-11-27T14:35:23.423Z"
-  },
-  {
-   "id": "1rus5ri",
-   "titulo": "Receita Federal e Força Nacional retêm mais de 200 kg de maconha na Ponte da Amizade",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-forca-nacional-retem-mais-de-200-kg-de-maconha-na-ponte-da-amizade",
-   "resumo": "Condutor, de nacionalidade paraguaia, tentou escapar da fiscalização mas foi contido pelas equipes de fiscalização.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-27T13:35:19.786Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-27T13:35:18.365Z"
   }
  ]
 }
