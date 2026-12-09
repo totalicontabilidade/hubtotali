@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T16:05:28.513Z",
+ "atualizadoEm": "2026-12-09T16:35:23.503Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 16,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "quantas": 17,
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T16:05:28.513Z"
+   "ultimaVez": "2026-12-09T16:35:23.503Z"
   }
  ],
  "noticias": [
@@ -170,6 +170,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T15:35:26.192Z"
+  },
+  {
+   "id": "1jvzlq6",
+   "titulo": "CAE analisa cálculo da alíquota de referência da CBS - 9/12/26",
+   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-analisa-calculo-da-aliquota-de-referencia-da-cbs-9-12-26",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-09T15:10:19.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T16:35:23.503Z"
   },
   {
    "id": "mz3cvw",
@@ -2989,23 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-27T13:05:20.714Z"
-  },
-  {
-   "id": "1ilyrc7",
-   "titulo": "IFI apresenta projeções para cálculo da alíquota da CBS na reforma tributária",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/11/ifi-apresenta-projecoes-para-calculo-da-aliquota-da-cbs-na-reforma-tributaria",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-11-27T12:10:20.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-27T12:35:18.128Z"
   }
  ]
 }
