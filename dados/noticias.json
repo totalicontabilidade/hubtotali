@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T06:36:12.622Z",
+ "atualizadoEm": "2026-12-09T10:05:18.937Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T06:36:12.622Z"
+   "ultimaVez": "2026-12-09T10:05:18.937Z"
   }
  ],
  "noticias": [
+  {
+   "id": "n2u3xe",
+   "titulo": "Daniel Coêlho é homenageado pelo CFC por sua contribuição à classe contábil",
+   "link": "https://fenacon.org.br/noticias/daniel-coelho-e-homenageado-pelo-cfc-por-sua-contribuicao-a-classe-contabil/",
+   "resumo": "Reconhecimento integra as comemorações pelos 80 anos do Sistema CFC/CRCs e destaca a trajetória de liderança e representatividade institucional do presidente da Fenacon Gestão 2022-2026 Durante o Momento Institucional da Reunião Plenária do Conselho Federal de Contabilidade…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T07:37:22.000Z",
+   "categorias": [
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-08T17:05:21.247Z"
+  },
+  {
+   "id": "jsex6t",
+   "titulo": "Receita esclarece regras de retenção de tributos sobre serviços de manutenção e pintura predial",
+   "link": "https://fenacon.org.br/noticias/receita-esclarece-regras-de-retencao-de-tributos-sobre-servicos-de-manutencao-e-pintura-predial/",
+   "resumo": "Solução de consulta diferencia o tratamento do IRRF e das contribuições sociais e estabelece quando os pagamentos por esses serviços estão sujeitos à retenção na fonte Por Comunicação Fenacon A Receita Federal publicou a Solução de Consulta Cosit nº 190, de 25 de setembro de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T07:37:06.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T06:36:12.622Z"
+  },
   {
    "id": "8ev3jf",
    "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
@@ -167,21 +198,6 @@
     "reforma",
     "tributos",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T06:36:12.622Z"
-  },
-  {
-   "id": "jsex6t",
-   "titulo": "Receita esclarece regras de retenção de tributos sobre serviços de manutenção e pintura predial",
-   "link": "https://fenacon.org.br/noticias/receita-esclarece-regras-de-retencao-de-tributos-sobre-servicos-de-manutencao-e-pintura-predial/",
-   "resumo": "Solução de consulta diferencia o tratamento do IRRF e das contribuições sociais e estabelece quando os pagamentos por esses serviços estão sujeitos à retenção na fonte Por Comunicação Fenacon A Receita Federal publicou a Solução de Consulta Cosit nº 190, de 25 de setembro de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T03:09:00.000Z",
-   "categorias": [
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-09T06:36:12.622Z"
@@ -324,22 +340,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-08T18:05:19.994Z"
-  },
-  {
-   "id": "n2u3xe",
-   "titulo": "Daniel Coêlho é homenageado pelo CFC por sua contribuição à classe contábil",
-   "link": "https://fenacon.org.br/noticias/daniel-coelho-e-homenageado-pelo-cfc-por-sua-contribuicao-a-classe-contabil/",
-   "resumo": "Reconhecimento integra as comemorações pelos 80 anos do Sistema CFC/CRCs e destaca a trajetória de liderança e representatividade institucional do presidente da Fenacon Gestão 2022-2026 Durante o Momento Institucional da Reunião Plenária do Conselho Federal de Contabilidade…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T16:38:39.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-08T17:05:21.247Z"
   },
   {
    "id": "58omxq",
