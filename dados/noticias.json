@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T12:05:20.430Z",
+ "atualizadoEm": "2026-12-09T12:35:17.654Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T12:05:20.430Z"
+   "ultimaVez": "2026-12-09T12:35:17.654Z"
   }
  ],
  "noticias": [
+  {
+   "id": "uoc050",
+   "titulo": "Dia Internacional de Combate à Corrupção reforça compromisso com a integridade",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/dia-internacional-de-combate-a-corrupcao-reforca-compromisso-com-a-integridade",
+   "resumo": "Integridade protege a sociedade, fortalece o Estado e valoriza o servidor.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-09T12:35:19.168Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T12:35:17.654Z"
+  },
   {
    "id": "978afp",
    "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
@@ -2982,23 +2998,6 @@
    "publicadoEm": "2026-11-27T03:07:04.000Z",
    "categorias": [],
    "relevancia": 2,
-   "vistaEm": "2026-11-27T10:05:17.684Z"
-  },
-  {
-   "id": "wv9xb3",
-   "titulo": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
-   "link": "https://fenacon.org.br/reforma-tributaria/stj-instala-observatorio-da-reforma-tributaria-sobre-o-consumo/",
-   "resumo": "O Superior Tribunal de Justiça (STJ) instalou, nesta quinta-feira (26), o Observatório da Reforma Tributária sobre o Consumo. O colegiado vai acompanhar os efeitos do novo sistema tributário nos setores econômicos e no contencioso judicial. Instituído pela Instrução Normativa…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T03:07:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-11-27T10:05:17.684Z"
   }
  ]
