@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T14:05:20.502Z",
+ "atualizadoEm": "2026-12-09T15:05:25.100Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T14:05:20.502Z"
+   "ultimaVez": "2026-12-09T15:05:25.100Z"
   }
  ],
  "noticias": [
+  {
+   "id": "mz3cvw",
+   "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional",
+   "resumo": "Solução da Receita Federal que transforma dados declarados em inteligência de negócios para as empresas venceu a categoria Soluções em Gestão Fiscal.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-09T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T15:05:25.100Z"
+  },
   {
    "id": "qb1z4j",
    "titulo": "Câmara pode votar projeto do novo pacote fiscal nesta quarta-feira",
@@ -2983,23 +2999,6 @@
    "publicadoEm": "2026-11-27T05:02:03.000Z",
    "categorias": [],
    "relevancia": 2,
-   "vistaEm": "2026-11-27T10:05:17.684Z"
-  },
-  {
-   "id": "2wbrwo",
-   "titulo": "CNC, CNA e CNT vão ao STF pedir adiamento da cobrança de novos tributos da reforma tributária por falta de regras",
-   "link": "https://fenacon.org.br/reforma-tributaria/cnc-cna-e-cnt-vao-ao-stf-pedir-adiamento-da-cobranca-de-novos-tributos-da-reforma-tributaria-por-falta-de-regras/",
-   "resumo": "Ação protocolada nesta quarta (25) aponta atrasos na regulamentação e alerta que cobrança sem definições claras pode reter R$ 42,7 bilhões por mês do caixa das empresas A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC), a Confederação da Agricultura e…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T03:33:53.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-11-27T10:05:17.684Z"
   }
  ]
