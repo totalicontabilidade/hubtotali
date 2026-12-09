@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T20:35:18.922Z",
+ "atualizadoEm": "2026-12-09T21:05:20.796Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T20:35:18.922Z"
+   "ultimaVez": "2026-12-09T21:05:20.796Z"
   }
  ],
  "noticias": [
+  {
+   "id": "fdxhvf",
+   "titulo": "CFC Inspira 2026: sete projetos são premiados por transformar ideias em soluções institucionais",
+   "link": "https://cfc.org.br/noticias/cfc-inspira-2026-sete-projetos-sao-premiados-por-transformar-ideias-em-solucoes-institucionais/",
+   "resumo": "A criatividade, o talento e o compromisso dos empregados com a inovação institucional estiveram em destaque na cerimônia de entrega do Prêmio CFC Inspira 2026, realizada na tarde desta quarta-feira (9), no Plenário do Conselho Federal de Contabilidade (CFC), em Brasília (DF).…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T20:39:03.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-09T21:05:20.796Z"
+  },
   {
    "id": "1ivokvt",
    "titulo": "Proposta que incentiva autonomia e empreendedorismo feminino vai à CAE",
@@ -348,6 +363,39 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-09T15:05:25.100Z"
+  },
+  {
+   "id": "124ug4t",
+   "titulo": "Operação Nafta II identifica R$ 1,18 bilhão em pedidos de ressarcimento sem respaldo nas atividades exercidas pelos contribuintes",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/operacao-nafta-ii-identifica-r-1-18-bilhao-em-pedidos-de-ressarcimento-sem-respaldo-nas-atividades-exercidas-pelos-contribuintes",
+   "resumo": "Nova etapa da ação de conformidade alcança aproximadamente 670 contribuintes e analisa mais de 3,4 mil pedidos de ressarcimento.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-09T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T21:05:20.796Z"
+  },
+  {
+   "id": "zpr32a",
+   "titulo": "Receita Federal lança nova edição da Revista de Estudos Tributários e Aduaneiros e celebra um ano de relançamento",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-lanca-nova-edicao-da-revista-de-estudos-tributarios-e-aduaneiros-e-celebra-um-ano-de-relancamento",
+   "resumo": "Nova edição reúne 16 artigos e trabalhos institucionais sobre temas estratégicos, consolidando a revista como espaço de difusão do conhecimento técnico-científico na administração tributária e aduaneira.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-09T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-09T21:05:20.796Z"
   },
   {
    "id": "qb1z4j",
@@ -2958,54 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-27T19:05:21.903Z"
-  },
-  {
-   "id": "1ntk1s6",
-   "titulo": "Fim da escala 6x1: empregadores devem informar as mudanças nas jornadas de trabalho no eSocial até 15 de janeiro",
-   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro",
-   "resumo": "Novos códigos de jornada estarão disponíveis no leiaute a partir de 1º de dezembro. A atualização vale para todos os vínculos ativos.",
-   "fonte": "esocial",
-   "fonteNome": "Portal eSocial",
-   "sigla": "eSocial",
-   "publicadoEm": "2026-11-27T17:48:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T18:05:20.717Z"
-  },
-  {
-   "id": "1l7mddm",
-   "titulo": "Presidente da Fenacon debate split payment e os desafios da Reforma Tributária no 8º Congresso de Direito Tributário do Codecon/SP",
-   "link": "https://fenacon.org.br/noticias/56709/",
-   "resumo": "Os desafios da implementação da Reforma Tributária e os impactos dos novos mecanismos de arrecadação sobre o ambiente de negócios estiveram no centro da programação do 8º Congresso de Direito Tributário do Conselho Estadual de Defesa do Contribuinte (Codecon/SP), realizado na…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T17:32:05.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T17:35:19.149Z"
-  },
-  {
-   "id": "dzqzdp",
-   "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
-   "resumo": "A emissão de documento fiscal será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado, desenvolvido em diálogo com as entidades representativas do setor.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-27T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T17:05:19.379Z"
   }
  ]
 }
