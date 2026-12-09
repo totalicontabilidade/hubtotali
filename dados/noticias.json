@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-08T21:52:39.194Z",
+ "atualizadoEm": "2026-12-09T06:36:12.622Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "govbr",
@@ -134,26 +134,85 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-08T21:52:39.194Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T06:36:12.622Z"
   }
  ],
  "noticias": [
   {
-   "id": "kvc3s7",
+   "id": "8ev3jf",
    "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
-   "link": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
-   "resumo": "Segundo representante da Receita Federal, cerca de 80% das empresas já destacam a contribuição nos documentos fiscais",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-08T21:33:00.000Z",
+   "link": "https://fenacon.org.br/reforma-tributaria/empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos/",
+   "resumo": "Segundo representante da Receita Federal, cerca de 80% das empresas já destacam a contribuição nos documentos fiscais Empresários que participaram de audiência pública na Comissão de Finanças e Tributação da Câmara sobre a entrada em vigor da Contribuição sobre Bens e…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T05:23:53.000Z",
    "categorias": [
-    "legislacao",
     "tributos"
    ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T06:36:12.622Z"
+  },
+  {
+   "id": "ktgtp6",
+   "titulo": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
+   "link": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/",
+   "resumo": "Decreto impede que empresas que optarem pelo modelo híbrido retornem ao recolhimento unificado (DAS) até o fim do ano seguinte, caso tenham recebido ressarcimento de créditos Por Silvia Pimentel Na reta final para o início da cobrança da Contribuição sobre Bens e Serviços…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T04:47:22.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T06:36:12.622Z"
+  },
+  {
+   "id": "jsex6t",
+   "titulo": "Receita esclarece regras de retenção de tributos sobre serviços de manutenção e pintura predial",
+   "link": "https://fenacon.org.br/noticias/receita-esclarece-regras-de-retencao-de-tributos-sobre-servicos-de-manutencao-e-pintura-predial/",
+   "resumo": "Solução de consulta diferencia o tratamento do IRRF e das contribuições sociais e estabelece quando os pagamentos por esses serviços estão sujeitos à retenção na fonte Por Comunicação Fenacon A Receita Federal publicou a Solução de Consulta Cosit nº 190, de 25 de setembro de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T03:09:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T06:36:12.622Z"
+  },
+  {
+   "id": "fn3ade",
+   "titulo": "Natal Solidário da Fenacon é destaque no Correio Braziliense",
+   "link": "https://fenacon.org.br/fenacon-na-midia/natal-solidario-da-fenacon-e-destaque-no-correio-braziliense/",
+   "resumo": "A iniciativa vai presentear 40 crianças atendidas pelo Instituto Mãos Solidárias (IMS), em ação que será realizada nesta quarta-feira (9), com a participação de diretores e colaboradores da Federação, que adotaram cartinhas e compraram presentes de acordo com os pedidos das…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T01:05:24.000Z",
+   "categorias": [],
    "relevancia": 2,
-   "vistaEm": "2026-12-08T21:52:39.194Z"
+   "vistaEm": "2026-12-09T06:36:12.622Z"
+  },
+  {
+   "id": "1h630bi",
+   "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+   "resumo": "A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China, com peso estimado em 81 toneladas. De…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-08T23:43:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-09T06:36:12.622Z"
   },
   {
    "id": "fs4sur",
@@ -2943,67 +3002,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-27T10:05:17.684Z"
-  },
-  {
-   "id": "1deh7e9",
-   "titulo": "Receita apreende 58 toneladas de roupas e tênis não declarados",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-apreende-58-toneladas-de-roupas-e-tenis-nao-declarados",
-   "resumo": "A Receita Federal apreendeu no Porto Seco de Resende, no Vale do Paraíba (RJ), três contêineres com aproximadamente 58 toneladas de mercadorias não declaradas, como camisas de times de futebol e tênis vindos da China. Os itens foram avaliados em R$ 18 milhões, apresentando…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-26T21:28:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-11-26T21:35:20.475Z"
-  },
-  {
-   "id": "rxmu7t",
-   "titulo": "Reforma Tributária: entenda regras que passam a valer a partir de 2027",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1",
-   "resumo": "Medidas incluem imposto zero para cesta básica e remédios, devolução de tributos para famílias de baixa renda e apuração automática para empresas",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-26T20:05:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T21:05:23.524Z"
-  },
-  {
-   "id": "3rapwc",
-   "titulo": "Reforma de 2019 traz mudanças para se aposentar no ano que vem. Veja as novas regras",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/inss-2027-conheca-as-novas-regras-para-se-aposentar",
-   "resumo": "As medidas levam em consideração o cronograma de transição previsto na Reforma da Previdência. Há mais de uma modalidade para contagem de tempo. A plataforma Meu INSS faz simulação",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-26T19:46:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T21:05:23.524Z"
-  },
-  {
-   "id": "xrwn3g",
-   "titulo": "Conselho Federal de Contabilidade prestigia posse da nova diretoria da FEA/USP",
-   "link": "https://cfc.org.br/noticias/cfc-prestigia-posse-da-nova-diretoria-da-fea-usp/",
-   "resumo": "O fortalecimento das relações entre a academia e a profissão contábil marcou a participação do Conselho Federal de Contabilidade (CFC) na solenidade de posse da nova diretoria da Faculdade de Economia, Administração, Contabilidade e Atuária da Universidade de São Paulo…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-11-26T18:04:33.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-26T18:35:17.748Z"
   }
  ]
 }
