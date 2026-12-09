@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T15:05:25.100Z",
+ "atualizadoEm": "2026-12-09T15:35:26.192Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-09T15:05:25.100Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-09T15:35:26.192Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1nyrcd3",
+   "titulo": "Vai à sanção Dia Nacional da Previdência Complementar",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-dia-nacional-da-previdencia-complementar",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-09T15:25:40.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T15:35:26.192Z"
+  },
   {
    "id": "mz3cvw",
    "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
@@ -2987,19 +3003,6 @@
    "categorias": [],
    "relevancia": 2,
    "vistaEm": "2026-11-26T17:05:18.558Z"
-  },
-  {
-   "id": "odd3fw",
-   "titulo": "Pix: mecanismo amplia prazo para contestação de devoluções fraudulentas",
-   "link": "https://fenacon.org.br/noticias/pix-mecanismo-amplia-prazo-para-contestacao-de-devolucoes-fraudulentas/",
-   "resumo": "Em funcionamento desde setembro, atualização do Mecanismo Especial de Devolução (MED) amplia de 30 para 80 dias o prazo para contestar estornos e proteger pequenos negócios contra golpes Por Comunicação Fenacon O Mecanismo Especial de Devolução (MED), ferramenta do Banco…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T05:02:03.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-11-27T10:05:17.684Z"
   }
  ]
 }
