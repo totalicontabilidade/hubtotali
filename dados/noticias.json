@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T19:05:18.454Z",
+ "atualizadoEm": "2026-12-09T19:35:18.989Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,43 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T19:05:18.454Z"
+   "ultimaVez": "2026-12-09T19:35:18.989Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1edxjie",
+   "titulo": "Joaquim Bezerra destaca desafios da Reforma Tributária em entrevista à Record",
+   "link": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
+   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou do podcast Mercado em Movimento, da Record, em entrevista dedicada aos impactos da Reforma Tributária na economia brasileira, nos preços e no poder de compra da população. Durante a conversa,…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T19:30:43.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T19:35:18.989Z"
+  },
+  {
+   "id": "k89qd8",
+   "titulo": "Projeto sobre critérios de aposentadoria de professores vai ao Plenário",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-sobre-criterios-de-aposentadoria-de-professores-vai-ao-plenario",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-09T19:29:42.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T19:35:18.989Z"
+  },
   {
    "id": "10e60mg",
    "titulo": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
@@ -2977,38 +3010,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-28T02:07:57.782Z"
-  },
-  {
-   "id": "1ai9q9s",
-   "titulo": "Receita Federal publica quadro de bagagem e de limite de compras para o Guia do Viajante",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-quadro-de-bagagem-e-de-limite-de-compras-para-o-guia-do-viajante",
-   "resumo": "Atualização do Guia do Viajante traz passo a passo para todas as situações com bagagens, consolida regras para equipamentos de mobilidade e embarcações recreativas, renova a versão em inglês (Traveller's Guide) e anuncia futura Inteligência Artificial",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-27T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-27T18:35:18.876Z"
-  },
-  {
-   "id": "11umwue",
-   "titulo": "Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso para auditor fiscal e analista tributário",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-para-auditor-fiscal-e-analista-tributario",
-   "resumo": "Documentos apresentam a atualização dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário e têm caráter exclusivamente informativo, podendo sofrer alterações até a publicação do edital de abertura",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-27T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-11-27T21:05:18.154Z"
   }
  ]
 }
