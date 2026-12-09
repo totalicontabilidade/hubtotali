@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T21:05:20.796Z",
+ "atualizadoEm": "2026-12-09T21:35:19.159Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T21:05:20.796Z"
+   "ultimaVez": "2026-12-09T21:35:19.159Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1674wh",
+   "titulo": "Ayres Britto destaca segurança jurídica na auditoria independente em evento no CFC",
+   "link": "https://cfc.org.br/noticias/ayres-britto-destaca-seguranca-juridica-na-auditoria-independente-em-evento-no-cfc/",
+   "resumo": "A importância da Constituição Federal, da transparência e da segurança jurídica para o exercício da auditoria independente marcou a apresentação do livro Auditoria Independente: Missão e responsabilidades – estudos e pareceres (Volume 2), realizada nesta quarta-feira (9) pelo…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T21:09:38.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T21:35:19.159Z"
+  },
   {
    "id": "fdxhvf",
    "titulo": "CFC Inspira 2026: sete projetos são premiados por transformar ideias em soluções institucionais",
@@ -2990,22 +3005,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-27T19:25:11.354Z"
-  },
-  {
-   "id": "12djc08",
-   "titulo": "Comissão debate riscos de aposentados e pensionistas em face da portabilidade digital",
-   "link": "https://www.camara.leg.br/noticias/1323174-comissao-debate-riscos-de-aposentados-e-pensionistas-em-face-da-portabilidade-digital",
-   "resumo": "Depositphotos Audiência vai discutir portabilidade bancária A Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara dos Deputados debate, nesta terça-feira (1º), os riscos da portabilidade digital para aposentados e pensionistas. A audiência…",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-27T18:39:00.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-27T19:05:21.903Z"
   }
  ]
 }
