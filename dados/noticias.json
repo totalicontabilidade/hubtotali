@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T10:05:18.937Z",
+ "atualizadoEm": "2026-12-09T11:05:19.390Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,23 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T10:05:18.937Z"
+   "ultimaVez": "2026-12-09T11:05:19.390Z"
   }
  ],
  "noticias": [
+  {
+   "id": "978afp",
+   "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+   "resumo": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-09T10:48:00.000Z",
+   "categorias": [],
+   "relevancia": 1,
+   "vistaEm": "2026-12-09T11:05:19.390Z"
+  },
   {
    "id": "n2u3xe",
    "titulo": "Daniel Coêlho é homenageado pelo CFC por sua contribuição à classe contábil",
@@ -2984,21 +2997,6 @@
     "reforma",
     "tributos",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T10:05:17.684Z"
-  },
-  {
-   "id": "jrwzs1",
-   "titulo": "Desenrola 3.0: renegociação de dívidas não resolve dificuldades financeiras dos MEIs",
-   "link": "https://fenacon.org.br/noticias/desenrola-3-0-renegociacao-de-dividas-nao-resolve-dificuldades-financeiras-dos-meis/",
-   "resumo": "Especialistas destacam que a renegociação pode aliviar um problema do passado, mas não garante a recuperação dos negócios nem a manutenção da adimplência Por Rebeca Ribeiro Cerca de 6,2 milhões de microempreendedores individuais (MEIs) estão inadimplentes no Brasil, segundo…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-27T03:04:31.000Z",
-   "categorias": [
-    "simples"
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-27T10:05:17.684Z"
