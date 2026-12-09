@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T18:35:26.752Z",
+ "atualizadoEm": "2026-12-09T19:05:18.454Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,28 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-09T18:35:26.752Z"
+   "ultimaVez": "2026-12-09T19:05:18.454Z"
   }
  ],
  "noticias": [
+  {
+   "id": "10e60mg",
+   "titulo": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
+   "link": "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/",
+   "resumo": "Parecer estabelece alíquota de referência de 10,5% para 2027 e acolhe demandas relacionadas à transparência dos cálculos e ao acompanhamento da arrecadação As contribuições técnicas do Conselho Federal de Contabilidade (CFC) para a definição da alíquota de referência da…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-09T18:41:50.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-09T19:05:18.454Z"
+  },
   {
    "id": "85m0x",
    "titulo": "CFC participa de sessão solene em homenagem ao Dia Internacional Contra a Corrupção",
@@ -2991,22 +3009,6 @@
    ],
    "relevancia": 0,
    "vistaEm": "2026-11-27T21:05:18.154Z"
-  },
-  {
-   "id": "11ow1tg",
-   "titulo": "COMUNICADO - [RETIFICADO] Receita Federal divulga versões provisórias dos conteúdos programáticos do concurso público",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-publico",
-   "resumo": "Documentos apresentam a atualização dos conteúdos programáticos para os cargos de auditor-fiscal e analista-tributário e têm caráter exclusivamente informativo, podendo sofrer alterações até a publicação do edital de abertura do concurso público.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-27T14:35:24.626Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-27T14:35:23.423Z"
   }
  ]
 }
