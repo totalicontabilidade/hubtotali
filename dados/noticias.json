@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-09T22:35:20.155Z",
+ "atualizadoEm": "2026-12-10T00:46:08.557Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,75 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-09T22:35:20.155Z"
+   "ultimaVez": "2026-12-10T00:46:08.557Z"
   }
  ],
  "noticias": [
+  {
+   "id": "epebw6",
+   "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+   "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-10T00:28:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T00:46:08.557Z"
+  },
+  {
+   "id": "1hsm98c",
+   "titulo": "Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil",
+   "link": "https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/",
+   "resumo": "Encontro realizado em 8 de dezembro promoveu debates sobre os impactos das mudanças tributárias e orientações práticas para a adaptação de empresas e profissionais ao novo sistema O Rio de Janeiro recebeu, no dia 8 de dezembro, mais uma edição do circuito Reforma Tributária…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-09T23:58:41.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T00:46:08.557Z"
+  },
+  {
+   "id": "psgtkd",
+   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-09T23:48:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T00:46:08.557Z"
+  },
+  {
+   "id": "1mm1zki",
+   "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-09T23:06:34.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T00:46:08.557Z"
+  },
   {
    "id": "16d7o3b",
    "titulo": "Isenção para transporte aquaviário no Norte e no Nordeste vai à sanção",
@@ -2942,67 +3007,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-29T21:05:18.383Z"
-  },
-  {
-   "id": "1in44ib",
-   "titulo": "Cerca de 200 profissionais, entre empresários, gestores e contadores, participam do seminário Reforma Tributária pelo Brasil, edição MT",
-   "link": "https://fenacon.org.br/noticias/cerca-de-200-profissionais-entre-empresarios-gestores-e-contadores-participam-do-seminario-reforma-tributaria-pelo-brasil-edicao-mt/",
-   "resumo": "Por Lousdembergue Rondon Cerca de 200 profissionais, entre empresários, gestores e contadores, participaram do seminário Reforma Tributária pelo Brasil nesta quinta-feira (26.11), no auditório da Câmara dos Dirigentes Lojistas (CDL), em Cuiabá. O evento reuniu cinco…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-29T20:23:25.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-29T20:35:22.709Z"
-  },
-  {
-   "id": "1bpgqqk",
-   "titulo": "Mutirão de atendimentos do INSS oferece 18 mil vagas neste fim de semana",
-   "link": "https://agenciagov.ebc.com.br/noticias/202611/mutirao-de-atendimentos-do-inss-oferece-mais-de-18-mil-vagas-neste-fim-de-semana-28-e-29-de-novembro",
-   "resumo": "Cidadãos podem agendar pelo Meu INSS ou pela Central 135",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-11-28T10:25:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-28T12:05:18.246Z"
-  },
-  {
-   "id": "esj4se",
-   "titulo": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
-   "resumo": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos com os recursos do décimo terceiro salário. A primeira parcela do benefício deve ser paga até a próxima segunda-feira…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-27T22:40:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-28T02:07:57.782Z"
-  },
-  {
-   "id": "1roonfw",
-   "titulo": "Fim da escala 6x1: empregador doméstico precisa atualizar o contrato de todos os empregados no eSocial",
-   "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregador-domestico-precisa-atualizar-o-contrato-de-todos-os-empregados-no-esocial",
-   "resumo": "As novas regras valem a partir de 16 de dezembro. A atualização é obrigatória para todos os trabalhadores cadastrados, inclusive para quem já folgava dois dias por semana.",
-   "fonte": "esocial",
-   "fonteNome": "Portal eSocial",
-   "sigla": "eSocial",
-   "publicadoEm": "2026-11-27T19:53:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-27T20:05:19.086Z"
   }
  ]
 }
