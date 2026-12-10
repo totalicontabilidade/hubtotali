@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T20:05:19.624Z",
+ "atualizadoEm": "2026-12-10T20:35:18.058Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T20:05:19.624Z"
+   "ultimaVez": "2026-12-10T20:35:18.058Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1f3gc84",
+   "titulo": "CRA aprova redução da fração mínima de parcelamento de imóveis rurais",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-10T20:28:13.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T20:35:18.058Z"
+  },
   {
    "id": "1r9b7ct",
    "titulo": "RBC estabelece limitações para uso da IA e define prioridades para 2027",
@@ -171,6 +187,22 @@
    "vistaEm": "2026-12-10T19:35:23.791Z"
   },
   {
+   "id": "uias28",
+   "titulo": "INSS anuncia perícia médica em casa ou no hospital para pessoas com dificuldade de locomoção",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+   "resumo": "Não é necessário que o requerente esteja internado ou acamado para solicitar o atendimento fora de uma Agência da Previdência Social. Saiba como solicitar",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-10T18:50:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T17:35:18.707Z"
+  },
+  {
    "id": "ud341z",
    "titulo": "Renegociações de ICMS pelo Regulariza Sergipe 2026 batem recorde em menos de três semanas",
    "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2888",
@@ -184,22 +216,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T18:35:26.050Z"
-  },
-  {
-   "id": "uias28",
-   "titulo": "INSS anuncia perícia médica em casa ou no hospital para pessoas com dificuldade de locomoção",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
-   "resumo": "Não é necessário que o requerente esteja internado ou acamado para solicitar o atendimento fora de uma Agência da Previdência Social. Saiba como solicitar",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-10T17:10:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "ud341y",
@@ -2981,22 +2997,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-01T17:35:20.858Z"
-  },
-  {
-   "id": "8vayx1",
-   "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
-   "resumo": "Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-12-01T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-01T18:05:19.871Z"
   }
  ]
 }
