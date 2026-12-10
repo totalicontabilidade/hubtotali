@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T11:35:19.502Z",
+ "atualizadoEm": "2026-12-10T12:05:27.346Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 15,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "quantas": 14,
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T11:35:19.502Z"
+   "ultimaVez": "2026-12-10T12:05:27.346Z"
   }
  ],
  "noticias": [
+  {
+   "id": "z2kqbj",
+   "titulo": "Comissão debate impactos de regras do Banco Central para operações com ativos virtuais",
+   "link": "https://www.camara.leg.br/noticias/1327096-comissao-debate-impactos-de-regras-do-banco-central-para-operacoes-com-ativos-virtuais",
+   "resumo": "Vinicius Loures / Câmara dos Deputados Murilo Galdino propôs a realização da audiência A Comissão de Finanças e Tributação realiza audiência pública nesta quinta-feira (10) para discutir os impactos das regras definidas pelo Banco Central para o mercado de ativos virtuais no…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-10T11:35:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-09T16:05:28.513Z"
+  },
   {
    "id": "1ecwse5",
    "titulo": "CFC lamenta o falecimento de Bruno Quick, diretor técnico do Sebrae e parceiro da classe contábil",
@@ -530,22 +546,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T18:05:20.310Z"
-  },
-  {
-   "id": "z2kqbj",
-   "titulo": "Comissão debate impactos de regras do Banco Central para operações com ativos virtuais",
-   "link": "https://www.camara.leg.br/noticias/1327096-comissao-debate-impactos-de-regras-do-banco-central-para-operacoes-com-ativos-virtuais",
-   "resumo": "Vinicius Loures / Câmara dos Deputados Murilo Galdino propôs a realização da audiência A Comissão de Finanças e Tributação realiza audiência pública na quinta-feira (10) para discutir os impactos das regras definidas pelo Banco Central para o mercado de ativos virtuais no…",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-09T16:00:00.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T16:05:28.513Z"
   },
   {
    "id": "1nyrcd3",
