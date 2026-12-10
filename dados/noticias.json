@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T12:05:27.346Z",
+ "atualizadoEm": "2026-12-10T13:05:27.016Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "camara",
@@ -107,16 +107,16 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 0,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-10T12:05:27.346Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T12:05:27.346Z"
+   "ultimaVez": "2026-12-10T13:05:27.016Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1oorrzj",
+   "titulo": "Presidente do CFC participa de posse de Jorge Oliveira na presidência do TCU",
+   "link": "https://cfc.org.br/noticias/presidente-do-cfc-participa-de-posse-de-jorge-oliveira-na-presidencia-do-tcu/",
+   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou, nesta quarta-feira (9), da solenidade de posse do ministro Jorge Oliveira como presidente do Tribunal de Contas da União (TCU). A cerimônia também marcou a posse do ministro Antonio…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-10T12:55:26.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-10T13:05:27.016Z"
+  },
+  {
+   "id": "144gdmf",
+   "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+   "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+   "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-10T12:54:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T13:05:27.016Z"
+  },
   {
    "id": "z2kqbj",
    "titulo": "Comissão debate impactos de regras do Banco Central para operações com ativos virtuais",
@@ -2969,38 +3001,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-30T21:05:17.563Z"
-  },
-  {
-   "id": "yne6u2",
-   "titulo": "Receita Federal apreende 316 kg de maconha em ação integrada na fronteira",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-apreende-316-kg-de-maconha-em-acao-integrada-na-fronteira",
-   "resumo": "A apreensão foi resultado de ação integrada entre a Receita Federal, o Batalhão de Polícia Militar de Fronteira (BPFron) e a Polícia Federal.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-30T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-30T19:35:20.252Z"
-  },
-  {
-   "id": "j95ujc",
-   "titulo": "Receita Federal contribui para a construção de estratégias internacionais de Cidadania Fiscal em encontro do CIAT",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-contribui-para-a-construcao-de-estrategias-internacionais-de-cidadania-fiscal-em-encontro-do-ciat",
-   "resumo": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-30T12:35:22.840Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-30T12:35:20.749Z"
   }
  ]
 }
