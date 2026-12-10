@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T14:35:19.188Z",
+ "atualizadoEm": "2026-12-10T15:05:20.012Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T14:35:19.188Z"
+   "ultimaVez": "2026-12-10T15:05:20.012Z"
   }
  ],
  "noticias": [
+  {
+   "id": "phd4yg",
+   "titulo": "Presidente da Fenacon e comitiva prestigiam lançamento de obra sobre Auditoria Independente em Brasília",
+   "link": "https://fenacon.org.br/noticias/presidente-da-fenacon-e-comitiva-prestigiam-lancamento-de-obra-sobre-auditoria-independente-em-brasilia/",
+   "resumo": "Evento promovido pelo Ibracon reuniu autoridades e lideranças da profissão contábil para debater o papel da auditoria no fortalecimento da confiança e da transparência no ambiente de negócios O presidente da Fenacon, Reynaldo Lima Jr., acompanhado de uma comitiva da…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T15:04:16.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T15:05:20.012Z"
+  },
   {
    "id": "dvpqlk",
    "titulo": "Receita Federal apreende medicamentos ocultos em caixas de chocolates e cereais na Ponte da Amizade",
@@ -201,6 +216,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T13:05:27.016Z"
+  },
+  {
+   "id": "m3yul4",
+   "titulo": "Texto aprovado limita isenção de tributos na Copa do Mundo Feminina a prestadores licenciados e fornecedores específicos",
+   "link": "https://www.camara.leg.br/noticias/1328098-texto-aprovado-limita-isencao-de-tributos-na-copa-do-mundo-feminina-a-prestadores-licenciados-e-fornecedores-especificos",
+   "resumo": "Projeto de lei ainda será analisado pelo Senado",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-10T12:50:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T15:05:20.012Z"
   },
   {
    "id": "z2kqbj",
@@ -2966,40 +2997,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-30T18:35:18.382Z"
-  },
-  {
-   "id": "1oo5c5e",
-   "titulo": "Cidadania Fiscal da Receita Federal participa de painel em evento do Grupo de Trabalho 66 (GT66) do Conselho Nacional de Política Fazendária (Confaz)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/cidadania-fiscal-da-receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-66-gt66-do-conselho-nacional-de-politica-fazendaria-confaz",
-   "resumo": "Participação em painel comemorativo dos 30 anos do PNEF reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-30T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-30T18:05:22.706Z"
-  },
-  {
-   "id": "1kdv0lq",
-   "titulo": "Receita abre consulta pública sobre regulamentação da tributação de altas rendas e de lucros e dividendos",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-abre-consulta-publica-sobre-regulamentacao-da-tributacao-de-altas-rendas-e-de-lucros-e-dividendos",
-   "resumo": "As contribuições poderão ser enviadas até 9 de dezembro, quarta-feira da semana que vem",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-30T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T18:05:22.706Z"
   }
  ]
 }
