@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T17:35:18.707Z",
+ "atualizadoEm": "2026-12-10T18:05:22.214Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 1,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T17:35:18.707Z"
+   "ultimaVez": "2026-12-10T18:05:22.214Z"
   }
  ],
  "noticias": [
@@ -186,6 +186,54 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T15:05:20.012Z"
+  },
+  {
+   "id": "vz10xf",
+   "titulo": "Receita Federal e Polícia Civil apreendem cerca de 51 kg de anabolizantes e canetas emagrecedoras em Cajazeiras",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-cerca-de-51-kg-de-anabolizantes-e-canetas-emagrecedoras-em-cajazeiras",
+   "resumo": "Ação conjunta com a DRACCO da Polícia Civil da Paraíba resultou na apreensão estimada de 1,8 mil unidades, avaliadas em cerca de R$ 330 mil, e na prisão de uma pessoa.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-10T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-10T18:05:22.214Z"
+  },
+  {
+   "id": "ffownk",
+   "titulo": "Receita Federal e Polícia Civil realizam Operação Agreste Legal em Caruaru",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-realizam-operacao-agreste-legal-em-caruaru",
+   "resumo": "A Receita Federal e a Polícia Civil de Pernambuco deflagraram, nesta quinta-feira, a Operação Agreste Legal, com o objetivo de combater o contrabando, o descaminho e a comercialização de mercadorias irregulares na região do Agreste pernambucano.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-10T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-10T18:05:22.214Z"
+  },
+  {
+   "id": "mx7j9",
+   "titulo": "Receita Federal e Polícia Civil apreendem mais de mil comprimidos de ecstasy em Mossoró/RN",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro-rn",
+   "resumo": "Ação conjunta com a DENARC da Polícia Civil resultou na apreensão de entorpecentes avaliados em aproximadamente R$ 150 mil e na prisão de uma pessoa.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-10T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-10T18:05:22.214Z"
   },
   {
    "id": "dvpqlk",
@@ -2949,55 +2997,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-01T10:05:21.331Z"
-  },
-  {
-   "id": "1102kyf",
-   "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
-   "link": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
-   "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-01T03:30:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-01T10:05:21.331Z"
-  },
-  {
-   "id": "1mvqoz8",
-   "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-   "link": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
-   "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-01T03:21:32.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-01T10:05:21.331Z"
-  },
-  {
-   "id": "r05jq7",
-   "titulo": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
-   "link": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
-   "resumo": "Proposta segue em análise na Câmara dos Deputados",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-30T20:41:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T21:05:17.563Z"
   }
  ]
 }
