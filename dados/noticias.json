@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T17:05:20.210Z",
+ "atualizadoEm": "2026-12-10T17:35:18.707Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 1,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T17:05:20.210Z"
+   "ultimaVez": "2026-12-10T17:35:18.707Z"
   }
  ],
  "noticias": [
+  {
+   "id": "uias28",
+   "titulo": "INSS anuncia perícia médica em casa ou no hospital para pessoas com dificuldade de locomoção",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+   "resumo": "Não é necessário que o requerente esteja internado ou acamado para solicitar o atendimento fora de uma Agência da Previdência Social. Saiba como solicitar",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-10T17:10:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T17:35:18.707Z"
+  },
   {
    "id": "ud341y",
    "titulo": "Sefaz alerta para fim do prazo de autorregularização de 1.750 contribuintes na malha DIMP/PGDAS",
@@ -2982,22 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-30T21:05:17.563Z"
-  },
-  {
-   "id": "17yjf7x",
-   "titulo": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
-   "resumo": "O Brasil registrou a abertura de 3.271 postos de trabalho com carteira assinada em outubro. Os dados são do Cadastro Geral de Empregados e Desempregados (Caged), do Ministério do Trabalho e Emprego, divulgado nesta segunda-feira (30). O indicador mede a diferença entre…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-30T18:30:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "empresas"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T18:35:18.382Z"
   }
  ]
 }
