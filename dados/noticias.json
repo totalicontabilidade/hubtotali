@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T15:05:20.012Z",
+ "atualizadoEm": "2026-12-10T17:05:20.210Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 4,
+   "quantas": 1,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T15:05:20.012Z"
+   "ultimaVez": "2026-12-10T17:05:20.210Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud341y",
+   "titulo": "Sefaz alerta para fim do prazo de autorregularização de 1.750 contribuintes na malha DIMP/PGDAS",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2887",
+   "resumo": "Title: Sefaz alerta para fim do prazo de autorregularização de 1.750 contribuintes na malha DIMP/PGDAS Publicacao: 10/12/2026 13:45 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/10-12-2026/1.jpeg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-10T16:46:55.000Z",
+   "categorias": [
+    "sergipe",
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T17:05:20.210Z"
+  },
   {
    "id": "phd4yg",
    "titulo": "Presidente da Fenacon e comitiva prestigiam lançamento de obra sobre Auditoria Independente em Brasília",
@@ -2978,22 +2995,6 @@
    "categorias": [
     "trabalhista",
     "empresas"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T18:35:18.382Z"
-  },
-  {
-   "id": "l97m23",
-   "titulo": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
-   "link": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
-   "resumo": "Uma das questões, segundo o relator, são as novas regras para a aposentadoria de agentes de saúde, que aguardam regulamentação",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-11-30T18:18:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-30T18:35:18.382Z"
