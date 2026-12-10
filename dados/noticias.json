@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T21:35:18.323Z",
+ "atualizadoEm": "2026-12-10T22:05:19.602Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,40 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T21:35:18.323Z"
+   "ultimaVez": "2026-12-10T22:05:19.602Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1vpxzjv",
+   "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país",
+   "link": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
+   "resumo": "A qualidade do gasto público, a eficiência na aplicação dos recursos e o protagonismo dos profissionais da contabilidade nas decisões estratégicas do Brasil marcaram o pronunciamento do presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, durante a sessão…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-10T21:58:21.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T22:05:19.602Z"
+  },
+  {
+   "id": "164aiif",
+   "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+   "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, manterá Robinson Barreirinhas no comando da Receita Federal e Anelize Lenzi Ruas de Almeida à frente da Procuradoria-Geral da Fazenda Nacional (PGFN). A permanência dos dois dirigentes foi confirmada pelo Ministério da…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-10T21:53:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T22:05:19.602Z"
+  },
   {
    "id": "10jmsxe",
    "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
@@ -2965,38 +2995,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-01T15:35:20.659Z"
-  },
-  {
-   "id": "1cnc268",
-   "titulo": "Receita Federal encontra R$ 5 milhões em mercadorias ocultas em ônibus de turismo",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-r-5-milhoes-em-mercadorias-ocultas-em-onibus-de-turismo",
-   "resumo": "Veículo tinha estrutura escondida em tanque de combustível.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-01T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-01T17:05:21.019Z"
-  },
-  {
-   "id": "173olzw",
-   "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
-   "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-01T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-01T21:05:19.734Z"
   }
  ]
 }
