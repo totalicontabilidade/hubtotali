@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T18:35:26.050Z",
+ "atualizadoEm": "2026-12-10T19:35:23.791Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T18:35:26.050Z"
+   "ultimaVez": "2026-12-10T19:35:23.791Z"
   }
  ],
  "noticias": [
+  {
+   "id": "e43aom",
+   "titulo": "CFC celebra 80 anos com reconhecimento à pesquisa científica e valorização de autores da contabilidade brasileira",
+   "link": "https://cfc.org.br/noticias/cfc-celebra-80-anos-com-reconhecimento-a-pesquisa-cientifica-e-valorizacao-de-autores-da-contabilidade-brasileira/",
+   "resumo": "Programação especial contou com a entrega do Prêmio Olivio Koliver, o lançamento de edição da RBC sobre tecnologia e homenagens a nomes de referência das Ciências Contábeis A valorização do conhecimento científico e o reconhecimento de profissionais que contribuíram para a…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-10T19:12:22.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-10T19:35:23.791Z"
+  },
   {
    "id": "ud341z",
    "titulo": "Renegociações de ICMS pelo Regulariza Sergipe 2026 batem recorde em menos de três semanas",
@@ -201,6 +216,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T15:05:20.012Z"
+  },
+  {
+   "id": "1vomeb7",
+   "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
+   "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco (UFPE), por meio do projeto Receita Cidadã e do programa Novos Passos.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-10T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T19:35:23.791Z"
   },
   {
    "id": "vz10xf",
@@ -2962,38 +2993,6 @@
    "publicadoEm": "2026-12-01T05:43:37.000Z",
    "categorias": [
     "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-01T10:05:21.331Z"
-  },
-  {
-   "id": "1mnohxd",
-   "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
-   "link": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
-   "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-01T05:24:20.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-01T10:05:21.331Z"
-  },
-  {
-   "id": "q5s9ef",
-   "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
-   "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-01T05:19:28.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-01T10:05:21.331Z"
