@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T13:35:20.842Z",
+ "atualizadoEm": "2026-12-10T14:05:21.079Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,15 +44,15 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 384,
+   "ok": false,
+   "erro": "HTTP 500",
    "ultimaVez": "2026-12-10T13:35:20.842Z"
   },
   {
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   },
   {
    "id": "govbr",
@@ -135,13 +135,44 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T13:35:20.842Z"
+   "ultimaVez": "2026-12-10T14:05:21.079Z"
   }
  ],
  "noticias": [
   {
+   "id": "dvpqlk",
+   "titulo": "Receita Federal apreende medicamentos ocultos em caixas de chocolates e cereais na Ponte da Amizade",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-medicamentos-ocultos-em-caixas-de-chocolates-e-cereais-na-ponte-da-amizade",
+   "resumo": "Passageira de motocicleta transportava 640 ampolas de medicamentos escondidas em embalagens de chocolates e cereais.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-10T14:05:23.363Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-10T14:05:21.079Z"
+  },
+  {
+   "id": "9oembx",
+   "titulo": "CFC reúne autores e influenciadores para construir uma nova era da contabilidade brasileira",
+   "link": "https://cfc.org.br/noticias/cfc-reune-autores-e-influenciadores-para-construir-uma-nova-era-da-contabilidade-brasileira/",
+   "resumo": "O protagonismo da contabilidade nas grandes decisões do País e o papel de quem produz e dissemina o conhecimento contábil estão no centro dos debates do Encontro Nacional de Autores e Doutrinadores das Ciências Contábeis e do Encontro com Influenciadores, promovidos pelo…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-10T13:37:27.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T14:05:21.079Z"
+  },
+  {
    "id": "1oorrzj",
-   "titulo": "Presidente do CFC participa de posse de Jorge Oliveira na presidência do TCU",
+   "titulo": "Presidente do CFC participa da posse de Jorge Oliveira na presidência do TCU",
    "link": "https://cfc.org.br/noticias/presidente-do-cfc-participa-de-posse-de-jorge-oliveira-na-presidencia-do-tcu/",
    "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou, nesta quarta-feira (9), da solenidade de posse do ministro Jorge Oliveira como presidente do Tribunal de Contas da União (TCU). A cerimônia também marcou a posse do ministro Antonio…",
    "fonte": "cfc",
@@ -2969,38 +3000,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-11-30T18:05:22.706Z"
-  },
-  {
-   "id": "mdv5zy",
-   "titulo": "Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-do-encontro-regional-de-cidadania-fiscal-2026-em-bogota-na-colombia",
-   "resumo": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-30T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T19:35:20.252Z"
-  },
-  {
-   "id": "mlluu2",
-   "titulo": "PGFN retoma atendimento em unidade de Maceió (AL)",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-retoma-atendimento-em-unidade-de-maceio-al-1",
-   "resumo": "Prédio estava fechado após incêndio ocorrido no domingo (22/11)",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-11-30T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T21:05:17.563Z"
   }
  ]
 }
