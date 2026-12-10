@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T10:05:20.748Z",
+ "atualizadoEm": "2026-12-10T11:35:19.502Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T10:05:20.748Z"
+   "ultimaVez": "2026-12-10T11:35:19.502Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ecwse5",
+   "titulo": "CFC lamenta o falecimento de Bruno Quick, diretor técnico do Sebrae e parceiro da classe contábil",
+   "link": "https://cfc.org.br/noticias/cfc-lamenta-o-falecimento-de-bruno-quick-diretor-tecnico-do-sebrae-e-parceiro-da-classe-contabil/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) manifesta profundo pesar pelo falecimento de Bruno Quick Lourenço de Lima, diretor técnico do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae), ocorrido nesta quarta-feira (9). Grande parceiro da classe contábil,…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-10T11:25:35.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T11:35:19.502Z"
+  },
   {
    "id": "wsvudh",
    "titulo": "Senado aprova alíquota de 10,5% para a CBS",
@@ -2986,22 +3001,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-11-30T12:35:20.749Z"
-  },
-  {
-   "id": "wzugkf",
-   "titulo": "Receita Federal, Polícia Federal e Ministério Público Federal deflagram Operação Black Friday em Belo Horizonte",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-policia-federal-e-ministerio-publico-federal-deflagram-operacao-black-friday-em-belo-horizonte",
-   "resumo": "Apurações indicam a existência de uma estrutura empresarial com atuação relevante no comércio popular da capital mineira que envolve contrabando e descaminho de mercadorias.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-11-30T12:05:22.600Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-30T12:05:20.345Z"
   }
  ]
 }
