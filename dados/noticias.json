@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-10T00:46:08.557Z",
+ "atualizadoEm": "2026-12-10T10:05:20.748Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,168 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-10T00:46:08.557Z"
+   "ultimaVez": "2026-12-10T10:05:20.748Z"
   }
  ],
  "noticias": [
+  {
+   "id": "wsvudh",
+   "titulo": "Senado aprova alíquota de 10,5% para a CBS",
+   "link": "https://fenacon.org.br/noticias/senado-aprova-aliquota-de-105-da-cbs-para-2027/",
+   "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar a carga…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T06:00:57.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "1q0bhve",
+   "titulo": "Sebrae se despede de Bruno Quick, protagonista de políticas públicas em prol dos empreendedores brasileiros",
+   "link": "https://fenacon.org.br/noticias/sebrae-se-despede-de-bruno-quick-protagonista-de-politicas-publicas-em-prol-dos-empreendedores-brasileiros/",
+   "resumo": "Diretor técnico do Sebrae faleceu nesta quarta-feira (9), em decorrência do agravamento de quadro de câncer. Informações sobre o sepultamento serão divulgadas em breve Por Décio Lima, presidente do Sebrae O Sebrae lamenta profundamente a morte, aos 65 anos, de Bruno Quick,…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T05:55:00.000Z",
+   "categorias": [],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "1hsm98c",
+   "titulo": "Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil",
+   "link": "https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/",
+   "resumo": "Encontro realizado em 8 de dezembro promoveu debates sobre os impactos das mudanças tributárias e orientações práticas para a adaptação de empresas e profissionais ao novo sistema O Rio de Janeiro recebeu, no dia 8 de dezembro, mais uma edição do circuito Reforma Tributária…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T05:53:41.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T00:46:08.557Z"
+  },
+  {
+   "id": "5m6pnm",
+   "titulo": "Câmara aprova segunda fase do ajuste fiscal",
+   "link": "https://fenacon.org.br/noticias/camara-aprova-segunda-fase-do-ajuste-fiscal/",
+   "resumo": "A Câmara dos Deputados aprovou o Projeto de Lei 6155/26, que faz parte do pacote de ajuste fiscal do governo. Entre outros pontos, a proposta cria a Cide-Digital na alíquota de 5% mensais sobre a receita bruta das grandes empresas de tecnologia da informação (big techs) em…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T05:46:51.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "1z0i1zu",
+   "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
+   "link": "https://fenacon.org.br/reforma-tributaria/releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas-em-ambiente-de-producao/",
+   "resumo": "A Plataforma Nacional da NFS-e concluiu a implantação das Releases 1, 2 e 3 da Nota Técnica 009 nos ambientes de Produção Restrita e Produção, dando continuidade às adequações necessárias para suportar os novos fatos geradores relacionados à Reforma Tributária do Consumo. A…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T03:27:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "11hft3e",
+   "titulo": "Proposta ameaça atendimentos do Sesc e do Senac e pode levar ao fechamento de unidades",
+   "link": "https://fenacon.org.br/noticias/proposta-ameaca-atendimentos-do-sesc-e-do-senac-e-pode-levar-ao-fechamento-de-unidades/",
+   "resumo": "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) manifesta oposição ao art. 35 do substitutivo ao Projeto de Lei nº 6.155/2026, que eleva de 3,5% para 7% a retribuição paga à Receita Federal pela arrecadação das contribuições destinadas ao Sistema S, a…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T03:19:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "18jtm7a",
+   "titulo": "Fenacon participa da celebração dos 55 anos do Ibracon",
+   "link": "https://fenacon.org.br/noticias/fenacon-participa-da-celebracao-dos-55-anos-do-ibracon/",
+   "resumo": "Diretores da Federação estiveram presentes no encontro realizado em São Paulo, que reuniu lideranças da contabilidade e da auditoria independente de diferentes regiões do país A Fenacon participou, no dia 4 de dezembro, do almoço de confraternização promovido pelo Instituto…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T03:15:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "w1fbrc",
+   "titulo": "Reforma tributária compromete fluxo de caixa das importadoras",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-compromete-fluxo-de-caixa-das-importadoras/",
+   "resumo": "Pelo novo modelo, o tributo será recolhido no despacho aduaneiro, antes mesmo de a mercadoria ser entregue, o que pode levar até 60 dias Adaptar os sistemas das empresas não será o único desafio dos empresários com a reforma tributária, que substituirá PIS/Cofins, IPI, ICMS e…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T03:10:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "1f4fn8v",
+   "titulo": "Câmara aprova isenções tributárias a bens e serviços relacionados à Copa do Mundo de Futebol Feminino",
+   "link": "https://www.camara.leg.br/noticias/1328076-camara-aprova-isencoes-tributarias-a-bens-e-servicos-relacionados-a-copa-do-mundo-de-futebol-feminino",
+   "resumo": "Texto será enviado ao Senado",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-10T02:58:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
+  {
+   "id": "r68e38",
+   "titulo": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
+   "link": "https://fenacon.org.br/noticias/lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica/",
+   "resumo": "Imóveis rurais localizados em áreas atingidas por calamidade pública que frustre safras ou destrua pastagens poderão ter essas áreas consideradas efetivamente utilizadas para efeitos de cálculo do Imposto sobre a Propriedade Territorial Rural (ITR). A medida está na Lei…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-10T01:25:34.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-10T10:05:20.748Z"
+  },
   {
    "id": "epebw6",
    "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
@@ -150,56 +308,6 @@
    "publicadoEm": "2026-12-10T00:28:00.000Z",
    "categorias": [
     "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T00:46:08.557Z"
-  },
-  {
-   "id": "1hsm98c",
-   "titulo": "Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil",
-   "link": "https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/",
-   "resumo": "Encontro realizado em 8 de dezembro promoveu debates sobre os impactos das mudanças tributárias e orientações práticas para a adaptação de empresas e profissionais ao novo sistema O Rio de Janeiro recebeu, no dia 8 de dezembro, mais uma edição do circuito Reforma Tributária…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T23:58:41.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T00:46:08.557Z"
-  },
-  {
-   "id": "psgtkd",
-   "titulo": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-   "resumo": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-09T23:48:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T00:46:08.557Z"
-  },
-  {
-   "id": "1mm1zki",
-   "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-09T23:06:34.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T00:46:08.557Z"
@@ -2894,119 +3002,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-11-30T12:05:20.345Z"
-  },
-  {
-   "id": "19qradx",
-   "titulo": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
-   "resumo": "Empresas e órgãos públicos têm até esta segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-30T10:47:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T11:05:19.189Z"
-  },
-  {
-   "id": "o5mwju",
-   "titulo": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
-   "resumo": "Cerca de 224 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta segunda-feira (30) o lote da malha fina de novembro. O lote também contempla restituições residuais de anos…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-11-30T10:18:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-11-30T10:35:19.722Z"
-  },
-  {
-   "id": "t1wkic",
-   "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
-   "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-30T05:19:13.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-11-30T01:14:39.755Z"
-  },
-  {
-   "id": "f9fwhx",
-   "titulo": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
-   "link": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
-   "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da contabilidade para as transformações que ela representa é fundamental. Com esse…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-30T03:58:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-29T21:05:18.383Z"
-  },
-  {
-   "id": "jrhqib",
-   "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
-   "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-30T03:42:50.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-30T10:05:20.814Z"
-  },
-  {
-   "id": "ccq99i",
-   "titulo": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
-   "link": "https://fenacon.org.br/noticias/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios/",
-   "resumo": "Plataforma apresenta 11 medidas sobre faturamento, impostos e dívidas Microempreendedores individuais (MEIs) e donos de pequenos negócios podem consultar gratuitamente as mudanças previstas nas regras de faturamento, tributação e regularização de dívidas. O Radar das Mudanças…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-30T02:45:05.000Z",
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-30T10:05:20.814Z"
-  },
-  {
-   "id": "1mvc59b",
-   "titulo": "Reforma Tributária pelo Brasil reúne 200 participantes em Vitória",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-200-participantes-em-vitoria/",
-   "resumo": "Encontro no Espírito Santo promoveu debates sobre os impactos das novas regras tributárias e as oportunidades para empresas e profissionais da contabilidade O projeto Reforma Tributária pelo Brasil chegou ao Espírito Santo e reuniu cerca de 200 participantes no Auditório do…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-11-29T20:44:42.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-11-29T21:05:18.383Z"
   }
  ]
 }
