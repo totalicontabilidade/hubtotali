@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T18:35:19.319Z",
+ "atualizadoEm": "2026-12-11T19:05:18.538Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 385,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-11T18:35:19.319Z"
+   "ultimaVez": "2026-12-11T19:05:18.538Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1r9k5ft",
+   "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
+   "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
+   "resumo": "Parcela destinada a prêmios e ao Imposto de Renda sobre as premiações cai de 43,79% para 41,68%",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-11T18:49:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-11T19:05:18.538Z"
+  },
   {
    "id": "1k28bbn",
    "titulo": "Receita Federal representada pela DRF/Maceió participa de iniciativa de inclusão digital e qualificação profissional em Arapiraca (AL)",
@@ -157,7 +173,7 @@
   },
   {
    "id": "bzl0c6",
-   "titulo": "Nota de pesar pelo falecimento do Conselheiro da CGSN Bruno Quick Lourenço de Lima",
+   "titulo": "Nota de pesar pelo falecimento do Conselheiro do CGSN Bruno Quick Lourenço de Lima",
    "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c488fcd8-5921-449f-b96d-438001a32bfc",
    "resumo": "Bruno foi representante do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) no Comitê",
    "fonte": "simples",
@@ -2978,21 +2994,6 @@
    ],
    "relevancia": 0,
    "vistaEm": "2026-12-02T15:05:20.904Z"
-  },
-  {
-   "id": "107znum",
-   "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
-   "link": "https://cfc.org.br/noticias/cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-seguranca-juridica-em-conferencia-nacional/",
-   "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T13:58:34.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T14:05:22.181Z"
   }
  ]
 }
