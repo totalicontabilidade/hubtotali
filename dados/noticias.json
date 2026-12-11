@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T15:05:18.975Z",
+ "atualizadoEm": "2026-12-11T17:35:18.976Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T15:05:18.975Z"
+   "ultimaVez": "2026-12-11T17:35:18.976Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1k28bbn",
+   "titulo": "Receita Federal representada pela DRF/Maceió participa de iniciativa de inclusão digital e qualificação profissional em Arapiraca (AL)",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-representada-pela-drf-maceio-participa-de-iniciativa-de-inclusao-digital-e-qualificacao-profissional-em-arapiraca-al",
+   "resumo": "Evento marcou a entrega de certificados e de smartphones destinados pela Receita Federal a projetos voltados ao desenvolvimento social e digital das comunidades.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-11T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-11T17:35:18.976Z"
+  },
   {
    "id": "afz1s4",
    "titulo": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
@@ -2976,22 +2992,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T14:05:22.181Z"
-  },
-  {
-   "id": "14rpvta",
-   "titulo": "Receita Federal, PF e MPF deflagram operação contra esquema que causou prejuízo superior a R$ 1,2 bilhão",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
-   "resumo": "Operação Eh Spettro apura fraude tributária que envolveu 879 contribuintes de 347 municípios brasileiros.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-02T11:35:21.100Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-02T11:35:19.506Z"
   }
  ]
 }
