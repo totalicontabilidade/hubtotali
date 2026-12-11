@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T20:05:21.967Z",
+ "atualizadoEm": "2026-12-11T20:35:19.589Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 385,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-11T20:05:21.967Z"
+   "ultimaVez": "2026-12-11T20:35:19.589Z"
   }
  ],
  "noticias": [
+  {
+   "id": "13xytmd",
+   "titulo": "Fenacon acompanha mobilização no Senado pela votação do PLP 45/2026",
+   "link": "https://fenacon.org.br/noticias/fenacon-acompanha-mobilizacao-no-senado-pela-votacao-do-plp-45-2026/",
+   "resumo": "O vice-presidente da Região Sudeste da Fenacon, Ricardo Monello, participou, na última quarta-feira (9), de agenda do Fórum Nacional de Instituições Filantrópicas (FONIF) no Senado Federal, em Brasília. A comitiva, liderada pelo presidente do Fórum, Custódio Pereira, esteve…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-11T20:32:39.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T20:35:19.589Z"
+  },
   {
    "id": "etnyx3",
    "titulo": "Senado define alíquota da CBS",
@@ -2980,24 +2995,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T15:35:19.676Z"
-  },
-  {
-   "id": "a9ldnj",
-   "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
-   "resumo": "Alterações trazem mais segurança jurídica, esclarecem regras operacionais e preparam sistemas para a implementação do novo modelo tributário.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-02T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-02T20:35:19.660Z"
   }
  ]
 }
