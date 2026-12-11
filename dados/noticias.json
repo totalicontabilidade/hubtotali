@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T21:35:24.638Z",
+ "atualizadoEm": "2026-12-11T22:05:18.296Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "simples",
@@ -52,8 +52,8 @@
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
-   "quantas": 385,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "quantas": 386,
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 13,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "quantas": 12,
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-11T21:35:24.638Z"
+   "ultimaVez": "2026-12-11T22:05:18.296Z"
   }
  ],
  "noticias": [
@@ -268,6 +268,24 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T20:05:21.967Z"
+  },
+  {
+   "id": "ey06tm",
+   "titulo": "Disponibilizada a Documentação de Apoio ao PGDAS-D 2027",
+   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=acc81bc4-b65e-4be9-8db1-c9cb3d637aa6",
+   "resumo": "Documentação se destina a qualquer interessado em conhecer as modificações importantes do PGDAS-D decorrentes da implantação da Reforma Tributárias sobre o Consumo (RTC)",
+   "fonte": "simples",
+   "fonteNome": "Simples Nacional",
+   "sigla": "SN",
+   "publicadoEm": "2026-12-11T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-11T22:05:18.296Z"
   },
   {
    "id": "i9zzmj",
@@ -2979,22 +2997,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T16:05:21.776Z"
-  },
-  {
-   "id": "hx66oz",
-   "titulo": "CAS aprova proteção trabalhista para setor de refeições coletivas",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/cas-aprova-protecao-trabalhista-para-setor-de-refeicoes-coletivas",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-02T15:06:07.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T15:35:19.676Z"
   }
  ]
 }
