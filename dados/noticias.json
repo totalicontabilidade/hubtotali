@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T13:35:18.295Z",
+ "atualizadoEm": "2026-12-11T14:05:22.528Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T13:35:18.295Z"
+   "ultimaVez": "2026-12-11T14:05:22.528Z"
   }
  ],
  "noticias": [
+  {
+   "id": "180wj9i",
+   "titulo": "3º Exame de Suficiência de 2026 será aplicado neste domingo",
+   "link": "https://cfc.org.br/noticias/3o-exame-de-suficiencia/",
+   "resumo": "Atenção, futuros profissionais da contabilidade! A terceira edição do Exame de Suficiência de 2026 do Conselho Federal de Contabilidade (CFC) será realizada neste domingo (13), das 10h às 14h, conforme o horário oficial de Brasília. A avaliação é requisito para a obtenção do…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-11T14:04:24.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T14:05:22.528Z"
+  },
   {
    "id": "16l06dw",
    "titulo": "Mutirão de perícia médica do INSS tem vagas neste fim de semana. Confira os locais",
@@ -2975,24 +2990,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T13:05:19.485Z"
-  },
-  {
-   "id": "1q1zngj",
-   "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
-   "resumo": "Ato Conjunto da Receita Federal e do CGIBS regulamenta o Programa Nacional de Conformidade Tributária - PNCT para 2027 e afasta penalidade por divergência interpretativa nas obrigações acessórias do IBS e da CBS para quem cumprir os requisitos de boa-fé.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-02T11:05:21.212Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-02T11:05:19.281Z"
   }
  ]
 }
