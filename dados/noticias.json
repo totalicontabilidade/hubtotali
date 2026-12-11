@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T22:05:18.296Z",
+ "atualizadoEm": "2026-12-11T22:35:18.550Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-11T22:05:18.296Z"
+   "ultimaVez": "2026-12-11T22:35:18.550Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1d28c25",
+   "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+   "resumo": "A cinco dias do fim da escala 6x1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026 , que altera as regras de implementação da escala 5 por 2, prevista para substituir gradualmente o modelo 6 por 1. A norma estabelece garantias…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-11T22:30:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T22:35:18.550Z"
+  },
   {
    "id": "13xytmd",
    "titulo": "Fenacon acompanha mobilização no Senado pela votação do PLP 45/2026",
@@ -2979,21 +2995,6 @@
    "categorias": [
     "contabil",
     "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T16:05:21.776Z"
-  },
-  {
-   "id": "qtouut",
-   "titulo": "Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
-   "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que os serviços prestados pelo Instituto Nacional do Seguro Social (INSS) devem continuar passando por ajustes para melhoraria da eficiência do sistema. Ele lembrou, no entanto, que o presidente…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-02T15:38:00.000Z",
-   "categorias": [
-    "trabalhista"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T16:05:21.776Z"
