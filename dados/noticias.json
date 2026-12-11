@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T19:05:18.538Z",
+ "atualizadoEm": "2026-12-11T19:35:19.313Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 385,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-11T19:05:18.538Z"
+   "ultimaVez": "2026-12-11T19:35:19.313Z"
   }
  ],
  "noticias": [
+  {
+   "id": "etnyx3",
+   "titulo": "Senado define alíquota da CBS",
+   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/senado-define-aliquota-da-cbs",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-11T19:16:19.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T19:35:19.313Z"
+  },
   {
    "id": "1r9k5ft",
    "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
@@ -202,6 +219,23 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T18:35:19.319Z"
+  },
+  {
+   "id": "z0oqy7",
+   "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+   "resumo": "Ambiente de Produção Restrita - Piloto permanece disponível para testes de contribuintes em todo o País.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-11T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-11T19:35:19.313Z"
   },
   {
    "id": "afz1s4",
@@ -2964,36 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T18:05:19.780Z"
-  },
-  {
-   "id": "nq9bfy",
-   "titulo": "'Povo vivendo mais é uma conquista civilizatória', afirma Wolney Queiroz",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/201co-povo-esta-vivendo-mais-mas-isso-nao-e-um-problema-e-uma-conquista-civilizatoria201d-afirma-wolney-queiroz-no-201cbom-dia-ministro201d",
-   "resumo": "Titular da Previdência Social abordou parceria entre ministério e TSE, que possibilitou a realização da prova de vida por mais de 22,4 milhões de pessoas, das quais 8 milhões têm mais de 70 anos",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T14:46:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T17:05:19.592Z"
-  },
-  {
-   "id": "1opinxd",
-   "titulo": "Manipulação de provas por inteligência artificial acende alerta para peritos contábeis",
-   "link": "https://cfc.org.br/noticias/manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-peritos-contabeis/",
-   "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T14:45:48.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-02T15:05:20.904Z"
   }
  ]
 }
