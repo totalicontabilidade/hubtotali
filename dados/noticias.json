@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T14:05:22.528Z",
+ "atualizadoEm": "2026-12-11T15:05:18.975Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T14:05:22.528Z"
+   "ultimaVez": "2026-12-11T15:05:18.975Z"
   }
  ],
  "noticias": [
+  {
+   "id": "afz1s4",
+   "titulo": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+   "link": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
+   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-11T14:33:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T15:05:18.975Z"
+  },
+  {
+   "id": "14zi8x4",
+   "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+   "resumo": "Pressionado pelo preço dos alimentos, o Índice Nacional de Preços ao Consumidor (INPC) fechou o mês de novembro em 0,41%. Com isso, o acumulado de 12 meses ficou em 4,89%. Em outubro, a inflação de um ano estava em 4,49%. Os dados foram divulgados nesta sexta-feira (11) pelo…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-11T14:33:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T15:05:18.975Z"
+  },
   {
    "id": "180wj9i",
    "titulo": "3º Exame de Suficiência de 2026 será aplicado neste domingo",
@@ -2960,36 +2992,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-02T11:35:19.506Z"
-  },
-  {
-   "id": "1kf7fj6",
-   "titulo": "Wolney Queiroz fala sobre voto como prova de vida no 'Bom Dia, Ministro'",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/wolney-queiroz-destaca-o-numero-de-brasileiros-que-conseguiram-a-prova-de-vida-por-meio-do-voto-nas-eleicoes-2026-no-201cbom-dia-ministro201d",
-   "resumo": "Em entrevista ao vivo nesta quarta-feira (2/12), a partir das 8h, o titular da Previdência Social também comenta o fluxo de atendimento e o novo benefício do INSS destinado a mulheres em situação de violência",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T11:15:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-01T18:05:19.871Z"
-  },
-  {
-   "id": "idbm51",
-   "titulo": "Receita, PF e MPF desmontam esquema de fraude tributária de R$ 1,2 bilhão",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-pf-e-mpf-deflagram-operacao-contra-esquema-que-causou-prejuizo-superior-a-r-1-2-bilhao",
-   "resumo": "Operação Eh Spettro apura fraude tributária que envolveu 879 contribuintes de 347 municípios brasileiros.",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T11:08:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T13:05:19.485Z"
   }
  ]
 }
