@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T18:05:20.035Z",
+ "atualizadoEm": "2026-12-11T18:35:19.319Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "simples",
@@ -52,8 +52,8 @@
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
-   "quantas": 384,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "quantas": 385,
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-11T18:05:20.035Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-11T18:35:19.319Z"
   }
  ],
  "noticias": [
@@ -154,6 +154,38 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T17:35:18.976Z"
+  },
+  {
+   "id": "bzl0c6",
+   "titulo": "Nota de pesar pelo falecimento do Conselheiro da CGSN Bruno Quick Lourenço de Lima",
+   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c488fcd8-5921-449f-b96d-438001a32bfc",
+   "resumo": "Bruno foi representante do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) no Comitê",
+   "fonte": "simples",
+   "fonteNome": "Simples Nacional",
+   "sigla": "SN",
+   "publicadoEm": "2026-12-11T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "simples"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-11T18:35:19.319Z"
+  },
+  {
+   "id": "bjz7ju",
+   "titulo": "Receita Federal participa da entrega do Selo Gertrudes Maria e reforça compromisso com a promoção da igualdade racial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-da-entrega-do-selo-gertrudes-maria-e-reforca-compromisso-com-a-promocao-da-igualdade-racial",
+   "resumo": "Iniciativa é da Defensoria Pública do Estado da Paraíba (DPPB) que reconheceu 25 instituições de ensino por práticas voltadas ao combate ao racismo e à promoção da igualdade racial no ambiente escolar.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-11T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-11T18:35:19.319Z"
   },
   {
    "id": "afz1s4",
@@ -2958,37 +2990,6 @@
    "publicadoEm": "2026-12-02T13:58:34.000Z",
    "categorias": [
     "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T14:05:22.181Z"
-  },
-  {
-   "id": "1d6lqni",
-   "titulo": "Fila de espera do INSS continua zerada, afirma ministro da Previdência",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/fila-de-espera-do-inss-continua-zerada-afirma-ministro",
-   "resumo": "Titular da Previdência Social, Wolney Queiroz, ressaltou que perícias médicas, atendimentos e pedidos de aposentadoria estão dentro do prazo legal de 45 dias desde agosto",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T13:40:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T14:05:22.181Z"
-  },
-  {
-   "id": "1ik19u2",
-   "titulo": "02.12.2026 (Brasília - DF) Programa Bom dia, Ministro recebe Wolney Queiroz, ministro da Previdência Social",
-   "link": "https://agenciagov.ebc.com.br/distribuicao/atividades-do-governo/261202095735_02-12-26-distribuicao-bdm-wolney-queiroz-inss",
-   "resumo": "",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T13:24:00.000Z",
-   "categorias": [
-    "trabalhista"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T14:05:22.181Z"
