@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T10:05:24.281Z",
+ "atualizadoEm": "2026-12-11T10:35:20.691Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 384,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-11T10:05:24.281Z"
+   "ultimaVez": "2026-12-11T10:35:20.691Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1jv1dgd",
+   "titulo": "Novo Porto Seco de Foz do Iguaçu é apresentado e amplia capacidade logística da fronteira",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/novo-porto-seco-de-foz-do-iguacu-e-apresentado-e-amplia-capacidade-logistica-da-fronteira",
+   "resumo": "Com infraestrutura modernizada, maior capacidade operacional e novas tecnologias de controle aduaneiro, empreendimento prepara a região para o crescimento do comércio internacional nas próximas décadas.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-11T10:35:23.123Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-11T10:35:20.691Z"
+  },
   {
    "id": "164bstz",
    "titulo": "Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação",
@@ -2972,22 +2988,6 @@
    "fonteNome": "Fenacon",
    "sigla": "Fenacon",
    "publicadoEm": "2026-12-02T05:25:37.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-02T07:49:51.898Z"
-  },
-  {
-   "id": "1lftvdo",
-   "titulo": "CNC: às vésperas do fim da escala 6×1 e da reforma tributária, confiança do comércio recua ao menor nível desde 2021",
-   "link": "https://fenacon.org.br/noticias/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
-   "resumo": "Icec caiu 0,9% em novembro e atingiu 95,7 pontos; concorrência desleal das importações diretas, redução da jornada semanal e indefinições das novas alíquotas aumentam receio no setor Pressionado pela iminência de mudanças estruturais nos custos operacionais e tributários, o…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-02T03:02:00.000Z",
    "categorias": [
     "reforma",
     "tributos"
