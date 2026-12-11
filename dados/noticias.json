@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-11T12:05:21.012Z",
+ "atualizadoEm": "2026-12-11T12:35:19.506Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-11T10:35:20.691Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-11T10:35:20.691Z"
+   "ok": true,
+   "quantas": 384,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-11T10:35:20.691Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-11T10:35:20.691Z"
+   "ok": true,
+   "quantas": 13,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-11T12:05:21.012Z"
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-11T12:05:21.012Z"
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-11T12:05:21.012Z"
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-11T10:35:20.691Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-11T10:35:20.691Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-11T12:05:21.012Z"
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,59 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-11T12:05:21.012Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-11T12:35:19.506Z"
   }
  ],
  "noticias": [
+  {
+   "id": "16l06dw",
+   "titulo": "Mutirão de perícia médica do INSS tem vagas neste fim de semana. Confira os locais",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13",
+   "resumo": "Cidadãos podem agendar pelo Meu INSS ou pela Central 135. As atividades programadas abrangem 11 estados em quatro regiões do país",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-11T11:35:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T12:35:19.506Z"
+  },
+  {
+   "id": "ydzcww",
+   "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-11T11:31:46.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T12:35:19.506Z"
+  },
+  {
+   "id": "1kx47wk",
+   "titulo": "Aprovada redução da fração mínima de parcelamento da propriedade rural",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-reducao-da-fracao-minima-de-parcelamento-da-propriedade-rural",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-11T11:29:31.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-11T12:35:19.506Z"
+  },
   {
    "id": "1jv1dgd",
    "titulo": "Novo Porto Seco de Foz do Iguaçu é apresentado e amplia capacidade logística da fronteira",
@@ -2945,55 +2993,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-02T11:05:19.281Z"
-  },
-  {
-   "id": "hg0ogb",
-   "titulo": "Receita Federal realiza primeira grande apreensão na nova Aduana da Ponte Tancredo Neves, com mercadorias avaliadas em R$ 1 milhão",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-primeira-grande-apreensao-na-nova-aduana-da-ponte-tancredo-neves-com-mercadorias-avaliadas-em-r-1-milhao",
-   "resumo": "Fiscalização em ônibus argentino, menos de 24 horas após a inauguração da estrutura, identificou cigarros eletrônicos, cosméticos, cabelo humano e sucatas",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-02T10:35:21.982Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-02T10:35:20.570Z"
-  },
-  {
-   "id": "6az3kk",
-   "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
-   "link": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
-   "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T10:04:18.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-02T10:05:25.066Z"
-  },
-  {
-   "id": "1n9ziv4",
-   "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
-   "link": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
-   "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio A tributação deixou de ser vista apenas como uma obrigação…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-02T05:25:37.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-02T07:49:51.898Z"
   }
  ]
 }
