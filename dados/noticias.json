@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T17:05:19.464Z",
+ "atualizadoEm": "2026-12-14T17:35:20.008Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T17:05:19.464Z"
+   "ultimaVez": "2026-12-14T17:35:20.008Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1bpdn7p",
+   "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
+   "link": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
+   "resumo": "A apresentação dos resultados de 2026, a definição de prioridades para 2027 e o debate sobre os desafios institucionais dos conselhos profissionais marcaram a 132ª Reunião Ordinária do Fórum dos Conselhos Federais de Profissões Regulamentadas, conhecido como Conselhão,…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-14T17:14:21.000Z",
+   "categorias": [
+    "contabil",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T17:35:20.008Z"
+  },
   {
    "id": "1ycdf39",
    "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
@@ -531,7 +547,7 @@
    "id": "1biyt3b",
    "titulo": "Liberadas novas APIs para Apuração de CBS",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
-   "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas.",
+   "resumo": "Soluções para consulta de dados e emissão de DARF relativas à apuração de CBS já podem ser acessadas.",
    "fonte": "receita",
    "fonteNome": "Receita Federal",
    "sigla": "RFB",
@@ -2983,22 +2999,6 @@
     "tributos",
     "contabil",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "z7m8j9",
-   "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
-   "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-03T04:23:57.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T10:05:20.043Z"
