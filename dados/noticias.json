@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-13T22:35:20.261Z",
+ "atualizadoEm": "2026-12-14T01:44:15.144Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-13T21:35:19.052Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-13T21:35:19.052Z"
+   "ok": true,
+   "quantas": 386,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-13T21:35:19.052Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-13T21:35:19.052Z"
+   "ok": true,
+   "quantas": 12,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-13T22:35:20.261Z"
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-13T22:35:20.261Z"
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-13T22:35:20.261Z"
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-13T21:35:19.052Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-13T21:35:19.052Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-13T22:35:20.261Z"
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,43 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-13T22:35:20.261Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-14T01:44:15.144Z"
   }
  ],
  "noticias": [
+  {
+   "id": "11b0bj6",
+   "titulo": "CTPP aprova mudanças em normas de segurança e saúde no trabalho",
+   "link": "https://fenacon.org.br/noticias/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho/",
+   "resumo": "Alterações abrangem atividades de limpeza urbana e construção civil, ampliam prazo para adequação de máquinas e definem prioridades normativas para 2027 e 2028 A Comissão Tripartite Paritária Permanente (CTPP), fórum do Governo Federal vinculado ao Ministério do Trabalho e…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T01:36:31.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T01:44:15.144Z"
+  },
+  {
+   "id": "13lyh91",
+   "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
+   "link": "https://fenacon.org.br/noticias/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal/",
+   "resumo": "Congresso alterou regras sobre gastos, doações eleitorais e tributação O Congresso Nacional promulgou na sexta-feira (11) a Emenda Constitucional 143/2026, que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T00:11:43.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T01:44:15.144Z"
+  },
   {
    "id": "1d28c25",
    "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
@@ -2967,36 +2999,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T20:35:19.660Z"
-  },
-  {
-   "id": "1xtoin",
-   "titulo": "Peritos contábeis ganham destaque como agentes estratégicos no combate à corrupção na CNPC",
-   "link": "https://cfc.org.br/noticias/peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-corrupcao-na-cnpc/",
-   "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T16:41:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "1skyi5e",
-   "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master",
-   "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que o governo federal alertou gestores de regimes próprios de previdência de estados e municípios sobre os riscos de investimentos no Banco Master. Segundo ele, a maior parte dos fundos seguiu a…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-02T16:09:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T16:35:19.993Z"
   }
  ]
 }
