@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T20:05:20.456Z",
+ "atualizadoEm": "2026-12-14T20:35:19.437Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T20:05:20.456Z"
+   "ultimaVez": "2026-12-14T20:35:19.437Z"
   }
  ],
  "noticias": [
+  {
+   "id": "5k2ppc",
+   "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
+   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta segunda-feira (14) uma atualização na previsão de receitas do Orçamento de 2027, com acréscimo de R$ 15,1 bilhões na arrecadação. O aumento considera os efeitos das mudanças tributárias incluídas no pacote de ajuste fiscal…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-14T20:18:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T20:35:19.437Z"
+  },
   {
    "id": "ud3420",
    "titulo": "Incentivos fiscais do Governo de Sergipe impulsionam a renovação da frota de ônibus na Grande Aracaju",
@@ -2983,23 +2998,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T12:28:12.048Z"
-  },
-  {
-   "id": "1my3ewr",
-   "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
-   "link": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
-   "resumo": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-03T11:13:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T14:35:19.548Z"
   }
  ]
 }
