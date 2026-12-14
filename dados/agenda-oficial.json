@@ -3,7 +3,7 @@
  "versao": 1,
  "fonte": "Receita Federal — Agenda Tributária",
  "fonteUrl": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/",
- "atualizadoEm": "2026-12-01T10:05:27.633Z",
+ "atualizadoEm": "2026-12-14T18:35:24.880Z",
  "meses": [
   {
    "ano": 2026,
@@ -875,6 +875,408 @@
        "documento": "GPS",
        "categoria": "-- / --",
        "base": "Lei nº 8.212/91 Art. 21"
+      }
+     ]
+    },
+    {
+     "data": "2026-12-18",
+     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/agenda-tributaria/2026/Dezembro/dia-18-12-2026",
+     "declaracoes": [
+      {
+       "quem": "PJ/PF",
+       "nome": "DCTFWeb Anual",
+       "periodo": "Ano-Calendário 2026",
+       "base": "Instrução Normativa RFB nº 2.237/2024",
+       "baseLink": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141910"
+      }
+     ],
+     "pagamentos": [
+      {
+       "codigo": "--",
+       "grupo": "Simples Doméstico",
+       "descricao": "Regime unificado de pagamento de tributos, de contribuições e dos demais encargos do empregador doméstico",
+       "periodo": "Mês Anterior (11/2026)",
+       "documento": "DAE",
+       "categoria": "DCTFWeb Geral Mensal / eSocial",
+       "base": ""
+      },
+      {
+       "codigo": "4574",
+       "grupo": "PIS/Pasep",
+       "descricao": "Entidades financeiras e equiparadas",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / MIT",
+       "base": "Lei Complementar nº 7/70 Art. 1º"
+      },
+      {
+       "codigo": "3208",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Aluguéis e royalties pagos a pessoa física",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 7.713/88 Art. 7º"
+      },
+      {
+       "codigo": "3277",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Rendimentos de partes beneficiárias ou de fundador",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Decreto-Lei nº 5.844/43 Art. 96"
+      },
+      {
+       "codigo": "3223",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Resgate Previdência Complementar/Modalidade Contribuição Definida/Variável - Não Optante Tributação Exclusiva",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 7.713/88 Art. 31"
+      },
+      {
+       "codigo": "3556",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Resgate Previdência Complementar/Modalidade Benefício Definido - Não Optante Tributação Exclusiva",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 4.506/64 Art. 16"
+      },
+      {
+       "codigo": "3579",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Resgate Previdência Complementar - Optante Tributação Exclusiva",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 11.053/04 Art. 1º"
+      },
+      {
+       "codigo": "3540",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Benefício Previdência Complementar - Não Optante Tributação Exclusiva",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 4.506/64 Art. 16"
+      },
+      {
+       "codigo": "5565",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos de Capital - Benefício Previdência Complementar - Optante Tributação Exclusiva",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 11.053/04 Art. 1º"
+      },
+      {
+       "codigo": "0561",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos do Trabalho - Trabalho assalariado (exceto Trabalhador Doméstico)",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / eSocial",
+       "base": "Lei nº 7.713/88 Art. 7º"
+      },
+      {
+       "codigo": "0588",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos do Trabalho - Trabalho sem vínculo empregatício",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / eSocial",
+       "base": "Lei nº 7.713/88 Art. 7º"
+      },
+      {
+       "codigo": "3533",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos do Trabalho - Aposentadoria Regime Geral ou do Servidor Público",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / eSocial",
+       "base": "Lei nº 4.506/64 Art. 16"
+      },
+      {
+       "codigo": "3562",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos do Trabalho - Participação nos Lucros ou Resultados - PLR",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / eSocial",
+       "base": "Lei nº 10.101/00 Art. 3º"
+      },
+      {
+       "codigo": "5936",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos do Trabalho - Rendimentos decorrentes de decisão da Justiça do Trabalho, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 8.8541/92 Art 46"
+      },
+      {
+       "codigo": "1889",
+       "grupo": "IRRF",
+       "descricao": "Rendimentos do Trabalho - Rendimentos Acumulados",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / eSocial",
+       "base": "Lei nº 7.713/88 Art. 12-A"
+      },
+      {
+       "codigo": "1708",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Remuneração de serviços prestados por pessoa jurídica",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Decreto-Lei nº 2.462/88 Art. 3º"
+      },
+      {
+       "codigo": "5944",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Pagamentos de PJ a PJ por serviços de factoring",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Decreto-Lei nº 2.030/83 Art. 2º"
+      },
+      {
+       "codigo": "3280",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Pagamento PJ a cooperativa de trabalho",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 8.541/92 Art. 45"
+      },
+      {
+       "codigo": "5204",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Juros e indenizações de lucros cessantes",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 8.981/95 Art. 60"
+      },
+      {
+       "codigo": "6891",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Vida Gerador de Benefício Livre (VGBL)",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 7.713/88 Art. 7º"
+      },
+      {
+       "codigo": "6904",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Indenização por danos morais",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 7.713/88 Art. 7º"
+      },
+      {
+       "codigo": "5928",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Rendimentos decorrentes de decisão da Justiça Federal, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 27"
+      },
+      {
+       "codigo": "1895",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Rendimentos decorrentes de decisão da Justiça dos Estados/Distrito Federal, exceto o disposto no art. 12-A da Lei nº 7.713, de 1988",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 7.713/88 Art. 12º-B"
+      },
+      {
+       "codigo": "8045",
+       "grupo": "IRRF",
+       "descricao": "Outros Rendimentos - Demais rendimentos",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 7.450/85 Art. 53"
+      },
+      {
+       "codigo": "1841",
+       "grupo": "IRRF",
+       "descricao": "Lucros ou Dividendos - residentes no país",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 9.249/95 Art. 10 § 4º"
+      },
+      {
+       "codigo": "5952",
+       "grupo": "CSRF",
+       "descricao": "Retenção de contribuições - pagamentos de PJ a PJ de direito privado (Cofins, PIS/Pasep, CSLL)",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 30"
+      },
+      {
+       "codigo": "5979",
+       "grupo": "CSRF",
+       "descricao": "Retenção PIS/Pasep - pagamentos de PJ a PJ de direito privado",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 30"
+      },
+      {
+       "codigo": "5960",
+       "grupo": "CSRF",
+       "descricao": "Retenção Cofins - pagamentos de PJ a PJ de direito privado",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 30"
+      },
+      {
+       "codigo": "5987",
+       "grupo": "CSRF",
+       "descricao": "Retenção CSLL - pagamentos de PJ a PJ de direito privado",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 30"
+      },
+      {
+       "codigo": "2985",
+       "grupo": "Contribuição Previdenciária",
+       "descricao": "Contribuição Previdenciária Sobre Receita Bruta",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf CP",
+       "base": "Lei nº 12.546/11 Art. 7º"
+      },
+      {
+       "codigo": "2991",
+       "grupo": "Contribuição Previdenciária",
+       "descricao": "Contribuição Previdenciária Sobre Receita Bruta",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf CP",
+       "base": "Lei nº 12.546/11 Art. 8º"
+      },
+      {
+       "codigo": "7987",
+       "grupo": "Cofins",
+       "descricao": "Entidades financeiras e equiparadas",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / MIT",
+       "base": "Lei Complementar nº 70/91 Art. 1º"
+      },
+      {
+       "codigo": "0039",
+       "grupo": "IRRF",
+       "descricao": "Remuneração Serviços Prestados por Pessoa Jurídica - Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Decreto-Lei nº 2.030/83 Art. 2º"
+      },
+      {
+       "codigo": "0067",
+       "grupo": "CSRF",
+       "descricao": "Produtos - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "0070",
+       "grupo": "CSRF",
+       "descricao": "Transporte de Passageiros - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "0082",
+       "grupo": "CSRF",
+       "descricao": "Financeiras - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "0095",
+       "grupo": "CSRF",
+       "descricao": "Serviços - Retenção em Pagamentos por Órgãos Públicos - Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "0110",
+       "grupo": "CSRF",
+       "descricao": "Medicamentos Adquiridos do Distribuidor ou Varejista - Retido por Órgão Público - Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "0122",
+       "grupo": "CSRF",
+       "descricao": "Transporte Internacional de Passageiros-Empresas Nacionais - Retido por Órgão Público-Operações Intra Orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "0123",
+       "grupo": "CSRF",
+       "descricao": "Bens e serviços adquiridos de sociedades cooperativas e associações profissionais ou assemelhadas - Retido por órgão público - Operações Intra-orçamentárias",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF",
+       "categoria": "DCTFWeb Geral Mensal / Reinf RET",
+       "base": "Lei nº 10.833/03 Art. 34 Inc III"
+      },
+      {
+       "codigo": "1082",
+       "grupo": "Contribuição Previdenciária",
+       "descricao": "Contribuição previdenciária descontada de segurados empregados e avulsos e de trabalhadores rurais contratados por pequeno prazo",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF/DAE",
+       "categoria": "DCTFWeb Geral Mensal / Empregador Doméstico / Segurado Especial / Aferição de Obra / Reclamatória Trabalhista / 1-eSocial / 5-Sero",
+       "base": "Lei nº 8.212/91 Art. 20"
+      },
+      {
+       "codigo": "1099",
+       "grupo": "Contribuição Previdenciária",
+       "descricao": "Contribuição Previdenciária descontada de segurados contribuintes individuais",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF/DAE",
+       "categoria": "DCTFWeb Geral Mensal / Reclamatória Trabalhista / 1-eSocial",
+       "base": "Lei nº 8.212/91 Art. 21"
+      },
+      {
+       "codigo": "1138",
+       "grupo": "Contribuição Previdenciária",
+       "descricao": "Contribuição empresa, inclusive SIMPLES concomitante, s/ remuner empregados, avulsos e contrib. individuais, MEI s/ remuner empregado, empregador doméstico s/sal contrib doméstico.",
+       "periodo": "Mês Anterior (30/11/2026)",
+       "documento": "DARF/DAE",
+       "categoria": "DCTFWeb Geral Mensal / Empregador Doméstico / Aferição de Obra / Reclamatória Trabalhista / 1-eSocial / 5-Sero",
+       "base": "Lei nº 8.212/91 Art. 22"
       }
      ]
     },
