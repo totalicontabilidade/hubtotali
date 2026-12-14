@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T11:35:25.354Z",
+ "atualizadoEm": "2026-12-14T12:05:22.264Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-14T10:05:21.026Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,43 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T11:35:25.354Z"
+   "ultimaVez": "2026-12-14T12:05:22.264Z"
   }
  ],
  "noticias": [
+  {
+   "id": "n030xf",
+   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-14T12:05:23.390Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T12:05:22.264Z"
+  },
+  {
+   "id": "yxbjls",
+   "titulo": "Comissão aprova projeto de incentivo a empreendedores científicos",
+   "link": "https://www.camara.leg.br/noticias/1328722-comissao-aprova-projeto-de-incentivo-a-empreendedores-cientificos",
+   "resumo": "Texto segue em análise na Câmara dos Deputados",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-14T11:55:00.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-14T12:05:22.264Z"
+  },
   {
    "id": "1v4ef46",
    "titulo": "Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
@@ -2967,37 +3000,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "2ygbcn",
-   "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
-   "link": "https://cfc.org.br/noticias/pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-conferencia-nacional/",
-   "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T21:24:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "1d7p0vp",
-   "titulo": "Simples: 30 anos de unificação tributária",
-   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/simples-30-anos-de-unificacao-tributaria",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-02T19:59:01.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T20:05:21.336Z"
   }
  ]
 }
