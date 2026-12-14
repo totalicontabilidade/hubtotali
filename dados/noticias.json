@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T01:44:15.144Z",
+ "atualizadoEm": "2026-12-14T10:05:21.026Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,106 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T01:44:15.144Z"
+   "ultimaVez": "2026-12-14T10:05:21.026Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1v4ef46",
+   "titulo": "Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
+   "link": "https://fenacon.org.br/noticias/cruzeiro-da-reforma-tributaria-do-sescon-gf-reune-profissionais-de-todo-o-brasil-em-imersao-de-conhecimento-e-networking/",
+   "resumo": "Realizado a bordo do Navio Costa Diadema, encontro reuniu empresários contábeis, especialistas e representantes de entidades de diferentes estados para discutir os impactos da Reforma Tributária e os caminhos para preparar o setor Entre os dias 5 e 9 de dezembro de 2026, o…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T05:22:20.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T10:05:21.026Z"
+  },
+  {
+   "id": "1mh6vz1",
+   "titulo": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
+   "link": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
+   "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Por Comunicação Fenacon A Receita Federal inicia nesta segunda-feira, 14 de dezembro de 2026, o fechamento do…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T05:21:59.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T10:05:21.026Z"
+  },
+  {
+   "id": "1ktoimz",
+   "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado na sexta-feira",
+   "link": "https://fenacon.org.br/noticias/camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira/",
+   "resumo": "Proposta impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em relação ao PIB A Câmara dos Deputados votou em dois turnos nesta sexta-feira (11) a PEC do Ajuste Fiscal, que impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T04:56:03.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T10:05:21.026Z"
+  },
+  {
+   "id": "x8krdc",
+   "titulo": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+   "link": "https://fenacon.org.br/noticias/comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos/",
+   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados A Comissão de Defesa dos Direitos da Pessoa Idosa da Câmara dos Deputados aprovou o Projeto de Lei 1819/26, que amplia a isenção do Imposto de Renda (IR) sobre rendimentos de aposentadoria e pensão para pessoas com 70…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T04:49:58.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T10:05:21.026Z"
+  },
+  {
+   "id": "1hqrshd",
+   "titulo": "Escala 5×2: portaria estende compensação de folgas a mais categorias",
+   "link": "https://fenacon.org.br/noticias/escala-5x2-portaria-estende-compensacao-de-folgas-a-mais-categorias/",
+   "resumo": "Governo garante salários e ajusta pagamentos por hora e tarefa A cinco dias do fim da escala 6×1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026, que altera as regras de implementação da escala 5 por 2, prevista para substituir…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T03:56:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T10:05:21.026Z"
+  },
+  {
+   "id": "zwq0t0",
+   "titulo": "Cadastro de MEIs no Contrata+Brasil pode ser feito pelo Chat GOV.BR no WhatsApp",
+   "link": "https://fenacon.org.br/noticias/cadastro-de-meis-no-contratabrasil-pode-ser-feito-pelo-chat-gov-br-no-whatsapp/",
+   "resumo": "Medida simplifica o acesso à plataforma digital do Governo Federal que conecta órgãos públicos a pequenos fornecedores para contratações de pequeno porte O cadastro de Microempreendedores Individuais (MEIs) como fornecedores no Contrata+Brasil agora pode ser feito pelo Chat…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-14T03:29:00.000Z",
+   "categorias": [
+    "simples",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-14T10:05:21.026Z"
+  },
   {
    "id": "11b0bj6",
    "titulo": "CTPP aprova mudanças em normas de segurança e saúde no trabalho",
@@ -170,22 +266,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-14T01:44:15.144Z"
-  },
-  {
-   "id": "1d28c25",
-   "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
-   "resumo": "A cinco dias do fim da escala 6x1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026 , que altera as regras de implementação da escala 5 por 2, prevista para substituir gradualmente o modelo 6 por 1. A norma estabelece garantias…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-11T22:30:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-11T22:35:18.550Z"
   },
   {
    "id": "13xytmd",
@@ -365,23 +445,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-11T20:05:21.967Z"
-  },
-  {
-   "id": "afz1s4",
-   "titulo": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
-   "link": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
-   "resumo": "Projeto de lei segue em análise na Câmara dos Deputados",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-11T14:33:00.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-11T15:05:18.975Z"
   },
   {
    "id": "14zi8x4",
@@ -2937,68 +3000,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T20:05:21.336Z"
-  },
-  {
-   "id": "1r58si1",
-   "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
-   "link": "https://cfc.org.br/noticias/painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao-cientifica-na-pericia-contabil/",
-   "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T19:40:30.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T20:05:21.336Z"
-  },
-  {
-   "id": "81oe5c",
-   "titulo": "Cinco mil mulheres vítimas de violência requerem Benefício de Afastamento Protetivo",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/segundo-wolney-queiroz-beneficio-de-afastamento-protetivo-contribui-para-enfrentar-a-violencia-contra-a-mulher",
-   "resumo": "Wolney Queiroz, da Previdência Social, faz balanço dos primeiros três meses do BAP-Lei Maria da Penha, estabelecido em lei no dia 9 de outubro. O benefício garante seis meses de afastamento remunerado a mulheres afastadas do trabalho, em decisão judicial, por violência",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T19:20:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T20:05:21.336Z"
-  },
-  {
-   "id": "ruh3j9",
-   "titulo": "INSS realiza atendimentos emergenciais na cidade de Tupanciretã",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-realiza-atendimentos-emergenciais-em-tupancireta-cidade-gaucha-atingida-por-tempestade",
-   "resumo": "Segurados do município estão sendo atendidos em um caminhão da Caixa Econômica Federal instalado na praça central do município",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-02T17:55:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T19:05:22.412Z"
-  },
-  {
-   "id": "3r523g",
-   "titulo": "Linguagem clara e uso responsável da inteligência artificial são desafios para a perícia contábil",
-   "link": "https://cfc.org.br/noticias/linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafios-para-a-pericia-contabil/",
-   "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF).…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-02T17:25:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T20:35:19.660Z"
   }
  ]
 }
