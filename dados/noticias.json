@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T11:05:24.235Z",
+ "atualizadoEm": "2026-12-14T11:35:25.354Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 12,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 2,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-14T11:05:24.235Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T11:05:24.235Z"
+   "ultimaVez": "2026-12-14T11:35:25.354Z"
   }
  ],
  "noticias": [
@@ -523,6 +523,21 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-11T12:35:19.506Z"
+  },
+  {
+   "id": "7s9log",
+   "titulo": "Celebração dos 80 anos do Sistema CFC/CRCs reúne lideranças e homenageia personalidades da contabilidade brasileira",
+   "link": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/",
+   "resumo": "O reconhecimento de personalidades que contribuíram para o fortalecimento da contabilidade brasileira e a valorização da trajetória das entidades contábeis nacionais marcaram a cerimônia comemorativa dos 80 anos do Sistema CFC/CRCs, realizada na noite desta quinta-feira (10),…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-11T11:19:23.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-14T11:35:25.354Z"
   },
   {
    "id": "1jv1dgd",
@@ -2980,23 +2995,6 @@
    "categorias": [
     "legislacao",
     "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-02T20:05:21.336Z"
-  },
-  {
-   "id": "dml4p7",
-   "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
-   "resumo": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa Nacional de Conformidade Tributária (PNCT). A medida consta de…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-02T19:41:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T20:05:21.336Z"
