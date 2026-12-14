@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T19:05:20.573Z",
+ "atualizadoEm": "2026-12-14T19:35:19.655Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 2,
+   "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T19:05:20.573Z"
+   "ultimaVez": "2026-12-14T19:35:19.655Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud3420",
+   "titulo": "Incentivos fiscais do Governo de Sergipe impulsionam a renovação da frota de ônibus na Grande Aracaju",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2889",
+   "resumo": "Title: Incentivos fiscais do Governo de Sergipe impulsionam a renovação da frota de ônibus na Grande Aracaju Publicacao: 14/12/2026 16:00 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/14-12-2026/1.jpg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-14T19:10:13.000Z",
+   "categorias": [
+    "sergipe"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T19:35:19.655Z"
+  },
   {
    "id": "rtpnmj",
    "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
@@ -2984,23 +2999,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-03T11:35:21.121Z"
-  },
-  {
-   "id": "15rnfq8",
-   "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
-   "link": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
-   "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-03T05:06:53.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
   }
  ]
 }
