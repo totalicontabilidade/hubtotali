@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T15:35:20.042Z",
+ "atualizadoEm": "2026-12-14T16:35:19.736Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,28 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-14T15:35:20.042Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-14T16:35:19.736Z"
   }
  ],
  "noticias": [
+  {
+   "id": "6d51ei",
+   "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+   "resumo": "Receita Federal divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-14T15:43:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T16:35:19.736Z"
+  },
   {
    "id": "rwqqh8",
    "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
@@ -2981,23 +2998,6 @@
    "sigla": "Fenacon",
    "publicadoEm": "2026-12-03T03:46:00.000Z",
    "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "au68sf",
-   "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-   "link": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
-   "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-03T03:38:00.000Z",
-   "categorias": [
-    "reforma",
     "tributos",
     "legislacao"
    ],
