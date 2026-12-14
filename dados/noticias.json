@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T19:35:19.655Z",
+ "atualizadoEm": "2026-12-14T20:05:20.456Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T19:35:19.655Z"
+   "ultimaVez": "2026-12-14T20:05:20.456Z"
   }
  ],
  "noticias": [
@@ -268,6 +268,22 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-14T17:05:19.464Z"
+  },
+  {
+   "id": "p6pdth",
+   "titulo": "Receita Federal participa dos preparativos para a Copa do Mundo Feminina de 2027",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-dos-preparativos-para-a-copa-do-mundo-feminina-de-2027",
+   "resumo": "Encontro promovido pela Fifa alinhou procedimentos aduaneiros relacionados à competição.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-14T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-14T20:05:20.456Z"
   },
   {
    "id": "1n1rjc8",
@@ -2984,21 +3000,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-02T14:35:19.548Z"
-  },
-  {
-   "id": "rf3qep",
-   "titulo": "Veja quem tem direito ao décimo terceiro salário",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
-   "resumo": "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. Foi instituído em 1962 e corresponde a uma gratificação anual, cujo valor pode ser de um salário integral ou proporcional ao tempo…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-03T11:02:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T11:35:21.121Z"
   }
  ]
 }
