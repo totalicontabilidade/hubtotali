@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T16:35:19.736Z",
+ "atualizadoEm": "2026-12-14T17:05:19.464Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T16:35:19.736Z"
+   "ultimaVez": "2026-12-14T17:05:19.464Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ycdf39",
+   "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
+   "link": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
+   "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos foram publicados nesta segunda-feira (14) na página do exame no portal da…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-14T16:00:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T17:05:19.464Z"
+  },
   {
    "id": "6d51ei",
    "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
@@ -189,6 +204,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-14T15:35:20.042Z"
+  },
+  {
+   "id": "8hvh5p",
+   "titulo": "Receita Federal retém mercadorias avaliadas em R$ 2,2 milhões durante fiscalização de ônibus de turismo em Foz do Iguaçu",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-mercadorias-avaliadas-em-r-2-2-milhoes-durante-fiscalizacao-de-onibus-de-turismo-em-foz-do-iguacu",
+   "resumo": "Ações realizadas entre sábado e domingo também resultaram na apreensão de aproximadamente 117 kg de droga análoga à maconha e na prisão em flagrante de duas pessoas.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-14T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-14T17:05:19.464Z"
   },
   {
    "id": "1n1rjc8",
@@ -2968,38 +2999,6 @@
    "categorias": [
     "reforma",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "156urym",
-   "titulo": "Comissão aprova fim de adicional da CSLL ligado às regras globais de tributação",
-   "link": "https://fenacon.org.br/noticias/comissao-aprova-fim-de-adicional-da-csll-ligado-as-regras-globais-de-tributacao/",
-   "resumo": "Proposta também amplia até 2030 o uso de créditos sobre lucros de controladas no exterior A Comissão de Desenvolvimento Econômico da Câmara dos Deputados aprovou o Projeto de Lei 1666/25, dos deputados Gilson Marques (Novo-SC), Adriana Ventura (Novo-SP) e Marcel van Hattem…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-03T03:46:25.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "oqmzgk",
-   "titulo": "Receita Federal esclarece critérios para enquadrar atividades com inteligência artificial como inovação tecnológica",
-   "link": "https://fenacon.org.br/noticias/receita-federal-esclarece-criterios-para-enquadrar-atividades-com-inteligencia-artificial-como-inovacao-tecnologica/",
-   "resumo": "Solução de Consulta Cosit nº 193/2026 admite que análise e melhoria de processos, automação e integração de IA possam se enquadrar nos incentivos da Lei do Bem, desde que atendidos requisitos específicos Por Comunicação Fenacon A Receita Federal publicou, no Diário Oficial da…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-03T03:46:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T10:05:20.043Z"
