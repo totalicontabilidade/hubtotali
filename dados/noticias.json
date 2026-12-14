@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T18:35:19.006Z",
+ "atualizadoEm": "2026-12-14T19:05:20.573Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "simples",
@@ -53,15 +53,15 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "a página veio, mas não achei notícia nenhuma nela (mudou o leiaute?)",
    "ultimaVez": "2026-12-14T18:35:19.006Z"
   },
   {
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 2,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ultimaVez": "2026-12-14T19:05:20.573Z"
   }
  ],
  "noticias": [
+  {
+   "id": "rtpnmj",
+   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+   "resumo": "Renato Araújo / Câmara dos Deputados Kim Kataguiri: medida busca evitar o aumento artificial da carga tributária A Comissão de Finanças e Tributação da Câmara dos Deputados debate, na terça-feira (15), os impactos do Projeto de Lei Complementar (PLP) 16/25 na reforma…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-14T18:41:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T19:05:20.573Z"
+  },
   {
    "id": "1bpdn7p",
    "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
@@ -2980,24 +2997,6 @@
    "categorias": [
     "reforma",
     "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T10:05:20.043Z"
-  },
-  {
-   "id": "os4kfd",
-   "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-   "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-03T04:48:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil",
     "legislacao"
    ],
    "relevancia": 3,
