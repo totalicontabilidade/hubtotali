@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T19:05:19.791Z",
+ "atualizadoEm": "2026-12-15T19:35:18.308Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T19:05:19.791Z"
+   "ultimaVez": "2026-12-15T19:35:18.308Z"
   }
  ],
  "noticias": [
@@ -299,6 +299,24 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T18:35:24.549Z"
+  },
+  {
+   "id": "lhduub",
+   "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina em 20 de dezembro",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro",
+   "resumo": "Microempresas e empresas de pequeno porte têm até o próximo domingo (20/12) para rever suas escolhas quanto ao regime de tributação aplicável a partir de janeiro de 2027.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T19:35:18.308Z"
   },
   {
    "id": "198av29",
@@ -2987,22 +3005,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T19:35:19.749Z"
-  },
-  {
-   "id": "zdeveh",
-   "titulo": "Receita Federal realiza mais uma apreensão inusitada na nova Aduana da Ponte Tancredo Neves: galhadas e peles de veado são retidas",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-realiza-mais-uma-apreensao-inusitada-na-nova-aduana-da-ponte-tancredo-neves-galhadas-e-peles-de-veado-sao-retidas",
-   "resumo": "Esta é mais uma apreensão realizada na nova estrutura aduaneira; mercadorias de origem animal estavam no compartimento de carga de veículo que vinha da Argentina.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-04T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-04T17:05:17.285Z"
   }
  ]
 }
