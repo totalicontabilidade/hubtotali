@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T07:31:53.160Z",
+ "atualizadoEm": "2026-12-15T10:05:28.186Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "camara",
@@ -108,15 +108,15 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 0,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ultimaVez": "2026-12-15T10:05:28.186Z"
   }
  ],
  "noticias": [
@@ -2681,6 +2681,23 @@
    "vistaEm": "2026-12-04T21:05:28.881Z"
   },
   {
+   "id": "1mv1rrm",
+   "titulo": "Módulo de Receitas Anteriores do PGDAS-D entra em produção",
+   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=b15a7f65-be25-4641-8cdd-e8477a4b5db4",
+   "resumo": "Ferramenta permite aos optantes a partir de janeiro de 2027 prestarem informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes",
+   "fonte": "simples",
+   "fonteNome": "Simples Nacional",
+   "sigla": "SN",
+   "publicadoEm": "2026-12-04T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T10:05:28.186Z"
+  },
+  {
    "id": "6r0qfq",
    "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
    "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
@@ -2979,22 +2996,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-03T17:05:21.691Z"
-  },
-  {
-   "id": "fjyveq",
-   "titulo": "Inovação tecnológica e valorização dos honorários periciais pautam debate na Conferência Nacional de Perícia Contábil",
-   "link": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
-   "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T15:09:10.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T15:35:22.269Z"
   }
  ]
 }
