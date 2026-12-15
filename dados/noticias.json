@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T22:05:20.336Z",
+ "atualizadoEm": "2026-12-15T22:35:18.380Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T22:05:20.336Z"
+   "ultimaVez": "2026-12-15T22:35:18.380Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1p6p771",
+   "titulo": "Deputada defende proposta que ajusta salário de auxiliar que atua como técnico de enfermagem",
+   "link": "https://www.camara.leg.br/noticias/1329884-deputada-defende-proposta-que-ajusta-salario-de-auxiliar-que-atua-como-tecnico-de-enfermagem",
+   "resumo": "PEC 21/24 já foi aprovada pela CCJ da Câmara e deve ser analisada por uma comissão especial",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-15T22:09:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T22:35:18.380Z"
+  },
   {
    "id": "tm0qkz",
    "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
@@ -2987,21 +3003,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-07T10:05:19.024Z"
-  },
-  {
-   "id": "1ugy1n",
-   "titulo": "Guia de Custos avança nos estados e fortalece o papel da contabilidade pública na qualidade do gasto",
-   "link": "https://cfc.org.br/noticias/guia-de-custos-avanca-nos-estados-e-fortalece-o-papel-da-contabilidade-publica-na-qualidade-do-gasto/",
-   "resumo": "Após recomendação assinada pelo CFC, gestores estaduais discutem estratégias para a implementação dos sistemas de custos e a aplicação prática da NBC TSP 34 A implementação de sistemas de custos na administração pública brasileira avança e amplia as perspectivas de atuação…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-05T14:12:26.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-05T14:35:17.933Z"
   }
  ]
 }
