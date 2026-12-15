@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T10:35:17.744Z",
+ "atualizadoEm": "2026-12-15T11:05:22.899Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "camara",
@@ -108,15 +108,15 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 0,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T10:35:17.744Z"
+   "ultimaVez": "2026-12-15T11:05:22.899Z"
   }
  ],
  "noticias": [
