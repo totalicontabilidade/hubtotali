@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T21:05:25.257Z",
+ "atualizadoEm": "2026-12-15T21:35:20.721Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T21:05:25.257Z"
+   "ultimaVez": "2026-12-15T21:35:20.721Z"
   }
  ],
  "noticias": [
+  {
+   "id": "r1cxea",
+   "titulo": "Avança inclusão de microempreendedor individual no Desenrola Brasil 3.0",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-inclusao-de-microempreendedor-individual-no-desenrola-brasil-3.0",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-15T21:17:23.000Z",
+   "categorias": [
+    "legislacao",
+    "simples"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T21:35:20.721Z"
+  },
   {
    "id": "2ml527",
    "titulo": "Paim pede que empresas não recorram à Justiça contra o fim da escala 6x1",
@@ -153,6 +169,22 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-15T20:35:30.437Z"
+  },
+  {
+   "id": "uyhwgc",
+   "titulo": "Previdência reduz tempo de espera e concessão mensal de benefícios sobe 48%",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
+   "resumo": "Em balanço apresentado ao Conselho Nacional de Previdência Social, ministro Wolney Queiroz destaca atendimento sem fila no INSS, devolução de R$ 3,65 bilhões a aposentados e pensionistas e ampliação da proteção social",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-15T20:03:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T21:35:20.721Z"
   },
   {
    "id": "xv4dug",
@@ -2969,37 +3001,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T21:35:17.776Z"
-  },
-  {
-   "id": "17c7ix7",
-   "titulo": "Dezembro é o último mês para o cumprimento da pontuação do PEPC",
-   "link": "https://cfc.org.br/noticias/dezembro-e-o-ultimo-mes-para-o-cumprimento-da-pontuacao-do-pepc/",
-   "resumo": "O prazo para o cumprimento dos 40 pontos anuais do Programa de Educação Profissional Continuada (PEPC) é 31 de dezembro de 2026. Os profissionais obrigados que ainda não atingiram a meta precisam fechar a pontuação até o último dia do mês. Cursos concluídos após essa data não…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-04T19:31:23.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T19:35:19.749Z"
-  },
-  {
-   "id": "xkz0uf",
-   "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
-   "resumo": "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no Diário Oficial da União estabelece regras para atividades consideradas regimes especiais após a promulgação da emenda à Constituição que acabou com a escala 6x1 e instituiu dois dias de folga…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-04T18:50:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T19:05:21.937Z"
   }
  ]
 }
