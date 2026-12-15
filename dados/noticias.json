@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T17:05:25.087Z",
+ "atualizadoEm": "2026-12-15T17:35:18.784Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 4,
+   "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "camara",
@@ -108,16 +108,16 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T16:35:26.178Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,57 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T17:05:25.087Z"
+   "ultimaVez": "2026-12-15T17:35:18.784Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud342p",
+   "titulo": "Esquemas de sonegação no comércio de grãos movimentaram R$ 214,5 milhões em Sergipe",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2891",
+   "resumo": "Title: Esquemas de sonegação no comércio de grãos movimentaram R$ 214,5 milhões em Sergipe Publicacao: 15/12/2026 14:20 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/15-12-2026/2.jpeg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-15T17:21:05.000Z",
+   "categorias": [
+    "sergipe"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T17:35:18.784Z"
+  },
+  {
+   "id": "9vv79z",
+   "titulo": "Antes e depois do Simples Nacional: a atuação da Fenacon nos 20 anos da Lei Geral da Micro e Pequena Empresa",
+   "link": "https://fenacon.org.br/noticias/antes-e-depois-do-simples-nacional-a-atuacao-da-fenacon-nos-20-anos-da-lei-geral-da-micro-e-pequena-empresa/",
+   "resumo": "Da articulação no Congresso Nacional à capacitação de cerca de 37 mil multiplicadores, a Federação esteve à frente de mobilizações que contribuíram para a aprovação e o aprimoramento da legislação",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T17:19:04.000Z",
+   "categorias": [
+    "simples",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T17:35:18.784Z"
+  },
+  {
+   "id": "lu0kip",
+   "titulo": "Acolhimento de migrantes e refugiados sem exigência de CPF avança",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/acolhimento-de-migrantes-e-refugiados-sem-exigencia-de-cpf-avanca",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-15T16:38:15.000Z",
+   "categorias": [
+    "legislacao",
+    "empresas"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-15T17:35:18.784Z"
+  },
   {
    "id": "1odoqtf",
    "titulo": "Aeronaves públicas poderão ter isenção de taxas em missões oficiais",
@@ -2952,54 +2999,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-04T08:07:13.747Z"
-  },
-  {
-   "id": "mlo4o5",
-   "titulo": "DeRE: ambiente de produção beta começa a receber eventos mensais nesta sexta-feira (4)",
-   "link": "https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/",
-   "resumo": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-04T06:10:40.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-04T08:07:13.747Z"
-  },
-  {
-   "id": "lpmzi7",
-   "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-   "link": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/",
-   "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou na quarta-feira (2) a admissibilidade da Proposta de Emenda à Constituição…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-04T05:35:40.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-04T08:07:13.747Z"
-  },
-  {
-   "id": "e3itsy",
-   "titulo": "Fenacon participa da abertura da Conferência Nacional de Perícia Contábil, em Brasília",
-   "link": "https://fenacon.org.br/noticias/fenacon-participa-da-abertura-da-conferencia-nacional-de-pericia-contabil-em-brasilia/",
-   "resumo": "Diretora Cleide Rodrigues Barreto Matheus representou a Federação no evento, que reúne profissionais e especialistas para debater a qualificação, os desafios e as perspectivas da perícia contábil A Fenacon participou, nesta quarta-feira (2), da abertura da Conferência…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-04T04:12:01.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-12-04T08:07:13.747Z"
   }
  ]
