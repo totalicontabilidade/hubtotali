@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T14:05:25.682Z",
+ "atualizadoEm": "2026-12-15T14:35:20.290Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T14:05:25.682Z"
+   "ultimaVez": "2026-12-15T14:35:20.290Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1nog5o8",
+   "titulo": "Receita Federal participa da 4ª reunião do Fórum de Gestores Federais de Alagoas",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-da-4a-reuniao-do-forum-de-gestores-federais-de-alagoas",
+   "resumo": "Encontro fortalece a articulação institucional, a cooperação e a integração entre os órgãos federais no estado.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T14:35:22.050Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T14:35:20.290Z"
+  },
   {
    "id": "1ndskc1",
    "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
@@ -147,7 +163,7 @@
    "fonte": "govbr",
    "fonteNome": "Agência Gov (governo federal)",
    "sigla": "Gov",
-   "publicadoEm": "2026-12-15T13:55:50.000Z",
+   "publicadoEm": "2026-12-15T13:55:00.000Z",
    "categorias": [
     "reforma",
     "tributos",
@@ -2982,22 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T10:05:20.393Z"
-  },
-  {
-   "id": "1mwqeot",
-   "titulo": "Lula assina Medida Provisória com medidas de apoio ao setor aéreo e financiamento de até R$ 3 bilhões",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/presidente-lula-assina-mp-com-medidas-de-apoio-ao-setor-aereo-e-financiamento-de-ate-r-3-bilhoes",
-   "resumo": "Medida mantém em 3% o Imposto de Renda sobre operações de leasing de aeronaves em 2027 e autoriza linha de crédito para capital de giro das companhias aéreas",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-03T21:51:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T12:05:18.239Z"
   }
  ]
 }
