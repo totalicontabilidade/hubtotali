@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-14T20:35:19.437Z",
+ "atualizadoEm": "2026-12-15T07:31:53.160Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,121 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-14T20:35:19.437Z"
+   "ultimaVez": "2026-12-15T07:31:53.160Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1s2v1ma",
+   "titulo": "Lei Geral da Micro e Pequena Empresa completa 20 anos e país ultrapassa 24 milhões de pequenos negócios",
+   "link": "https://fenacon.org.br/noticias/lei-geral-da-micro-e-pequena-empresa-completa-20-anos-e-pais-ultrapassa-24-milhoes-de-pequenos-negocios/",
+   "resumo": "Legislação criou o Simples Nacional, facilitou a formalização e abriu caminho para avanços no crédito e nas compras públicas O Brasil passou de cerca de 5,3 milhões de pequenos negócios, em 2006, para mais de 24 milhões de empresas ativas em 2026. Atualmente, as micro e…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T05:24:19.000Z",
+   "categorias": [
+    "simples",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
+  {
+   "id": "6ok669",
+   "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
+   "link": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/",
+   "resumo": "Especialistas alertam para o aumento de multas, o fim da simplicidade nas exportações indiretas e a burocratização do drawback Por Silvia Pimentel A reforma tributária promete reestruturar as operações de comércio exterior no Brasil. Com a chegada do Imposto sobre Bens e…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T05:20:24.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
+  {
+   "id": "lunncv",
+   "titulo": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-publicacao-detalha-emissao-e-procedimentos-de-documentos-fiscais-eletronicos/",
+   "resumo": "Normativo consolida regras para 18 documentos, incluindo NF-e, NFC-e, NFS-e e CT-e, e prevê que novos prazos de cancelamento para nove modelos passem a valer em 2028 Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS)…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T04:57:58.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
+  {
+   "id": "g7i7p2",
+   "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
+   "link": "https://fenacon.org.br/reforma-tributaria/receita-orienta-sobre-cashback-para-contas-de-luz-agua-gas-canalizado-e-telefonia/",
+   "resumo": "Órgão divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor A Receita Federal divulgou nesta segunda-feira (14/12) um comunicado sobre Cashback…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T03:51:48.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
+  {
+   "id": "1hg6pqb",
+   "titulo": "Receita regulamenta uso de créditos de PIS e Cofins para compensar CBS",
+   "link": "https://fenacon.org.br/reforma-tributaria/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs/",
+   "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário A Receita Federal regulamentou a utilização de créditos remanescentes de PIS/Pasep e Cofins para compensação de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T03:43:15.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
+  {
+   "id": "1e3btsm",
+   "titulo": "Caminhos do Brasil, com apoio da CNC, discute competitividade do mercado brasileiro",
+   "link": "https://fenacon.org.br/noticias/caminhos-do-brasil-com-apoio-da-cnc-discute-competitividade-do-mercado-brasileiro/",
+   "resumo": "Nesta terça-feira (15), os jornais O Globo, Valor Econômico e a Rádio CBN, com patrocínio do Sistema Comércio, promovem mais uma edição do Caminhos do Brasil, evento que promove debates e discussões sobre temas relevantes para o desenvolvimento do Brasil, com a participação…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T03:32:58.000Z",
+   "categorias": [],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
+  {
+   "id": "1cos34b",
+   "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
+   "link": "https://fenacon.org.br/noticias/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl/",
+   "resumo": "País tinha 73,8 mil empregos formais no setor e 56,9 mil empresas A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais ativos com…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T03:00:31.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T07:31:53.160Z"
+  },
   {
    "id": "5k2ppc",
    "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
@@ -216,23 +327,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-14T17:05:19.464Z"
-  },
-  {
-   "id": "6d51ei",
-   "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
-   "resumo": "Receita Federal divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-14T15:43:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T16:35:19.736Z"
   },
   {
    "id": "rwqqh8",
@@ -2901,103 +2995,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-03T15:35:22.269Z"
-  },
-  {
-   "id": "dhcgie",
-   "titulo": "Módulo de Receitas Anteriores do PGDAS-D entra em produção",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
-   "resumo": "Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-03T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T20:05:19.592Z"
-  },
-  {
-   "id": "1co9vfb",
-   "titulo": "Receita Disponibiliza módulo de Receitas Anteriores do PGDAS-D",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d",
-   "resumo": "Ferramenta reúne informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-12-03T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T21:05:20.183Z"
-  },
-  {
-   "id": "1kel9y1",
-   "titulo": "Perícia contábil amplia atuação na Justiça e exige conhecimento técnico, investigação e atualização profissional",
-   "link": "https://cfc.org.br/noticias/cnpc-pericia-contabil-amplia-atuacao-na-justica-e-exige-conhecimento-tecnico-investigacao-e-atualizacao-profissional/",
-   "resumo": "A perícia contábil vai muito além da elaboração de cálculos. A atividade exige investigação, domínio de métodos científicos, análise de provas e capacidade de transformar informações complexas em elementos que subsidiem decisões judiciais. Esses desafios estiveram no centro…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T14:55:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T15:35:22.269Z"
-  },
-  {
-   "id": "14a5ag5",
-   "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs",
-   "resumo": "Medida oferece mais segurança na adaptação das sociedades cooperativas às novas regras da Reforma Tributária do Consumo e valerá para o ano-calendário de 2027.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-03T13:35:26.663Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T13:35:24.987Z"
-  },
-  {
-   "id": "duo2yx",
-   "titulo": "BPC garante proteção social e renda a pessoas com deficiência",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/bpc-garante-protecao-social-e-renda-a-pessoas-com-deficiencia",
-   "resumo": "Benefício pago pelo INSS assegura um salário mínimo por mês a pessoas com deficiência em situação de vulnerabilidade que atendam aos critérios legais",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-03T12:37:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T13:35:24.987Z"
-  },
-  {
-   "id": "2l40i9",
-   "titulo": "Contabilidade ganha destaque no mercado e abre caminho para carreiras com salários de até R$ 93,5 mil em 2027",
-   "link": "https://cfc.org.br/noticias/contabilidade-ganha-destaque-no-mercado-e-abre-caminho-para-carreiras-com-salarios-de-ate-r-935-mil-em-2027/",
-   "resumo": "Levantamento aponta diretor financeiro entre os cargos mais bem remunerados do país; tecnologia, qualificação e visão estratégica ampliam oportunidades para profissionais da área A contabilidade está entre as áreas profissionais de destaque para 2027. De acordo com o Guia…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T12:20:58.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-03T12:28:12.048Z"
   }
  ]
 }
