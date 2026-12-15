@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T18:35:24.549Z",
+ "atualizadoEm": "2026-12-15T19:05:19.791Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T18:35:24.549Z"
+   "ultimaVez": "2026-12-15T19:05:19.791Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ji2tx7",
+   "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
+   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
+   "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os candidatos que desejarem contestar as respostas das provas…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-15T18:47:12.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T19:05:19.791Z"
+  },
   {
    "id": "1tjbz3j",
    "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
@@ -2988,21 +3003,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-04T17:05:17.285Z"
-  },
-  {
-   "id": "1l984um",
-   "titulo": "EQT 2/2026: resultado preliminar da prova discursiva já está disponível",
-   "link": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/",
-   "resumo": "A consulta ao resultado definitivo da prova discursiva da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 já está disponível no site da Fundação Getulio Vargas (FGV), banca organizadora do certame. Os candidatos podem conferir o desempenho individual aqui. Quem…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-04T14:26:58.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T14:35:25.917Z"
   }
  ]
 }
