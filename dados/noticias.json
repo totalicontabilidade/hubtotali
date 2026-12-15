@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T17:35:18.784Z",
+ "atualizadoEm": "2026-12-15T18:05:25.711Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T17:35:18.784Z"
+   "ultimaVez": "2026-12-15T18:05:25.711Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1tjbz3j",
+   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
+   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
+   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber quanto custam suas políticas públicas”, de autoria do presidente do Conselho…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-15T17:46:12.000Z",
+   "categorias": [
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T18:05:25.711Z"
+  },
   {
    "id": "ud342p",
    "titulo": "Esquemas de sonegação no comércio de grãos movimentaram R$ 214,5 milhões em Sergipe",
@@ -252,6 +268,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T15:35:20.007Z"
+  },
+  {
+   "id": "198av29",
+   "titulo": "Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes",
+   "resumo": "Atuação integrada comprovou esvaziamento patrimonial durante recuperação judicial",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T18:05:25.711Z"
   },
   {
    "id": "1nog5o8",
@@ -2970,36 +3002,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T13:05:19.802Z"
-  },
-  {
-   "id": "1ggsjai",
-   "titulo": "Presidente do CFC convoca instituições do MCCE para aliança em defesa da sociedade e destaca papel da contabilidade no fortalecimento do controle social",
-   "link": "https://cfc.org.br/noticias/__trashed/",
-   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou, na última quarta-feira (2), da reunião de encerramento do Comitê Nacional do Movimento de Combate à Corrupção Eleitoral (MCCE) em 2026. Realizado na sede do CFC, em Brasília, o encontro…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-04T11:38:31.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T12:05:18.239Z"
-  },
-  {
-   "id": "kqyatz",
-   "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
-   "link": "https://fenacon.org.br/reforma-tributaria/programa-de-conformidade-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs/",
-   "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal O presidente do CGIBS, Flávio César, participou de entrevista na GloboNews ao lado de Robinson Sakiyama Barreirinhas, secretário especial da Receita Federal do…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-04T06:14:59.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-04T08:07:13.747Z"
   }
  ]
 }
