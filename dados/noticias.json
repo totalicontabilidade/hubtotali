@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T11:35:19.722Z",
+ "atualizadoEm": "2026-12-15T12:05:23.620Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,43 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T11:35:19.722Z"
+   "ultimaVez": "2026-12-15T12:05:23.620Z"
   }
  ],
  "noticias": [
+  {
+   "id": "u6dzyo",
+   "titulo": "Operação Blefe apura indícios de crimes tributário e financeiro no setor de apostas online",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/operacao-blefe-apura-indicios-de-crimes-tributario-e-financeiro-no-setor-de-apostas-online",
+   "resumo": "Receita Federal e Ministério Público Federal cumprem 16 mandados de busca e apreensão em três estados, além do bloqueio de 228 milhões de reais.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T12:05:25.387Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-15T12:05:23.620Z"
+  },
+  {
+   "id": "rtpnmj",
+   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
+   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
+   "resumo": "Renato Araújo / Câmara dos Deputados Kim Kataguiri: medida busca evitar o aumento artificial da carga tributária A Comissão de Finanças e Tributação da Câmara dos Deputados debate, nesta terça-feira (15), os impactos do Projeto de Lei Complementar (PLP) 16/25 na reforma…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-15T11:52:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-14T19:05:20.573Z"
+  },
   {
    "id": "8u5let",
    "titulo": "Alfândega de Manaus apreende axolote vivo e amostras biológicas",
@@ -295,23 +328,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-14T19:35:19.655Z"
-  },
-  {
-   "id": "rtpnmj",
-   "titulo": "Comissão debate transição da reforma tributária e impacto na base de cálculo do ICMS",
-   "link": "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms",
-   "resumo": "Renato Araújo / Câmara dos Deputados Kim Kataguiri: medida busca evitar o aumento artificial da carga tributária A Comissão de Finanças e Tributação da Câmara dos Deputados debate, na terça-feira (15), os impactos do Projeto de Lei Complementar (PLP) 16/25 na reforma…",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-14T18:41:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T19:05:20.573Z"
   },
   {
    "id": "1bpdn7p",
@@ -2980,22 +2996,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-03T18:35:20.146Z"
-  },
-  {
-   "id": "cilhup",
-   "titulo": "Palestra magna aborda rigor técnico e responsabilidade na elaboração do laudo pericial contábil",
-   "link": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/",
-   "resumo": "A qualidade do laudo pericial contábil e sua contribuição para as decisões judiciais foram o tema da palestra magna “Laudo pericial contábil: qualidade da prova e contribuição para a justiça”, realizada nesta quinta-feira (3), durante a 1ª Conferência Nacional de Perícia…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T17:09:47.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-03T17:35:27.332Z"
   }
  ]
 }
