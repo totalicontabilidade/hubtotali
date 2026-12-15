@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T16:05:23.908Z",
+ "atualizadoEm": "2026-12-15T16:35:26.178Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-15T16:05:23.908Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-15T16:35:26.178Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1odoqtf",
+   "titulo": "Aeronaves públicas poderão ter isenção de taxas em missões oficiais",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/aeronaves-publicas-poderao-ter-isencao-de-taxas-em-missoes-oficiais",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-15T16:08:04.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T16:35:26.178Z"
+  },
   {
    "id": "o28lgl",
    "titulo": "Motta diz que votação de projeto sobre supersalários deve ficar para 2027",
@@ -2984,23 +3000,6 @@
     "contabil"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-12-04T08:07:13.747Z"
-  },
-  {
-   "id": "sz9b21",
-   "titulo": "Reforma Tributária pelo Brasil realiza edição em Minas Gerais",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-em-minas-gerais/",
-   "resumo": "O projeto Reforma Tributária pelo Brasil, iniciativa da Fenacon em parceria com o Conselho Federal de Contabilidade (CFC), realizou mais uma edição nesta quinta-feira (3), em Minas Gerais. O encontro reuniu empresários e profissionais da contabilidade para discutir os…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-04T03:50:26.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-12-04T08:07:13.747Z"
   }
  ]
