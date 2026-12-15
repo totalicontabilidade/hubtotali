@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T13:05:20.862Z",
+ "atualizadoEm": "2026-12-15T14:05:25.682Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,28 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-15T13:05:20.862Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-15T14:05:25.682Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ndskc1",
+   "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
+   "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-15T13:55:50.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T14:05:25.682Z"
+  },
   {
    "id": "1ef5m7n",
    "titulo": "Receita Federal retém 31 quilos de cocaína em Santa Catarina",
@@ -2981,22 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-04T12:05:18.239Z"
-  },
-  {
-   "id": "3ffsl3",
-   "titulo": "Votação em Plenário de isenção para Copa do Mundo Feminina é adiada para terça",
-   "link": "https://www.camara.leg.br/noticias/1325701-votacao-em-plenario-de-isencao-para-copa-do-mundo-feminina-e-adiada-para-terca",
-   "resumo": "Brasil sediará o evento no ano que vem",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-03T18:36:00.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T19:05:19.638Z"
   }
  ]
 }
