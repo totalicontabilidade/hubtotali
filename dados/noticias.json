@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T19:35:18.308Z",
+ "atualizadoEm": "2026-12-15T20:05:26.224Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T19:35:18.308Z"
+   "ultimaVez": "2026-12-15T20:05:26.224Z"
   }
  ],
  "noticias": [
+  {
+   "id": "xv4dug",
+   "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
+   "link": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
+   "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-15T19:54:24.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T20:05:26.224Z"
+  },
   {
    "id": "1ji2tx7",
    "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
@@ -333,6 +348,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T18:05:25.711Z"
+  },
+  {
+   "id": "1tiilbl",
+   "titulo": "Receita Federal e CNJ firmam parceria para ampliar o alcance social da destinação de mercadorias apreendidas",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cnj-firmam-parceria-para-ampliar-o-alcance-social-da-destinacao-de-mercadorias-apreendidas",
+   "resumo": "Iniciativa integra o Programa Receita Cidadã às políticas judiciárias de promoção da cidadania, inclusão e reintegração social de pessoas em situação de vulnerabilidade.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "1nog5o8",
@@ -2971,40 +3002,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-04T21:05:28.881Z"
-  },
-  {
-   "id": "1mv1rrm",
-   "titulo": "Módulo de Receitas Anteriores do PGDAS-D entra em produção",
-   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=b15a7f65-be25-4641-8cdd-e8477a4b5db4",
-   "resumo": "Ferramenta permite aos optantes a partir de janeiro de 2027 prestarem informações de períodos anteriores à opção pelo regime e auxilia na definição da alíquota efetiva das empresas optantes",
-   "fonte": "simples",
-   "fonteNome": "Simples Nacional",
-   "sigla": "SN",
-   "publicadoEm": "2026-12-04T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T10:05:28.186Z"
-  },
-  {
-   "id": "6r0qfq",
-   "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
-   "resumo": "Medida definida pela Portaria PGFN/MF nº 3.546/2026 agiliza o fim de processos sem perspectiva de recuperação",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-12-04T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T19:35:19.749Z"
   }
  ]
 }
