@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T10:05:28.186Z",
+ "atualizadoEm": "2026-12-15T10:35:17.744Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "camara",
@@ -108,16 +108,16 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T07:31:53.160Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T10:05:28.186Z"
+   "ultimaVez": "2026-12-15T10:35:17.744Z"
   }
  ],
  "noticias": [
+  {
+   "id": "8u5let",
+   "titulo": "Alfândega de Manaus apreende axolote vivo e amostras biológicas",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas",
+   "resumo": "Ação realizada em parceria com os Correios reforça o combate à biopirataria e ao tráfico de fauna.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T10:35:19.292Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-15T10:35:17.744Z"
+  },
   {
    "id": "1s2v1ma",
    "titulo": "Lei Geral da Micro e Pequena Empresa completa 20 anos e país ultrapassa 24 milhões de pequenos negócios",
@@ -2980,22 +2996,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-03T17:35:27.332Z"
-  },
-  {
-   "id": "1h0mge",
-   "titulo": "Câmara analisa incentivos à Copa do Mundo Feminina de Futebol; acompanhe",
-   "link": "https://www.camara.leg.br/noticias/1325649-camara-analisa-incentivos-a-copa-do-mundo-feminina-de-futebol-acompanhe",
-   "resumo": "Kayo Magalhães/Câmara dos Deputados Hugo Motta preside a sessão do Plenário desta quinta-feira A Câmara dos Deputados iniciou a Ordem do Dia do Plenário e analisa agora o Projeto de Lei 5742/26, do Poder Executivo, que concede isenções tributárias a bens, mercadorias, bens…",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-03T16:49:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T17:05:21.691Z"
   }
  ]
 }
