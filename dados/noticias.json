@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T12:05:23.620Z",
+ "atualizadoEm": "2026-12-15T12:35:23.420Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 3,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T12:05:23.620Z"
+   "ultimaVez": "2026-12-15T12:35:23.420Z"
   }
  ],
  "noticias": [
@@ -174,7 +174,7 @@
   },
   {
    "id": "8u5let",
-   "titulo": "Alfândega de Manaus apreende axolote vivo e amostras biológicas",
+   "titulo": "Alfândega da Receita Federal em Manaus apreende axolote vivo e amostras biológicas",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas",
    "resumo": "Ação realizada em parceria com os Correios reforça o combate à biopirataria e ao tráfico de fauna.",
    "fonte": "receita",
