@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T15:35:20.007Z",
+ "atualizadoEm": "2026-12-15T16:05:23.908Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "simples",
@@ -53,16 +53,16 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "a página veio, mas não achei notícia nenhuma nela (mudou o leiaute?)",
-   "ultimaVez": "2026-12-14T18:35:19.006Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T15:35:20.007Z"
+   "ultimaVez": "2026-12-15T16:05:23.908Z"
   }
  ],
  "noticias": [
+  {
+   "id": "o28lgl",
+   "titulo": "Motta diz que votação de projeto sobre supersalários deve ficar para 2027",
+   "link": "https://www.camara.leg.br/noticias/1329637-motta-diz-que-votacao-de-projeto-sobre-supersalarios-deve-ficar-para-2027",
+   "resumo": "Presidente da Câmara afirmou que a análise dependerá do espaço na pauta",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-15T15:50:00.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T16:05:23.908Z"
+  },
   {
    "id": "6o5bdb",
    "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
@@ -2983,23 +2999,6 @@
     "reforma",
     "tributos",
     "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-04T08:07:13.747Z"
-  },
-  {
-   "id": "t8bin0",
-   "titulo": "O governo também é cliente do pequeno negócio: Contrata+Brasil supera R$ 100 milhões em contratações",
-   "link": "https://fenacon.org.br/noticias/o-governo-tambem-e-cliente-do-pequeno-negocio-contratabrasil-supera-r-100-milhoes-em-contratacoes/",
-   "resumo": "Com 45 mil fornecedores cadastrados, plataforma criada pelo MGI amplia o acesso de microempreendedores e agricultores familiares às compras públicas e passa a utilizar inteligência artificial para facilitar o cadastro de MEIs pelo WhatsApp Magali de Sousa trabalha no ramo de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-04T03:09:00.000Z",
-   "categorias": [
-    "simples",
-    "trabalhista",
-    "empresas"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-04T08:07:13.747Z"
