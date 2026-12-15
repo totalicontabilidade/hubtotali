@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T12:35:23.420Z",
+ "atualizadoEm": "2026-12-15T13:05:20.862Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "esocial",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 3,
+   "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T12:35:23.420Z"
+   "ultimaVez": "2026-12-15T13:05:20.862Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ef5m7n",
+   "titulo": "Receita Federal retém 31 quilos de cocaína em Santa Catarina",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-31-quilos-de-cocaina-em-santa-catarina",
+   "resumo": "A droga estava oculta em contêiner que tinha como destino à África do Sul",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T13:05:22.818Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-15T13:05:20.862Z"
+  },
+  {
+   "id": "ud342o",
+   "titulo": "Governo de Sergipe divulga calendário de pagamento de dezembro e 2ª parcela do 13º salário",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2890",
+   "resumo": "Title: Governo de Sergipe divulga calendário de pagamento de dezembro e 2ª parcela do 13º salário Publicacao: 15/12/2026 09:50 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/15-12-2026/1.jpeg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-15T12:54:07.000Z",
+   "categorias": [
+    "trabalhista",
+    "sergipe"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T13:05:20.862Z"
+  },
   {
    "id": "u6dzyo",
    "titulo": "Operação Blefe apura indícios de crimes tributário e financeiro no setor de apostas online",
@@ -2965,37 +2997,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-03T19:05:19.638Z"
-  },
-  {
-   "id": "1unelbg",
-   "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
-   "link": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
-   "resumo": "O avanço da tecnologia, o rigor científico na produção de provas e a valorização do trabalho dos peritos contábeis foram destaques da palestra magna de Wilson Zappa Hoog, realizada nesta quinta-feira (3), durante a Conferência Nacional de Perícia Contábil. Com o tema “Perícia…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T18:18:50.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-03T18:35:20.146Z"
-  },
-  {
-   "id": "5fzivg",
-   "titulo": "Enciclopédia inédita é lançada em evento de perícia",
-   "link": "https://cfc.org.br/noticias/enciclopedia-inedita-e-lancada-em-evento-de-pericia/",
-   "resumo": "Os profissionais da contabilidade passam a contar com uma nova fonte de conhecimento de qualidade. Nesta quinta-feira (3), a Enciclopédia da Perícia Contábil foi lançada durante a Conferência Nacional de Perícia Contábil (CNPC). A atividade reuniu parte dos autores da obra e…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T18:00:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-03T18:35:20.146Z"
   }
  ]
 }
