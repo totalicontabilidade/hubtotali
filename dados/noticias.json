@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T15:05:25.654Z",
+ "atualizadoEm": "2026-12-15T15:35:20.007Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,18 +42,18 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T14:35:20.290Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T14:35:20.290Z"
+   "ok": true,
+   "quantas": 386,
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "esocial",
@@ -61,7 +61,7 @@
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": false,
-   "erro": "fetch failed",
+   "erro": "a página veio, mas não achei notícia nenhuma nela (mudou o leiaute?)",
    "ultimaVez": "2026-12-14T18:35:19.006Z"
   },
   {
@@ -69,9 +69,9 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T14:35:20.290Z"
+   "ok": true,
+   "quantas": 14,
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T15:05:25.654Z"
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T15:05:25.654Z"
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 4,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T15:05:25.654Z"
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T14:35:20.290Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-15T14:35:20.290Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T15:05:25.654Z"
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,45 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-15T15:05:25.654Z"
+   "ultimaVez": "2026-12-15T15:35:20.007Z"
   }
  ],
  "noticias": [
+  {
+   "id": "6o5bdb",
+   "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
+   "resumo": "Espaço oferece guia interativo para ajudar o cidadão a identificar se está sujeito à obrigatoriedade e uma seção de perguntas e respostas.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T15:35:20.007Z"
+  },
+  {
+   "id": "1aqtf1m",
+   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+   "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. inciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T15:35:20.007Z"
+  },
   {
    "id": "1nog5o8",
    "titulo": "Receita Federal participa da 4ª reunião do Fórum de Gestores Federais de Alagoas",
@@ -2968,36 +3003,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-04T08:07:13.747Z"
-  },
-  {
-   "id": "slk9on",
-   "titulo": "Entidades contábeis assinam moção em reconhecimento à perícia contábil brasileira",
-   "link": "https://cfc.org.br/noticias/entidades-contabeis-assinam-mocao-em-reconhecimento-a-pericia-contabil-brasileira/",
-   "resumo": "“É a ciência que vai prevalecer”, afirmou o presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, na cerimônia de assinatura da moção conjunta pela valorização da função pericial. O ato marcou o encerramento da Conferência Nacional de Perícia Contábil…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-04T00:18:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-04T19:35:19.749Z"
-  },
-  {
-   "id": "hi0w2h",
-   "titulo": "Simulação de casos práticos das rotinas dos peritos é apresentada na CNPC",
-   "link": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
-   "resumo": "Os participantes da Conferência Nacional de Perícia Contábil (CNPC) tiveram acesso a casos práticos da área. Após a conclusão da agenda teórica do evento, o público pôde assistir à simulação de situações do dia a dia, como as audiências, e observar a aplicação do conhecimento…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-03T22:25:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T10:05:20.393Z"
   }
  ]
 }
