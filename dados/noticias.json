@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T21:35:20.721Z",
+ "atualizadoEm": "2026-12-15T22:05:20.336Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T21:35:20.721Z"
+   "ultimaVez": "2026-12-15T22:05:20.336Z"
   }
  ],
  "noticias": [
+  {
+   "id": "tm0qkz",
+   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
+   "resumo": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da Previdência Social (CNPS). Em fevereiro, o prazo era de 59 dias e, em agosto, de…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-15T21:50:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T22:05:20.336Z"
+  },
+  {
+   "id": "1i34fez",
+   "titulo": "Girão defende transparência na concessão de benefícios previdenciários",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/girao-defende-transparencia-na-concessao-de-beneficios-previdenciarios",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-15T21:47:59.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-15T22:05:20.336Z"
+  },
   {
    "id": "r1cxea",
    "titulo": "Avança inclusão de microempreendedor individual no Desenrola Brasil 3.0",
@@ -2970,37 +3002,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-05T14:35:17.933Z"
-  },
-  {
-   "id": "12sgneu",
-   "titulo": "Prazo para pedir revisão de benefício previdenciário é único e de dez anos, define STJ",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/stj-define-prazo-unico-para-revisao-de-beneficios-previdenciarios",
-   "resumo": "A pedido da AGU, tribunal rejeitou tese do “10 + 10”, pela qual haveria prazo de dez anos para a revisão administrativa pelo INSS e mais dez anos para recorrer à Justiça",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-05T13:45:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-05T14:05:25.217Z"
-  },
-  {
-   "id": "1bqkb62",
-   "titulo": "Ministro de Vargas, Jango propôs dobrar salário mínimo e inflamou golpistas",
-   "link": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/ministro-de-vargas-jango-propos-dobrar-salario-minimo-e-inflamou-golpistas",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-04T21:14:36.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-04T21:35:17.776Z"
   }
  ]
 }
