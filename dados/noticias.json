@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-15T22:35:18.380Z",
+ "atualizadoEm": "2026-12-16T04:43:05.025Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,138 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-15T22:35:18.380Z"
+   "ultimaVez": "2026-12-16T04:43:05.025Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1jxn856",
+   "titulo": "Maioria do STF mantém para hoje início da escala 5×2",
+   "link": "https://fenacon.org.br/noticias/maioria-do-stf-mantem-para-hoje-inicio-da-escala-5x2/",
+   "resumo": "Em julgamento virtual, ministros acompanharam voto de Dino A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5×2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T04:30:46.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "1ap2l7o",
+   "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+   "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
+   "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo, até 15/12/2026 O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, desde esta…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T03:36:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "1uxpam",
+   "titulo": "MEIs devem ficar atentos às mudanças no acesso aos serviços da Receita Federal",
+   "link": "https://fenacon.org.br/noticias/meis-devem-ficar-atentos-as-mudancas-no-acesso-aos-servicos-da-receita-federal/",
+   "resumo": "Funcionalidades do aplicativo MEI serão migradas para o app oficial da Receita Federal Os Microempreendedores Individuais (MEIs) devem ficar atentos às mudanças no acesso aos serviços digitais disponibilizados pela Receita Federal. As funcionalidades que atualmente estão…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T03:05:00.000Z",
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "1fi7cwl",
+   "titulo": "Reforma tributária e o futuro do Simples Nacional para assessores de investimentos",
+   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-e-o-futuro-do-simples-nacional-para-assessores-de-investimentos/",
+   "resumo": "A classificação da assessoria de investimentos como serviço financeiro pela LC 214/25 amplia as discussões sobre o enquadramento tributário do setor e exige atenção aos aspectos societários, regulatórios e empresariais. Por Ricardo Pontes Vivacqua A regulamentação da reforma…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T03:02:10.000Z",
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "12e6ts5",
+   "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
+   "link": "https://fenacon.org.br/noticias/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/",
+   "resumo": "CNI prevê cortes após aumento da retenção de recursos do Sistema S Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a partir de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T03:00:00.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "4ytrw5",
+   "titulo": "Aprovados benefícios tributários para Copa Feminina de Futebol",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-16T02:35:25.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "judklw",
+   "titulo": "Adiada votação de projeto que regulamenta negociação trabalhista no setor público",
+   "link": "https://www.camara.leg.br/noticias/1330043-adiada-votacao-de-projeto-que-regulamenta-negociacao-trabalhista-no-setor-publico",
+   "resumo": "Thiago Cristino/Câmara dos Deputados Deputados na sessão do Plenário O Plenário da Câmara dos Deputados adiou a discussão da proposta que garante aos servidores e empregados públicos pelo menos uma negociação por ano com a administração sobre salários, carreiras e condições…",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-16T01:01:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "esuw33",
+   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "resumo": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia de validade da Emenda Constitucional nº 141. Promulgada pelo Congresso…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-16T00:55:00.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
   {
    "id": "1p6p771",
    "titulo": "Deputada defende proposta que ajusta salário de auxiliar que atua como técnico de enfermagem",
@@ -2876,133 +3004,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-07T21:35:18.848Z"
-  },
-  {
-   "id": "18gt9kg",
-   "titulo": "COMUNICADO: Receita Federal formaliza contratação da FGV para realização do concurso da Carreira Tributária e Aduaneira",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira",
-   "resumo": "Contrato prevê a organização do concurso público com 146 vagas para auditor-fiscal e analista-tributário; próxima etapa será a elaboração do edital e o planejamento das fases do concurso.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-07T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-07T18:05:18.012Z"
-  },
-  {
-   "id": "i6i3ld",
-   "titulo": "Reforma Tributária e protagonismo dos profissionais da contabilidade são destaques da RBC nº 281",
-   "link": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
-   "resumo": "A ampliação do papel estratégico dos profissionais da contabilidade na implementação da Reforma Tributária do Consumo é o principal destaque da edição nº 281 da Revista Brasileira de Contabilidade (RBC), publicação editada pelo Conselho Federal de Contabilidade (CFC). A…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-07T13:58:56.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T14:05:21.043Z"
-  },
-  {
-   "id": "zemi4x",
-   "titulo": "CDH envia ao governo sugestões sobre salários e auxílio-saúde de servidores",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-envia-ao-governo-sugestoes-sobre-salarios-e-auxilio-saude-de-servidores",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-07T11:21:23.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T11:35:18.318Z"
-  },
-  {
-   "id": "1wwg99q",
-   "titulo": "Contribuinte poderá solicitar retirada de pauta de processo incluído em sessão de julgamento para o período entre 20 de dezembro e 20 de janeiro",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/contribuinte-podera-solicitar-retirada-de-pauta-de-processo-incluido-em-sessao-de-julgamento-para-o-periodo-entre-20-de-dezembro-e-20-de-janeiro",
-   "resumo": "Receita Federal orienta contribuintes sobre os direitos de sustentação oral ou retirada de pauta em processos incluídos em sessões de julgamento realizadas entre 20 de dezembro e 20 de janeiro.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-07T11:05:19.726Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T11:05:18.224Z"
-  },
-  {
-   "id": "wkqngo",
-   "titulo": "Governo regulamenta jornadas especiais e repouso semanal após mudanças na escala de trabalho",
-   "link": "https://fenacon.org.br/noticias/governo-regulamenta-jornadas-especiais-e-repouso-semanal-apos-mudancas-na-escala-de-trabalho/",
-   "resumo": "Portaria estabelece regras para categorias com legislação específica, prevê compensação por acordo coletivo e define condições para o diferimento de folgas em atividades realizadas fora da base contratual ou do domicílio Por Comunicação Fenacon O Ministério do Trabalho e…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-07T05:14:22.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T10:05:19.024Z"
-  },
-  {
-   "id": "1cbdnt9",
-   "titulo": "Fenacon participa da última Reunião de Diretoria da CNC em 2026",
-   "link": "https://fenacon.org.br/noticias/fenacon-participa-da-ultima-reuniao-de-diretoria-da-cnc-em-2026/",
-   "resumo": "Presidente Reynaldo Lima Jr. esteve presente no encontro, que apresentou o balanço das ações realizadas ao longo do ano e as perspectivas estratégicas para 2027 A Fenacon participou, na quinta-feira (3), em São Paulo, da última Reunião de Diretoria de 2026 da Confederação…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-07T04:10:07.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T10:05:19.024Z"
-  },
-  {
-   "id": "1t0s2m1",
-   "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
-   "link": "https://fenacon.org.br/noticias/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae/",
-   "resumo": "A Comissão de Assuntos Econômicos (CAE) deve analisar na próxima terça-feira (8), a partir das 10h, o cálculo do Tribunal de Contas da União (TCU) para a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027. O tribunal chegou a uma alíquota de 11,3%. O…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-07T03:47:19.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T10:05:19.024Z"
-  },
-  {
-   "id": "787bvb",
-   "titulo": "Abertura de empresas no país cresce 4,7% em 2026 em sete setores analisados",
-   "link": "https://fenacon.org.br/noticias/abertura-de-empresas-no-pais-cresce-47-em-2026-em-sete-setores-analisados/",
-   "resumo": "As lojas de roupas lideraram em volume de aberturas, com 163.149 novos registros, crescimento de 5,2% em relação ao ano anterior A abertura de empresas de sete setores analisados cresceu 4,7% no Brasil entre 1º de janeiro e 15 de novembro de 2026, na comparação com o mesmo…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-07T03:33:15.000Z",
-   "categorias": [
-    "empresas"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T10:05:19.024Z"
   }
  ]
 }
