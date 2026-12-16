@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T20:05:20.007Z",
+ "atualizadoEm": "2026-12-16T20:35:18.426Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T20:05:20.007Z"
+   "ultimaVez": "2026-12-16T20:35:18.426Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1iwssbm",
+   "titulo": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
+   "link": "https://www.camara.leg.br/noticias/1330486-governo-pede-mudancas-no-orcamento-de-2027-apos-aprovacao-de-medidas-de-ajuste-fiscal",
+   "resumo": "Uma das propostas destina R$ 1,8 bilhão à gestão e à fiscalização de benefícios previdenciários e assistenciais",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-16T20:13:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T20:35:18.426Z"
+  },
   {
    "id": "1jqz8li",
    "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
@@ -2990,22 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-08T13:35:21.540Z"
-  },
-  {
-   "id": "1safspp",
-   "titulo": "Proposta de cidadã obriga divulgação de salário em vaga de emprego",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/proposta-de-cidada-obriga-divulgacao-de-salario-em-vaga-de-emprego",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-08T12:32:20.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T12:35:18.414Z"
   }
  ]
 }
