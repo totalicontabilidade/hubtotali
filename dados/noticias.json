@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T17:35:24.029Z",
+ "atualizadoEm": "2026-12-16T18:05:27.928Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-16T17:05:21.715Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-16T17:05:21.715Z"
+   "ok": true,
+   "quantas": 386,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-16T17:05:21.715Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-16T17:05:21.715Z"
+   "ok": true,
+   "quantas": 14,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T17:35:24.029Z"
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T17:35:24.029Z"
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T17:35:24.029Z"
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-16T17:05:21.715Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-16T17:05:21.715Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-16T17:35:24.029Z"
+   "quantas": 5,
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,41 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T17:35:24.029Z"
+   "ultimaVez": "2026-12-16T18:05:27.928Z"
   }
  ],
  "noticias": [
+  {
+   "id": "17clsih",
+   "titulo": "Aposentadoria para trabalhadora rural identificada como dona de casa avança",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/aposentadoria-para-trabalhadora-rural-identificada-como-dona-de-casa-avanca",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-16T17:56:14.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T18:05:27.928Z"
+  },
+  {
+   "id": "oaahff",
+   "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, comparou nesta quarta-feira (16) a resistência de setores empresariais à redução da jornada de trabalho com a oposição enfrentada por outras conquistas dos trabalhadores ao longo da história brasileira. Como exemplos, citou as…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-16T17:49:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T18:05:27.928Z"
+  },
   {
    "id": "ud342q",
    "titulo": "Governo de Sergipe repassa mais de R$ 1,7 bilhão aos municípios no acumulado até novembro",
@@ -153,6 +184,24 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T16:05:23.446Z"
+  },
+  {
+   "id": "1mg4p5t",
+   "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+   "resumo": "Contribuintes poderão continuar acessando o sistema de Opção pelo Regime Regular do IBS e da CBS por meio do Portal do Simples Nacional e do Portal de Serviços da Receita Federal.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-16T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T18:05:27.928Z"
   },
   {
    "id": "178qi0e",
@@ -2950,53 +2999,6 @@
    "categorias": [
     "reforma",
     "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "lwhj1o",
-   "titulo": "Fenacon assina moção conjunta pela valorização da perícia contábil",
-   "link": "https://fenacon.org.br/noticias/fenacon-assina-mocao-conjunta-pela-valorizacao-da-pericia-contabil/",
-   "resumo": "Diretora Cleide Barreto representou a Federação na assinatura do documento, realizada durante o encerramento da Conferência Nacional de Perícia Contábil, em Brasília A Fenacon participou da assinatura da Moção Conjunta das Entidades Representativas da Profissão Contábil pela…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T05:37:18.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "1mal8zj",
-   "titulo": "Instrução normativa reúne regras para pedidos de benefícios fiscais e regimes especiais",
-   "link": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/",
-   "resumo": "Publicada pela Receita Federal, IN RFB nº 2.352/2026 define procedimentos digitais e critérios de análise para solicitações relacionadas a incentivos tributários e créditos financeiros Por Comunicação Fenacon A Receita Federal publicou, em 4 de dezembro de 2026, a Instrução…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T04:56:35.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "13u0yg1",
-   "titulo": "Pacote fiscal prevê aperto em limite de gastos e tributos a bancos",
-   "link": "https://fenacon.org.br/noticias/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-a-bancos/",
-   "resumo": "Governo estima economia de até R$ 78 bilhões com novas medidas A nova etapa do pacote de ajuste fiscal, anunciada nesta segunda-feira (7), terá medidas para conter despesas, aumentar a arrecadação e ampliar os investimentos públicos. O plano foi anunciado pelo ministro do…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T04:28:26.000Z",
-   "categorias": [
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-08T10:05:23.349Z"
