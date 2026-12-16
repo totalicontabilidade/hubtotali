@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T21:05:19.855Z",
+ "atualizadoEm": "2026-12-16T21:35:31.385Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 13,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "quantas": 14,
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-16T21:05:19.855Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-16T21:35:31.385Z"
   }
  ],
  "noticias": [
+  {
+   "id": "jadjeq",
+   "titulo": "Avança projeto que facilita aposentadoria de trabalhadora rural",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-que-facilita-aposentadoria-de-trabalhadora-rural",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-16T21:05:14.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T21:35:31.385Z"
+  },
   {
    "id": "1rjv114",
    "titulo": "RBC n.º 282 apresenta os desafios da transformação digital na Contabilidade",
@@ -285,6 +301,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T19:51:56.459Z"
+  },
+  {
+   "id": "ejobvt",
+   "titulo": "PGFN atualiza identidade visual do Regularize",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-atualiza-identidade-visual-do-regularize",
+   "resumo": "Atualização visual dos logotipos faz parte da iniciativa da procuradoria para maior identificação; Comprei e Dívida Aberta já passaram pela atualização; Inscreve Fácil será a o próximo portal a passar pela adoção da nova logotipo",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-16T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T21:35:31.385Z"
   },
   {
    "id": "10ad8o2",
@@ -2971,39 +3003,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-08T21:05:18.592Z"
-  },
-  {
-   "id": "sxhzd6",
-   "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-08T14:41:34.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T15:05:19.148Z"
-  },
-  {
-   "id": "l9d45j",
-   "titulo": "Do contrabando ao campo: Receita Federal inaugura projeto pioneiro de sustentabilidade no Espírito Santo",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/do-contrabando-ao-campo-receita-federal-inaugura-projeto-pioneiro-de-sustentabilidade-no-espirito-santo",
-   "resumo": "Iniciativa do Programa Receita Cidadã possibilitará o reaproveitamento de cigarros apreendidos para a produção de fertilizantes orgânicos, beneficiando a pesquisa científica e a agricultura familiar.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-08T14:05:24.216Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-08T14:05:21.588Z"
   }
  ]
 }
