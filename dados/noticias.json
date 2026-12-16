@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T18:05:27.928Z",
+ "atualizadoEm": "2026-12-16T19:05:19.241Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T18:05:27.928Z"
+   "ultimaVez": "2026-12-16T19:05:19.241Z"
   }
  ],
  "noticias": [
@@ -202,6 +202,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T18:05:27.928Z"
+  },
+  {
+   "id": "10ad8o2",
+   "titulo": "Programa Conheça Nossa Aduana recebe estudantes da Faculdade Asces de Caruaru no Porto de Suape",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-conheca-nossa-aduana-recebe-estudantes-da-faculdade-asces-de-caruaru-no-porto-de-suape",
+   "resumo": "Visita do Programa Conheça Nossa Aduana proporcionou os estudantes uma experiência prática sobre as atividades de fiscalização e controle aduaneiro.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-16T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-16T19:05:19.241Z"
   },
   {
    "id": "178qi0e",
@@ -2986,22 +3002,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-08T10:35:18.867Z"
-  },
-  {
-   "id": "1ljxsxh",
-   "titulo": "NFS-e: releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 08 de dezembro",
-   "link": "https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/",
-   "resumo": "A Secretaria-Executiva do Comitê Gestor da NFS-e (SE/CGNFS-e) informa que as evoluções previstas na Nota Técnica 009 (NT009) avançam para uma nova etapa de implantação. Conforme cronograma divulgado aqui, os Releases 1, 2 e 3 serão disponibilizados em ambiente de Produção em…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T06:18:12.000Z",
-   "categorias": [
-    "reforma",
-    "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T10:05:23.349Z"
   }
  ]
 }
