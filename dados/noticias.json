@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T15:05:26.346Z",
+ "atualizadoEm": "2026-12-16T16:05:23.446Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 5,
+   "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-16T15:05:26.346Z"
+   "ultimaVez": "2026-12-16T16:05:23.446Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud342q",
+   "titulo": "Governo de Sergipe repassa mais de R$ 1,7 bilhão aos municípios no acumulado até novembro",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2892",
+   "resumo": "Title: Governo de Sergipe repassa mais de R$ 1,7 bilhão aos municípios no acumulado até novembro Publicacao: 16/12/2026 12:50 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/16-12-2026/1.jpg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-16T15:52:17.000Z",
+   "categorias": [
+    "sergipe"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T16:05:23.446Z"
+  },
   {
    "id": "178qi0e",
    "titulo": "MP do Desenrola 3.0 prevê R$ 750 milhões para fundo garantidor da habitação popular",
@@ -2981,22 +2996,6 @@
    "sigla": "Fenacon",
    "publicadoEm": "2026-12-08T04:28:26.000Z",
    "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "15a8fkc",
-   "titulo": "Receita Federal defere 376 mil pedidos de opção pelo Simples Nacional para 2027",
-   "link": "https://fenacon.org.br/noticias/receita-federal-defere-376-mil-pedidos-de-opcao-pelo-simples-nacional-para-2027/",
-   "resumo": "Solicitações aceitas representam cerca de 57% do total recebido; empresas ainda podem cancelar a escolha pelo regime até 20 de dezembro Por Comunicação Fenacon A Receita Federal deferiu 376 mil solicitações de opção pelo Simples Nacional para 2027, de um total de 657 mil…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T04:08:46.000Z",
-   "categorias": [
-    "simples",
     "tributos"
    ],
    "relevancia": 3,
