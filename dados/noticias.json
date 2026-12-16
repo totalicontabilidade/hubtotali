@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T13:35:22.711Z",
+ "atualizadoEm": "2026-12-16T14:05:24.073Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-16T13:35:22.711Z"
+   "ultimaVez": "2026-12-16T14:05:24.073Z"
   }
  ],
  "noticias": [
+  {
+   "id": "178qi0e",
+   "titulo": "MP do Desenrola 3.0 prevê R$ 750 milhões para fundo garantidor da habitação popular",
+   "link": "https://www.camara.leg.br/noticias/1330163-mp-do-desenrola-3-0-preve-r-750-milhoes-para-fundo-garantidor-da-habitacao-popular",
+   "resumo": "Texto aprovado pela Câmara altera regras de acesso ao Minha Casa, Minha Vida, de renegociação de dívidas habitacionais e de pagamento dos benefícios do INSS",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-16T13:58:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T14:05:24.073Z"
+  },
   {
    "id": "1xne99r",
    "titulo": "Alckmin sanciona lei que institui imposto para big techs",
@@ -2982,22 +2998,6 @@
    "categorias": [
     "simples",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "56fgpk",
-   "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
-   "link": "https://fenacon.org.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
-   "resumo": "Decreto abrangerá novas aplicações e busca regular mercado de títulos O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-08T03:05:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-08T10:05:23.349Z"
