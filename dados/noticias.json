@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T19:51:56.459Z",
+ "atualizadoEm": "2026-12-16T20:05:20.007Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 14,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "quantas": 13,
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T19:51:56.459Z"
+   "ultimaVez": "2026-12-16T20:05:20.007Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1jqz8li",
+   "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+   "link": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria",
+   "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-16T19:48:00.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T20:05:20.007Z"
+  },
   {
    "id": "6eujmi",
    "titulo": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
@@ -2989,21 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-08T12:35:18.414Z"
-  },
-  {
-   "id": "hsoieb",
-   "titulo": "BPC faz 30 anos com recorde de beneficiados e menor tempo entre pedido e concessão",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/bpc-completa-30-anos-e-tempo-medio-de-decisao-cai-para-37-dias",
-   "resumo": "Benefício garante um salário mínimo por mês a pessoas idosas e com deficiência de baixa renda. Prazo médio de análise era de 104 dias e caiu para 37. Hoje, são 689.101 beneficiados. Saiba quem tem direito e como solicitar.",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-08T12:30:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T13:05:20.079Z"
   }
  ]
 }
