@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T04:43:05.025Z",
+ "atualizadoEm": "2026-12-16T10:05:23.240Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,56 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T04:43:05.025Z"
+   "ultimaVez": "2026-12-16T10:05:23.240Z"
   }
  ],
  "noticias": [
+  {
+   "id": "19d6rg5",
+   "titulo": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "resumo": "A escala 5x2 começa a valer no Brasil nesta quarta-feira (16). Com a mudança, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição de salário. A alteração faz parte da…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-16T09:35:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T10:05:23.240Z"
+  },
+  {
+   "id": "xv4dug",
+   "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
+   "link": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
+   "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T05:51:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-15T20:05:26.224Z"
+  },
+  {
+   "id": "vzhzr4",
+   "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em renegociação de dívidas",
+   "link": "https://fenacon.org.br/noticias/camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas/",
+   "resumo": "A MP seguirá para análise no Senado A Câmara dos Deputados aprovou a Medida Provisória 1393/26, que cria o programa Desenrola 3.0 para permitir à União comprar diretamente de bancos as dívidas de pessoas físicas e de microempreendedores individuais (MEIs) com deságio e depois…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T05:13:21.000Z",
+   "categorias": [
+    "simples",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T10:05:23.240Z"
+  },
   {
    "id": "1jxn856",
    "titulo": "Maioria do STF mantém para hoje início da escala 5×2",
@@ -203,6 +249,23 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T04:43:05.025Z"
+  },
+  {
+   "id": "fl1gh6",
+   "titulo": "Senado torna permanente incentivo fiscal à indústria da reciclagem",
+   "link": "https://fenacon.org.br/noticias/senado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem/",
+   "resumo": "Pessoas e empresas que financiam projetos de reciclagem poderão continuar a deduzir parte do Imposto de Renda mesmo depois de 2026, quando o benefício terminaria. O Plenário do Senado aprovou nesta terça-feira (15) o projeto de lei que torna permanente o incentivo fiscal…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-16T03:01:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-16T10:05:23.240Z"
   },
   {
    "id": "12e6ts5",
@@ -361,21 +424,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T21:35:20.721Z"
-  },
-  {
-   "id": "xv4dug",
-   "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
-   "link": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
-   "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T19:54:24.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T20:05:26.224Z"
   },
   {
    "id": "1ji2tx7",
@@ -2952,58 +3000,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-07T19:05:20.526Z"
-  },
-  {
-   "id": "1upejn9",
-   "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da CSLL",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-csll",
-   "resumo": "Nova versão da publicação incorpora novos esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-07T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T17:05:20.433Z"
-  },
-  {
-   "id": "35uvhi",
-   "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-   "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-07T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos",
-    "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T19:35:19.034Z"
-  },
-  {
-   "id": "3h0yyu",
-   "titulo": "Receita Federal padroniza procedimentos para habilitação a regimes especiais e benefícios fiscais.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais",
-   "resumo": "",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-07T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-07T21:35:18.848Z"
   }
  ]
 }
