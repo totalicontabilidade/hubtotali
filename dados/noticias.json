@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T20:35:18.426Z",
+ "atualizadoEm": "2026-12-16T21:05:19.855Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 13,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T20:35:18.426Z"
+   "ultimaVez": "2026-12-16T21:05:19.855Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1rjv114",
+   "titulo": "RBC n.º 282 apresenta os desafios da transformação digital na Contabilidade",
+   "link": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
+   "resumo": "Automação, análise instantânea de dados e execução de multitarefas passaram a integrar, cada vez mais, os processos contábeis por meio da inteligência artificial (IA), já presente no cotidiano de empresas e profissionais. A edição n.° 282 da Revista Brasileira de…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-16T20:51:12.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T21:05:19.855Z"
+  },
   {
    "id": "1iwssbm",
    "titulo": "Governo pede mudanças no Orçamento de 2027 após aprovação de medidas de ajuste fiscal",
@@ -2989,23 +3004,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-08T14:05:21.588Z"
-  },
-  {
-   "id": "16qiez6",
-   "titulo": "Ao vivo: CAE debate cálculo da alíquota da CBS - 8/12/26",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-debate-calculo-da-aliquota-da-cbs-8-12-26",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-08T13:08:59.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T13:35:21.540Z"
   }
  ]
 }
