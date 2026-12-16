@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-16T13:05:25.742Z",
+ "atualizadoEm": "2026-12-16T13:35:22.711Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 386,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-16T13:05:25.742Z"
+   "ultimaVez": "2026-12-16T13:35:22.711Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1xne99r",
+   "titulo": "Alckmin sanciona lei que institui imposto para big techs",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+   "resumo": "O governo federal sancionou, sem vetos, a Lei nº 15.588 , que institui a Cide-Digital – tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a contribuição do setor financeiro e estabelece novas regras para a tributação de…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-16T13:09:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-16T13:35:22.711Z"
+  },
   {
    "id": "1syggf5",
    "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
@@ -2985,22 +3001,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-08T10:05:23.349Z"
-  },
-  {
-   "id": "srsnfh",
-   "titulo": "Proteção trabalhista para o setor de refeições coletivas segue para o Plenário",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/protecao-trabalhista-para-o-setor-de-refeicoes-coletivas-segue-para-o-plenario",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-07T20:28:31.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-07T20:35:18.936Z"
   }
  ]
 }
