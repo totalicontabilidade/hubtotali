@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T15:35:39.084Z",
+ "atualizadoEm": "2026-12-17T16:05:20.572Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ok": true,
+   "quantas": 388,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ok": true,
+   "quantas": 14,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T15:35:39.084Z"
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T15:35:39.084Z"
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T15:35:39.084Z"
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-17T15:35:39.084Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T15:35:39.084Z"
+   "ultimaVez": "2026-12-17T16:05:20.572Z"
   }
  ],
  "noticias": [
@@ -154,6 +154,54 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-17T15:35:39.084Z"
+  },
+  {
+   "id": "6extao",
+   "titulo": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-comenta-nesta-sexta-feira-18-12-a-arrecadacao-do-mes-de-novembro",
+   "resumo": "Coletiva será realizada, às 11h, com transmissão ao vivo pelo YouTube.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T16:05:20.572Z"
+  },
+  {
+   "id": "1r41fa6",
+   "titulo": "Receita Federal viabiliza transações tributárias de aproximadamente R$ 30 bilhões com os Grupos Americanas e Raízen",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-viabiliza-transacoes-tributarias-de-aproximadamente-r-30-bilhoes-com-os-grupos-americanas-e-raizen",
+   "resumo": "Acordos promovem recuperação de créditos tributários, encerramento de milhares de processos e fortalecimento da conformidade fiscal.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T16:05:20.572Z"
+  },
+  {
+   "id": "ys6pe8",
+   "titulo": "Receita Federal recebe missão da OMA para fortalecimento do controle de bens sensíveis",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-recebe-missao-da-oma-para-fortalecimento-do-controle-de-bens-sensiveis",
+   "resumo": "Iniciativa internacional busca aprimorar os controles aduaneiros sobre bens de uso dual e fortalecer a atuação brasileira no combate à proliferação de armas químicas e biológicas.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-17T16:05:20.572Z"
   },
   {
    "id": "171zav4",
@@ -2954,52 +3002,6 @@
    "categorias": [],
    "relevancia": 1,
    "vistaEm": "2026-12-09T11:05:19.390Z"
-  },
-  {
-   "id": "n2u3xe",
-   "titulo": "Daniel Coêlho é homenageado pelo CFC por sua contribuição à classe contábil",
-   "link": "https://fenacon.org.br/noticias/daniel-coelho-e-homenageado-pelo-cfc-por-sua-contribuicao-a-classe-contabil/",
-   "resumo": "Reconhecimento integra as comemorações pelos 80 anos do Sistema CFC/CRCs e destaca a trajetória de liderança e representatividade institucional do presidente da Fenacon Gestão 2022-2026 Durante o Momento Institucional da Reunião Plenária do Conselho Federal de Contabilidade…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T07:37:22.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-08T17:05:21.247Z"
-  },
-  {
-   "id": "jsex6t",
-   "titulo": "Receita esclarece regras de retenção de tributos sobre serviços de manutenção e pintura predial",
-   "link": "https://fenacon.org.br/noticias/receita-esclarece-regras-de-retencao-de-tributos-sobre-servicos-de-manutencao-e-pintura-predial/",
-   "resumo": "Solução de consulta diferencia o tratamento do IRRF e das contribuições sociais e estabelece quando os pagamentos por esses serviços estão sujeitos à retenção na fonte Por Comunicação Fenacon A Receita Federal publicou a Solução de Consulta Cosit nº 190, de 25 de setembro de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T07:37:06.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T06:36:12.622Z"
-  },
-  {
-   "id": "8ev3jf",
-   "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
-   "link": "https://fenacon.org.br/reforma-tributaria/empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos/",
-   "resumo": "Segundo representante da Receita Federal, cerca de 80% das empresas já destacam a contribuição nos documentos fiscais Empresários que participaram de audiência pública na Comissão de Finanças e Tributação da Câmara sobre a entrada em vigor da Contribuição sobre Bens e…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T05:23:53.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T06:36:12.622Z"
   }
  ]
 }
