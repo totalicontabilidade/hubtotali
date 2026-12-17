@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T13:05:22.766Z",
+ "atualizadoEm": "2026-12-17T13:35:18.752Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 388,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "camara",
@@ -107,17 +107,17 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T12:35:19.297Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,57 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T13:05:22.766Z"
+   "ultimaVez": "2026-12-17T13:35:18.752Z"
   }
  ],
  "noticias": [
+  {
+   "id": "171zav4",
+   "titulo": "Receita Federal publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto",
+   "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T13:35:20.357Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T13:35:18.752Z"
+  },
+  {
+   "id": "psznag",
+   "titulo": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
+   "link": "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis",
+   "resumo": "Pauta desta quinta-feira também inclui propostas sobre inteligência artificial, misoginia e limites para microempreendedores",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-17T13:12:00.000Z",
+   "categorias": [
+    "legislacao",
+    "simples"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T13:35:18.752Z"
+  },
+  {
+   "id": "1mtraz8",
+   "titulo": "Você sabe quando deve comunicar uma operação ao Coaf?",
+   "link": "https://cfc.org.br/noticias/voce-sabe-quando-deve-comunicar-uma-operacao-ao-coaf/",
+   "resumo": "Resolução CFC nº 1.721/2024 estabelece as situações que exigem comunicação, os prazos e os procedimentos que devem ser observados pelos profissionais da contabilidade e pelas organizações contábeis. Os profissionais da contabilidade e as organizações contábeis desempenham um…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-17T13:08:23.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T13:35:18.752Z"
+  },
   {
    "id": "8akofs",
    "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
@@ -2954,49 +3001,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-09T06:36:12.622Z"
-  },
-  {
-   "id": "fn3ade",
-   "titulo": "Natal Solidário da Fenacon é destaque no Correio Braziliense",
-   "link": "https://fenacon.org.br/fenacon-na-midia/natal-solidario-da-fenacon-e-destaque-no-correio-braziliense/",
-   "resumo": "A iniciativa vai presentear 40 crianças atendidas pelo Instituto Mãos Solidárias (IMS), em ação que será realizada nesta quarta-feira (9), com a participação de diretores e colaboradores da Federação, que adotaram cartinhas e compraram presentes de acordo com os pedidos das…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T01:05:24.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T06:36:12.622Z"
-  },
-  {
-   "id": "1h630bi",
-   "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
-   "resumo": "A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China, com peso estimado em 81 toneladas. De…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-08T23:43:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-09T06:36:12.622Z"
-  },
-  {
-   "id": "fs4sur",
-   "titulo": "Atuação brasileira na AIC fortalece cooperação internacional e amplia perspectivas para a profissão contábil",
-   "link": "https://cfc.org.br/noticias/atuacao-brasileira-na-aic-fortalece-cooperacao-internacional-e-amplia-perspectivas-para-a-profissao-contabil/",
-   "resumo": "O diretor nacional da Associação Interamericana de Contabilidade (AIC) e vice-presidente Técnico do Conselho Federal de Contabilidade (CFC) na gestão de 2022 a 2025, Wellington do Carmo Cruz, apresentou na reunião Plenária do CFC um balanço das atividades desenvolvidas pela…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-08T20:39:36.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T21:05:18.592Z"
   }
  ]
 }
