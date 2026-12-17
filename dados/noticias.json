@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T21:05:22.439Z",
+ "atualizadoEm": "2026-12-17T21:35:24.935Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T20:35:26.712Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T20:35:26.712Z"
+   "ok": true,
+   "quantas": 388,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T20:35:26.712Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T20:35:26.712Z"
+   "ok": true,
+   "quantas": 14,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T21:05:22.439Z"
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T21:05:22.439Z"
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T21:05:22.439Z"
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T20:35:26.712Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T20:35:26.712Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-17T21:05:22.439Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T21:05:22.439Z"
+   "ultimaVez": "2026-12-17T21:35:24.935Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ssm76b",
+   "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+   "resumo": "O Conselho Curador do Fundo de Garantia por Tempo de Serviço (FGTS) aprovou nesta quinta-feira (17) o aumento dos limites de financiamento imobiliário do Minha Casa, Minha Vida para as Faixas 1 e 2, de acordo com o porte e a classificação dos municípios. A decisão foi tomada…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-17T21:11:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T21:35:24.935Z"
+  },
   {
    "id": "13u0uku",
    "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
@@ -2986,23 +3001,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-09T21:05:20.796Z"
-  },
-  {
-   "id": "zpr32a",
-   "titulo": "Receita Federal lança nova edição da Revista de Estudos Tributários e Aduaneiros e celebra um ano de relançamento",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-lanca-nova-edicao-da-revista-de-estudos-tributarios-e-aduaneiros-e-celebra-um-ano-de-relancamento",
-   "resumo": "Nova edição reúne 16 artigos e trabalhos institucionais sobre temas estratégicos, consolidando a revista como espaço de difusão do conhecimento técnico-científico na administração tributária e aduaneira.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-09T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 1,
    "vistaEm": "2026-12-09T21:05:20.796Z"
   }
  ]
