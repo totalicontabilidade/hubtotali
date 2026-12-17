@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T10:05:25.321Z",
+ "atualizadoEm": "2026-12-17T10:35:19.618Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ok": true,
+   "quantas": 388,
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ok": true,
+   "quantas": 14,
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T10:05:25.321Z"
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T10:05:25.321Z"
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "sefaz-se",
@@ -99,16 +99,16 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T10:05:25.321Z"
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-17T10:05:25.321Z"
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 6,
-   "ultimaVez": "2026-12-17T10:05:25.321Z"
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T10:05:25.321Z"
+   "ultimaVez": "2026-12-17T10:35:19.618Z"
   }
  ],
  "noticias": [
@@ -263,6 +263,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "15spnzg",
+   "titulo": "Câmara aprova projeto que assegura condição de contribuinte previdenciário a ministros de confissões religiosas",
+   "link": "https://www.camara.leg.br/noticias/1330740-camara-aprova-projeto-que-assegura-condicao-de-contribuinte-previdenciario-a-ministros-de-confissoes-religiosas",
+   "resumo": "Texto será enviado ao Senado",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-17T02:13:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T10:35:19.618Z"
   },
   {
    "id": "wca399",
@@ -2981,21 +2997,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-08T21:05:18.592Z"
-  },
-  {
-   "id": "e3jygu",
-   "titulo": "CFC encerra calendário de reuniões plenárias de 2026 com avanços para a profissão contábil",
-   "link": "https://cfc.org.br/noticias/cfc-encerra-calendario-de-reunioes-plenarias-de-2026-com-avancos-para-a-profissao-contabil/",
-   "resumo": "Na 1.139ª Reunião Plenária Ordinária, vice-presidências apresentaram as principais entregas do ano e as perspectivas de atuação para 2027 Ampliação das ações de qualificação profissional, crescimento no número de profissionais registrados, modernização da gestão e…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-08T20:29:01.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T20:35:18.275Z"
   }
  ]
 }
