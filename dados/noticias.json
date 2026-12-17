@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T22:05:19.340Z",
+ "atualizadoEm": "2026-12-17T22:35:18.767Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 388,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T22:05:19.340Z"
+   "ultimaVez": "2026-12-17T22:35:18.767Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1s4xd2d",
+   "titulo": "Mudança na cobrança de IBS e CBS sobre produtos in natura vai à Câmara",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/mudanca-na-cobranca-de-ibs-e-cbs-sobre-produtos-in-natura-vai-a-camara",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-17T21:58:51.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T22:35:18.767Z"
+  },
   {
    "id": "ssm76b",
    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
@@ -2989,23 +3005,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T15:35:26.192Z"
-  },
-  {
-   "id": "1jvzlq6",
-   "titulo": "CAE analisa cálculo da alíquota de referência da CBS - 9/12/26",
-   "link": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cae-analisa-calculo-da-aliquota-de-referencia-da-cbs-9-12-26",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-09T15:10:19.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T16:35:23.503Z"
   }
  ]
 }
