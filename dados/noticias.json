@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T14:35:19.760Z",
+ "atualizadoEm": "2026-12-17T15:35:39.084Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T14:35:19.760Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 388,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T14:35:19.760Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T14:35:19.760Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 14,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T14:35:19.760Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ultimaVez": "2026-12-17T15:35:39.084Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ultimaVez": "2026-12-17T15:35:39.084Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ultimaVez": "2026-12-17T15:35:39.084Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 2,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T14:35:19.760Z"
   },
   {
@@ -115,8 +115,8 @@
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 1,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T14:35:19.760Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ultimaVez": "2026-12-17T15:35:39.084Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T14:35:19.760Z"
+   "ultimaVez": "2026-12-17T15:35:39.084Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1nburv9",
+   "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
+   "link": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
+   "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-17T15:10:32.000Z",
+   "categorias": [
+    "contabil",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T15:35:39.084Z"
+  },
   {
    "id": "171zav4",
    "titulo": "Receita Federal publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
@@ -2981,23 +2997,6 @@
    "publicadoEm": "2026-12-09T05:23:53.000Z",
    "categorias": [
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T06:36:12.622Z"
-  },
-  {
-   "id": "ktgtp6",
-   "titulo": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
-   "link": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/",
-   "resumo": "Decreto impede que empresas que optarem pelo modelo híbrido retornem ao recolhimento unificado (DAS) até o fim do ano seguinte, caso tenham recebido ressarcimento de créditos Por Silvia Pimentel Na reta final para o início da cobrança da Contribuição sobre Bens e Serviços…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-09T04:47:22.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-09T06:36:12.622Z"
