@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T01:22:45.543Z",
+ "atualizadoEm": "2026-12-17T10:05:25.321Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T01:22:45.543Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 386,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T01:22:45.543Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T01:22:45.543Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 14,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T01:22:45.543Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ultimaVez": "2026-12-17T10:05:25.321Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ultimaVez": "2026-12-17T10:05:25.321Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ultimaVez": "2026-12-17T10:05:25.321Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 3,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-17T01:22:45.543Z"
   },
   {
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ultimaVez": "2026-12-17T10:05:25.321Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 6,
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ultimaVez": "2026-12-17T10:05:25.321Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,135 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T01:22:45.543Z"
+   "ultimaVez": "2026-12-17T10:05:25.321Z"
   }
  ],
  "noticias": [
+  {
+   "id": "8akofs",
+   "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+   "link": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
+   "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-17T05:33:08.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "1a21xsl",
+   "titulo": "Optantes do Simples Nacional poderão aproveitar crédito presumido de CBS sobre estoques",
+   "link": "https://fenacon.org.br/reforma-tributaria/optantes-do-simples-nacional-poderao-aproveitar-credito-presumido-de-cbs-sobre-estoques/",
+   "resumo": "Ato Declaratório Interpretativo RFB nº 10/2026 esclarece que empresas que optarem pela apuração da contribuição pelo regime regular poderão aproveitar créditos sobre estoques existentes em 1º de janeiro de 2027, conforme as condições previstas na legislação Por Comunicação…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-17T05:09:23.000Z",
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "1x3v6l2",
+   "titulo": "STF conclui julgamento sobre escala 5×2 com flexibilização de regra",
+   "link": "https://fenacon.org.br/noticias/stf-conclui-julgamento-sobre-escala-5x2-com-flexibilizacao-de-regra/",
+   "resumo": "Nova medida entra em vigor a partir desta quarta-feira O plenário do Supremo Tribunal Federal (STF) decidiu, por 8 votos a 2, manter a entrada em vigor nesta quarta-feira (16) da nova escala 5×2, com cinco dias de trabalho e dois dias de folga na semana e uma jornada semanal…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-17T04:22:35.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "v5mlmg",
+   "titulo": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+   "link": "https://fenacon.org.br/noticias/camara-aprova-estatuto-do-aprendiz-texto-vai-a-sancao-presidencial/",
+   "resumo": "Projeto prevê obrigação de contratação por médias e grandes empresas A Câmara dos Deputados aprovou nesta quarta-feira (16) o Projeto de Lei (PL) 6.461/2029, que institui o Estatuto do Aprendiz. O texto unifica as regras sobre aprendizagem profissional de adolescentes a…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-17T04:20:02.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "zz199z",
+   "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+   "link": "https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
+   "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-17T03:46:31.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "827sxp",
+   "titulo": "Vai à Câmara projeto de redução da fração mínima de parcelamento de imóveis rurais",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/vai-a-camara-projeto-de-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-17T03:44:29.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "1nd1m0u",
+   "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados Brasileiros com dados inéditos sobre diversidade e inclusão",
+   "link": "https://fenacon.org.br/noticias/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-brasileiros-com-dados-ineditos-sobre-diversidade-e-inclusao/",
+   "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12)…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-17T03:31:27.000Z",
+   "categorias": [],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
+  {
+   "id": "hqlrbl",
+   "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-17T03:15:25.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T10:05:25.321Z"
+  },
   {
    "id": "wca399",
    "titulo": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
@@ -2871,134 +2996,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-08T20:35:18.275Z"
-  },
-  {
-   "id": "1ulzzlt",
-   "titulo": "Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
-   "link": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
-   "resumo": "Paulo Pimenta afirma que medidas miram altas rendas, prevê votação ainda nesta semana e anuncia projeto para regulamentar supersalários",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-08T20:18:00.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T20:35:18.275Z"
-  },
-  {
-   "id": "e3nnck",
-   "titulo": "INSS divulga o calendário de pagamentos de aposentadorias e pensões de 2027",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
-   "resumo": "O Instituto já definiu as datas. Confira também como consultar. Versão em formato PDF pode ser acessada também pelo aplicativo Meu INSS",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-08T19:01:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T20:35:18.275Z"
-  },
-  {
-   "id": "1uzmw0j",
-   "titulo": "Ideias para regulamentar imposto das altas rendas e dos lucros? Receita quer saber",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
-   "resumo": "Órgão prolonga até domingo, 13 de dezembro, para interessados enviarem propostas para consulta pública sobre o tema. Saiba como participar.",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-08T19:00:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T20:05:20.794Z"
-  },
-  {
-   "id": "svndsf",
-   "titulo": "Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas",
-   "link": "https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas",
-   "resumo": "Em audiência, representantes de organizações da sociedade civil criticaram a cobrança de tributos",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-08T18:36:00.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T19:05:19.784Z"
-  },
-  {
-   "id": "4uvaoq",
-   "titulo": "Honra e reconhecimento: CFC homenageia personalidades que contribuem para o fortalecimento da contabilidade brasileira",
-   "link": "https://cfc.org.br/noticias/honra-e-reconhecimento-cfc-homenageia-personalidades-que-contribuem-para-o-fortalecimento-da-contabilidade-brasileira/",
-   "resumo": "A defesa das prerrogativas profissionais, o protagonismo da contabilidade na Reforma Tributária, o aprimoramento da gestão pública e a construção de alianças estratégicas marcaram a sessão plenária especial do Conselho Federal de Contabilidade (CFC), realizada na manhã desta…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-08T17:58:01.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-08T18:05:19.994Z"
-  },
-  {
-   "id": "58omxq",
-   "titulo": "Prazo para recursos contra resultado da prova discursiva nesta terça-feira",
-   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-resultado-da-prova-discursiva-nesta-terca-feira/",
-   "resumo": "Os participantes da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 têm até as 19h (horário de Brasília) desta terça-feira, 8 de dezembro, para protocolar recursos contra o resultado preliminar da prova discursiva. O pedido deve ser enviado exclusivamente pelo…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-08T15:47:48.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-08T16:05:20.873Z"
-  },
-  {
-   "id": "4edgpc",
-   "titulo": "Transação Tributária - Receita Federal amplia opções de negociação de débitos e simplifica procedimentos",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos",
-   "resumo": "Novas medidas permitem mais flexibilidade para regularização fiscal, ampliam o alcance da negociação simplificada e fortalecem a segurança dos acordos celebrados.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-08T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T16:05:20.873Z"
-  },
-  {
-   "id": "r5wdxd",
-   "titulo": "Receita Federal prorroga consulta pública sobre produtos da Zona Franca de Manaus para definição das alíquotas do IPI a partir de 2027",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-para-definicao-das-aliquotas-do-ipi-a-partir-de-2027",
-   "resumo": "Contribuições poderão ser encaminhadas até 14 de dezembro de 2026.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-08T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-08T19:35:19.363Z"
   }
  ]
 }
