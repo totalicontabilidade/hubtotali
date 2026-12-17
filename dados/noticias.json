@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T17:35:24.999Z",
+ "atualizadoEm": "2026-12-17T18:05:18.657Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 388,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T17:35:24.999Z"
+   "ultimaVez": "2026-12-17T18:05:18.657Z"
   }
  ],
  "noticias": [
@@ -217,6 +217,22 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-17T16:05:20.572Z"
+  },
+  {
+   "id": "lsua1h",
+   "titulo": "Receita Federal apreende mais de 63 toneladas de mochilas falsificadas em portos do Rio de Janeiro",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-mais-de-63-toneladas-de-mochilas-falsificadas-em-portos-do-rio-de-janeiro",
+   "resumo": "Marcas conhecidas estavam encobertas por adesivos em carga infantil vinda da China, avaliada em R$ 6 milhões.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-17T18:05:18.657Z"
   },
   {
    "id": "171zav4",
@@ -2988,22 +3004,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T14:05:20.502Z"
-  },
-  {
-   "id": "uoc050",
-   "titulo": "Dia Internacional de Combate à Corrupção reforça compromisso com a integridade",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/dia-internacional-de-combate-a-corrupcao-reforca-compromisso-com-a-integridade",
-   "resumo": "Integridade protege a sociedade, fortalece o Estado e valoriza o servidor.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-09T12:35:19.168Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T12:35:17.654Z"
   }
  ]
 }
