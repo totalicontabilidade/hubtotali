@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T19:05:24.620Z",
+ "atualizadoEm": "2026-12-17T19:35:24.551Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T18:05:18.657Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T18:05:18.657Z"
+   "ok": true,
+   "quantas": 388,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T18:05:18.657Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T18:05:18.657Z"
+   "ok": true,
+   "quantas": 15,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T19:05:24.620Z"
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T19:05:24.620Z"
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T19:05:24.620Z"
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T18:05:18.657Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T18:05:18.657Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-17T19:05:24.620Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T19:05:24.620Z"
+   "ultimaVez": "2026-12-17T19:35:24.551Z"
   }
  ],
  "noticias": [
+  {
+   "id": "tyw389",
+   "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+   "link": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
+   "resumo": "Proposta prevê despesas de R$ 7,5 trilhões e salário-mínimo de R$ 1.741",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-17T18:36:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T19:35:24.551Z"
+  },
   {
    "id": "mazev",
    "titulo": "Durigan estima impacto de R$ 100 bi de aumento do teto do Simples",
@@ -2986,21 +3002,6 @@
    "categorias": [
     "legislacao",
     "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T14:05:20.502Z"
-  },
-  {
-   "id": "4vf22k",
-   "titulo": "Unidade, protagonismo e valorização profissional norteiam estratégias do Sistema CFC/CRCs para 2027",
-   "link": "https://cfc.org.br/noticias/unidade-protagonismo-e-valorizacao-profissional-norteiam-estrategias-do-sistema-cfc-crcs-para-2027/",
-   "resumo": "Ampliar a valorização dos profissionais da contabilidade, fortalecer a representatividade da classe contábil e consolidar a participação da profissão nas grandes decisões do País estão entre as prioridades do Sistema CFC/CRCs para 2027. Essas diretrizes marcaram a abertura da…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-09T13:44:16.000Z",
-   "categorias": [
-    "contabil"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T14:05:20.502Z"
