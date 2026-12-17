@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T21:35:24.935Z",
+ "atualizadoEm": "2026-12-17T22:05:19.340Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 388,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T21:35:24.935Z"
+   "ultimaVez": "2026-12-17T22:05:19.340Z"
   }
  ],
  "noticias": [
@@ -247,6 +247,42 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-17T16:05:20.572Z"
+  },
+  {
+   "id": "1tsfq66",
+   "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas",
+   "resumo": "Produtores rurais pessoas físicas já inscritos no CNPJ e enquadrados como contribuintes obrigatórios do IBS e da CBS não precisam atualizar seus dados cadastrais em razão das novas funcionalidades.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T22:05:19.340Z"
+  },
+  {
+   "id": "1dfxa4d",
+   "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi",
+   "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-17T22:05:19.340Z"
   },
   {
    "id": "ys6pe8",
@@ -2970,38 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T16:35:23.503Z"
-  },
-  {
-   "id": "mz3cvw",
-   "titulo": "Painel Receita conquista 1º lugar no 31º Prêmio Tesouro Nacional",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/painel-receita-conquista-1o-lugar-no-31o-premio-tesouro-nacional",
-   "resumo": "Solução da Receita Federal que transforma dados declarados em inteligência de negócios para as empresas venceu a categoria Soluções em Gestão Fiscal.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-09T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T15:05:25.100Z"
-  },
-  {
-   "id": "124ug4t",
-   "titulo": "Operação Nafta II identifica R$ 1,18 bilhão em pedidos de ressarcimento sem respaldo nas atividades exercidas pelos contribuintes",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/operacao-nafta-ii-identifica-r-1-18-bilhao-em-pedidos-de-ressarcimento-sem-respaldo-nas-atividades-exercidas-pelos-contribuintes",
-   "resumo": "Nova etapa da ação de conformidade alcança aproximadamente 670 contribuintes e analisa mais de 3,4 mil pedidos de ressarcimento.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-09T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T21:05:20.796Z"
   }
  ]
 }
