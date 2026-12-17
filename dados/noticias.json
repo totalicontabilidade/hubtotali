@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-17T16:35:25.126Z",
+ "atualizadoEm": "2026-12-17T17:35:24.999Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 388,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-17T16:35:25.126Z"
+   "ultimaVez": "2026-12-17T17:35:24.999Z"
   }
  ],
  "noticias": [
+  {
+   "id": "mazev",
+   "titulo": "Durigan estima impacto de R$ 100 bi de aumento do teto do Simples",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/durigan-estima-impacto-de-r-100-bi-de-aumento-do-teto-do-simples",
+   "resumo": "A eventual elevação do teto do Simples Nacional para R$ 7 milhões por ano pode gerar impacto fiscal de até R$ 100 bilhões por ano, disse nesta sexta-feira (17) o ministro da Fazenda, Dario Durigan. Em café da manhã de fim de ano com jornalistas, em Brasília, o ministro…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-17T17:21:00.000Z",
+   "categorias": [
+    "simples"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-17T17:35:24.999Z"
+  },
   {
    "id": "1nburv9",
    "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
@@ -2989,19 +3004,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-09T12:35:17.654Z"
-  },
-  {
-   "id": "978afp",
-   "titulo": "Copom deve manter Selic em 13,75% na última reunião do ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
-   "resumo": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-09T10:48:00.000Z",
-   "categorias": [],
-   "relevancia": 1,
-   "vistaEm": "2026-12-09T11:05:19.390Z"
   }
  ]
 }
