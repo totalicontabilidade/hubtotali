@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T17:05:17.563Z",
+ "atualizadoEm": "2026-12-18T17:35:33.222Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 389,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 14,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ultimaVez": "2026-12-18T17:35:33.222Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ultimaVez": "2026-12-18T17:35:33.222Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ultimaVez": "2026-12-18T17:35:33.222Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 3,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
@@ -115,8 +115,8 @@
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 0,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ultimaVez": "2026-12-18T17:35:33.222Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ultimaVez": "2026-12-18T17:35:33.222Z"
   }
  ],
  "noticias": [
+  {
+   "id": "wu5op9",
+   "titulo": "CFC cria grupos de trabalho voltados às normas de Contabilidade e de Sustentabilidade",
+   "link": "https://cfc.org.br/noticias/cfc-cria-grupos-de-trabalho-voltados-as-normas-de-contabilidade-e-de-sustentabilidade/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) cria os grupos de trabalho voltados para o apoio às atividades desenvolvidas pelo Comitê de Pronunciamentos Contábeis (CPC) e pelo Comitê Brasileiro de Pronunciamentos de Sustentabilidade (CBPS), denominados Grupo de Trabalho Técnico…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-18T17:25:32.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-18T17:35:33.222Z"
+  },
   {
    "id": "o7dt5g",
    "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
@@ -2983,21 +2999,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "epebw6",
-   "titulo": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-   "resumo": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-10T00:28:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T00:46:08.557Z"
   }
  ]
 }
