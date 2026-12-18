@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T10:05:26.774Z",
+ "atualizadoEm": "2026-12-18T10:35:29.825Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T10:05:26.774Z"
+   "ultimaVez": "2026-12-18T10:35:29.825Z"
   }
  ],
  "noticias": [
@@ -155,6 +155,21 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
+  {
+   "id": "1d4wb7l",
+   "titulo": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+   "resumo": "Empresas e órgãos públicos têm até esta sexta-feira (18) para pagar a segunda parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-18T10:02:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T10:35:29.825Z"
   },
   {
    "id": "19uhfcv",
@@ -2981,22 +2996,6 @@
     "contabil"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-09T19:35:18.989Z"
-  },
-  {
-   "id": "k89qd8",
-   "titulo": "Projeto sobre critérios de aposentadoria de professores vai ao Plenário",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-sobre-criterios-de-aposentadoria-de-professores-vai-ao-plenario",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-09T19:29:42.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-12-09T19:35:18.989Z"
   }
  ]
