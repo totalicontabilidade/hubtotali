@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T11:35:25.581Z",
+ "atualizadoEm": "2026-12-18T12:35:18.000Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T11:35:25.581Z"
+   "ultimaVez": "2026-12-18T12:35:18.000Z"
   }
  ],
  "noticias": [
+  {
+   "id": "5ayrtn",
+   "titulo": "Exame de Suficiência terá três edições em 2027",
+   "link": "https://cfc.org.br/noticias/exame-de-suficiencia-tera-tres-edicoes-em-2027/",
+   "resumo": "Calendário prevê a aplicação das provas em março, julho e outubro e permite que os futuros profissionais da contabilidade planejem sua participação no certame Estudantes e bacharéis em Ciências Contábeis terão três oportunidades de avançar rumo ao exercício da profissão…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-18T12:23:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T12:35:18.000Z"
+  },
+  {
+   "id": "ksqknt",
+   "titulo": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
+   "link": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
+   "resumo": "Proposta quer utilizar o atendimento remoto para reduzir a espera e os custos de deslocamento da população",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-18T12:19:00.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T12:35:18.000Z"
+  },
   {
    "id": "1pwji7b",
    "titulo": "Orientação para os MEI desenquadrados por excesso de receita bruta em 2026 de até R$ 110 mil",
@@ -2965,38 +2997,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-09T20:35:18.922Z"
-  },
-  {
-   "id": "14lgvg4",
-   "titulo": "INSS orienta sobre prova de vida e alerta para golpes",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
-   "resumo": "Saiba como consultar sua situação, realizar o procedimento e identificar mensagens falsas",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-09T19:32:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T20:05:27.485Z"
-  },
-  {
-   "id": "1edxjie",
-   "titulo": "Joaquim Bezerra destaca desafios da Reforma Tributária em entrevista à Record",
-   "link": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
-   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou do podcast Mercado em Movimento, da Record, em entrevista dedicada aos impactos da Reforma Tributária na economia brasileira, nos preços e no poder de compra da população. Durante a conversa,…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-09T19:30:43.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T19:35:18.989Z"
   }
  ]
 }
