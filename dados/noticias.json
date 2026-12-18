@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T17:35:33.222Z",
+ "atualizadoEm": "2026-12-18T18:05:40.224Z",
  "categorias": [
   {
    "id": "reforma",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T17:35:33.222Z"
+   "ultimaVez": "2026-12-18T18:05:40.224Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T17:35:33.222Z"
+   "ultimaVez": "2026-12-18T18:05:40.224Z"
   },
   {
    "id": "sefaz-se",
@@ -99,16 +99,16 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T17:35:33.222Z"
+   "ultimaVez": "2026-12-18T18:05:40.224Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-18T18:05:40.224Z"
   },
   {
    "id": "senado",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T17:35:33.222Z"
+   "ultimaVez": "2026-12-18T18:05:40.224Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T17:35:33.222Z"
+   "ultimaVez": "2026-12-18T18:05:40.224Z"
   }
  ],
  "noticias": [
