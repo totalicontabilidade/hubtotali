@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T16:09:06.061Z",
+ "atualizadoEm": "2026-12-18T17:05:17.563Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T16:09:06.061Z"
+   "ultimaVez": "2026-12-18T17:05:17.563Z"
   }
  ],
  "noticias": [
@@ -166,6 +166,22 @@
    "categorias": [],
    "relevancia": 2,
    "vistaEm": "2026-12-18T16:05:42.609Z"
+  },
+  {
+   "id": "1javayf",
+   "titulo": "COMUNICADO: Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
+   "resumo": "O concurso público disponibiliza 146 vagas, sendo 30 para Auditor-Fiscal e 116 para Analista-Tributário.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-18T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-18T17:05:17.563Z"
   },
   {
    "id": "pehpbf",
@@ -2982,22 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T00:46:08.557Z"
-  },
-  {
-   "id": "16d7o3b",
-   "titulo": "Isenção para transporte aquaviário no Norte e no Nordeste vai à sanção",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/isencao-para-transporte-aquaviario-no-norte-e-no-nordeste-vai-a-sancao",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-09T22:25:37.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T22:35:20.155Z"
   }
  ]
 }
