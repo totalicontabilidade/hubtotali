@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T19:05:25.028Z",
+ "atualizadoEm": "2026-12-18T19:35:23.586Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T18:35:25.513Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T18:35:25.513Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T18:35:25.513Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T18:35:25.513Z"
+   "ok": true,
+   "quantas": 16,
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T19:05:25.028Z"
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T19:05:25.028Z"
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T19:05:25.028Z"
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T18:35:25.513Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T18:35:25.513Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T19:05:25.028Z"
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T19:05:25.028Z"
+   "ultimaVez": "2026-12-18T19:35:23.586Z"
   }
  ],
  "noticias": [
@@ -198,6 +198,22 @@
    "categorias": [],
    "relevancia": 2,
    "vistaEm": "2026-12-18T16:05:42.609Z"
+  },
+  {
+   "id": "wq5x5k",
+   "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-nesta-terca-feira-22",
+   "resumo": "O lote contempla 141.594 restituições, que somam R$ 498,5 milhões, com pagamento previsto para 30 de dezembro.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-18T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-18T19:35:23.586Z"
   },
   {
    "id": "q3ffpy",
@@ -2985,21 +3001,6 @@
     "legislacao"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "18jtm7a",
-   "titulo": "Fenacon participa da celebração dos 55 anos do Ibracon",
-   "link": "https://fenacon.org.br/noticias/fenacon-participa-da-celebracao-dos-55-anos-do-ibracon/",
-   "resumo": "Diretores da Federação estiveram presentes no encontro realizado em São Paulo, que reuniu lideranças da contabilidade e da auditoria independente de diferentes regiões do país A Fenacon participou, no dia 4 de dezembro, do almoço de confraternização promovido pelo Instituto…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T03:15:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-12-10T10:05:20.748Z"
   }
  ]
