@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T00:23:20.115Z",
+ "atualizadoEm": "2026-12-18T10:05:26.774Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T22:35:18.767Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T22:35:18.767Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T22:35:18.767Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T22:35:18.767Z"
+   "ok": true,
+   "quantas": 14,
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T00:23:20.115Z"
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T00:23:20.115Z"
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T00:23:20.115Z"
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T22:35:18.767Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-17T22:35:18.767Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-18T00:23:20.115Z"
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,103 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T00:23:20.115Z"
+   "ultimaVez": "2026-12-18T10:05:26.774Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1pwji7b",
+   "titulo": "Orientação para os MEI desenquadrados por excesso de receita bruta em 2026 de até R$ 110 mil",
+   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7",
+   "resumo": "Receita Federal orienta os contribuintes sobre os procedimentos para reenquadramento e os prazos que deverão ser observados",
+   "fonte": "simples",
+   "fonteNome": "Simples Nacional",
+   "sigla": "SN",
+   "publicadoEm": "2026-12-18T10:05:29.234Z",
+   "semHora": true,
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
+  {
+   "id": "19uhfcv",
+   "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
+   "link": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
+   "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-18T07:25:05.000Z",
+   "categorias": [],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
+  {
+   "id": "1a1sdgi",
+   "titulo": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
+   "link": "https://fenacon.org.br/noticias/deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis/",
+   "resumo": "A Câmara dos Deputados aprovou o texto-base do Projeto de Lei 3024/26, que cria regras para a representação digital de direitos ligados a imóveis. De autoria do deputado Leur Lomanto Júnior (União-BA), o projeto altera a Lei de Registros Públicos (Lei 6.015/73). Os deputados…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-18T04:06:51.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
+  {
+   "id": "gv9r4g",
+   "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+   "link": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
+   "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas,…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-18T03:20:58.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
+  {
+   "id": "1gmjriw",
+   "titulo": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
+   "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
+   "resumo": "Vai se tornar lei, por exemplo, o projeto que diminui o recolhimento do FGTS e da Previdência por quem contratar jovens em primeiro emprego",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-18T00:54:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
+  {
+   "id": "1kipa8q",
+   "titulo": "Sancionada lei que taxa big techs e eleva tributo dos bancos",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/sancionada-lei-que-taxa-big-techs-e-eleva-tributo-dos-bancos",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-18T00:42:05.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T10:05:26.774Z"
+  },
   {
    "id": "1yxq5g7",
    "titulo": "Últimas semanas para o cumprimento do PEPC",
@@ -644,23 +737,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T20:35:18.426Z"
-  },
-  {
-   "id": "1jqz8li",
-   "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
-   "link": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria",
-   "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-16T19:48:00.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T20:05:20.007Z"
   },
   {
    "id": "6eujmi",
@@ -2922,88 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T19:35:18.989Z"
-  },
-  {
-   "id": "10e60mg",
-   "titulo": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
-   "link": "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/",
-   "resumo": "Parecer estabelece alíquota de referência de 10,5% para 2027 e acolhe demandas relacionadas à transparência dos cálculos e ao acompanhamento da arrecadação As contribuições técnicas do Conselho Federal de Contabilidade (CFC) para a definição da alíquota de referência da…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-09T18:41:50.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T19:05:18.454Z"
-  },
-  {
-   "id": "85m0x",
-   "titulo": "CFC participa de sessão solene em homenagem ao Dia Internacional Contra a Corrupção",
-   "link": "https://cfc.org.br/noticias/cfc-participa-de-sessao-solene-em-homenagem-ao-dia-internacional-contra-a-corrupcao/",
-   "resumo": "A Câmara dos Deputados realizou, na manhã desta quarta-feira (9), em Brasília (DF), sessão solene em homenagem ao Dia Internacional Contra a Corrupção. O Conselho Federal de Contabilidade (CFC) esteve representado pela vice-presidente de Fiscalização, Ética e Disciplina,…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-09T18:22:02.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-09T18:35:26.752Z"
-  },
-  {
-   "id": "gvqa6z",
-   "titulo": "Reforma tributária: vai ao Plenário CBS de 10,5% a partir de 2027",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/reforma-tributaria-vai-ao-plenario-cbs-de-10-5-a-partir-de-2027",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-09T17:55:54.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T18:05:20.310Z"
-  },
-  {
-   "id": "phfvoh",
-   "titulo": "Prêmio CFC Inspira reconhece talentos e valoriza iniciativas que transformam a gestão institucional",
-   "link": "https://cfc.org.br/noticias/premio-cfc-inspira-reconhece-talentos-e-valoriza-iniciativas-que-transformam-a-gestao-institucional/",
-   "resumo": "Com oito projetos inscritos e sete finalistas, iniciativa estimula a inovação, a eficiência operacional e o compartilhamento de boas práticas no Sistema CFC/CRCs A capacidade de identificar desafios, desenvolver soluções e transformar rotinas de trabalho em oportunidades de…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-09T17:21:11.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-09T17:35:18.171Z"
-  },
-  {
-   "id": "4wv2b2",
-   "titulo": "Nova lei fortalece o combate a fraudes em combustíveis",
-   "link": "https://www.camara.leg.br/noticias/1327065-nova-lei-fortalece-o-combate-a-fraudes-em-combustiveis",
-   "resumo": "A norma sancionada na última terça permite à ANP cruzar dados para identificar indícios de adulteração de combustíveis e sonegação de impostos",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-09T17:04:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T18:05:20.310Z"
   }
  ]
 }
