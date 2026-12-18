@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T18:05:40.224Z",
+ "atualizadoEm": "2026-12-18T18:35:25.513Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ok": true,
+   "quantas": 16,
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T18:05:40.224Z"
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T18:05:40.224Z"
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T18:05:40.224Z"
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "camara",
@@ -108,16 +108,16 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T18:05:40.224Z"
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-18T17:05:17.563Z"
+   "ok": true,
+   "quantas": 0,
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T18:05:40.224Z"
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T18:05:40.224Z"
+   "ultimaVez": "2026-12-18T18:35:25.513Z"
   }
  ],
  "noticias": [
+  {
+   "id": "c2r1np",
+   "titulo": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+   "link": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+   "resumo": "Proposta segue para análise do Senado",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-18T18:30:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T18:35:25.513Z"
+  },
   {
    "id": "wu5op9",
    "titulo": "CFC cria grupos de trabalho voltados às normas de Contabilidade e de Sustentabilidade",
@@ -182,6 +198,40 @@
    "categorias": [],
    "relevancia": 2,
    "vistaEm": "2026-12-18T16:05:42.609Z"
+  },
+  {
+   "id": "q3ffpy",
+   "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico",
+   "resumo": "Nova edição do MCASP incorpora atualizações das normas contábeis nacionais e internacionais e será aplicada a partir de 2027, exceto benefícios a empregados, que entram em vigor em 2028",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-18T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T18:35:25.513Z"
+  },
+  {
+   "id": "18piwsz",
+   "titulo": "Fazenda aprova novo regimento interno da Receita Federal",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-aprova-novo-regimento-interno-da-receita-federal",
+   "resumo": "Novo regimento interno começará a valer a partir de 30 de dezembro deste ano",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-18T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T18:35:25.513Z"
   },
   {
    "id": "1javayf",
@@ -2950,54 +3000,6 @@
     "contabil"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "w1fbrc",
-   "titulo": "Reforma tributária compromete fluxo de caixa das importadoras",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-compromete-fluxo-de-caixa-das-importadoras/",
-   "resumo": "Pelo novo modelo, o tributo será recolhido no despacho aduaneiro, antes mesmo de a mercadoria ser entregue, o que pode levar até 60 dias Adaptar os sistemas das empresas não será o único desafio dos empresários com a reforma tributária, que substituirá PIS/Cofins, IPI, ICMS e…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T03:10:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "1f4fn8v",
-   "titulo": "Câmara aprova isenções tributárias a bens e serviços relacionados à Copa do Mundo de Futebol Feminino",
-   "link": "https://www.camara.leg.br/noticias/1328076-camara-aprova-isencoes-tributarias-a-bens-e-servicos-relacionados-a-copa-do-mundo-de-futebol-feminino",
-   "resumo": "Texto será enviado ao Senado",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-10T02:58:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "r68e38",
-   "titulo": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
-   "link": "https://fenacon.org.br/noticias/lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica/",
-   "resumo": "Imóveis rurais localizados em áreas atingidas por calamidade pública que frustre safras ou destrua pastagens poderão ter essas áreas consideradas efetivamente utilizadas para efeitos de cálculo do Imposto sobre a Propriedade Territorial Rural (ITR). A medida está na Lei…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T01:25:34.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-12-10T10:05:20.748Z"
   }
  ]
