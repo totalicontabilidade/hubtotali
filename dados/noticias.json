@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T14:05:23.008Z",
+ "atualizadoEm": "2026-12-18T16:05:42.609Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T14:05:23.008Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 389,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T14:05:23.008Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T14:05:23.008Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 14,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T14:05:23.008Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T14:05:23.008Z"
+   "ultimaVez": "2026-12-18T16:05:42.609Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T14:05:23.008Z"
+   "ultimaVez": "2026-12-18T16:05:42.609Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T14:05:23.008Z"
+   "ultimaVez": "2026-12-18T16:05:42.609Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 3,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T14:05:23.008Z"
   },
   {
@@ -115,8 +115,8 @@
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 0,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-18T14:05:23.008Z"
   },
   {
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-18T14:05:23.008Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-18T16:05:42.609Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,38 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T14:05:23.008Z"
+   "ultimaVez": "2026-12-18T16:05:42.609Z"
   }
  ],
  "noticias": [
+  {
+   "id": "o7dt5g",
+   "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+   "resumo": "O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) acumulado de 12 meses até novembro (4,89%) , divulgado na semana passada pelo Instituto…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-18T15:43:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T16:05:42.609Z"
+  },
+  {
+   "id": "10vanmi",
+   "titulo": "Empresário: um guerreiro, mas até quando vai suportar? Por Diogo Chamun, vice-presidente institucional da Fenacon",
+   "link": "https://fenacon.org.br/noticias/empresario-um-guerreiro-mas-ate-quando-vai-suportar/",
+   "resumo": "O vice-presidente institucional da Fenacon, Diogo Chamun, produziu um artigo sobre os desafios cada vez maiores enfrentados pelos empresários no âmbito econômico. Ele apresentou dados que demonstram aumento cumulativo de despesas para as empresas. Leia o material completo…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-18T15:42:23.000Z",
+   "categorias": [],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T16:05:42.609Z"
+  },
   {
    "id": "pehpbf",
    "titulo": "Receita Federal terá ajuste em sua estrutura organizacional",
@@ -2970,34 +2998,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T22:35:20.155Z"
-  },
-  {
-   "id": "1adl99a",
-   "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-   "resumo": "As tensões em torno do câmbio, da guerra no Oriente Médio e do fenômeno climático El Niño fizeram o Banco Central (BC) continuar com o pé no freio. Por unanimidade, o Comitê de Política Monetária (Copom) manteve a Taxa Selic, juros básicos da economia, em 13,75% ao ano pela…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-09T21:57:00.000Z",
-   "categorias": [],
-   "relevancia": 1,
-   "vistaEm": "2026-12-09T22:05:21.160Z"
-  },
-  {
-   "id": "1674wh",
-   "titulo": "Ayres Britto destaca segurança jurídica na auditoria independente em evento no CFC",
-   "link": "https://cfc.org.br/noticias/ayres-britto-destaca-seguranca-juridica-na-auditoria-independente-em-evento-no-cfc/",
-   "resumo": "A importância da Constituição Federal, da transparência e da segurança jurídica para o exercício da auditoria independente marcou a apresentação do livro Auditoria Independente: Missão e responsabilidades – estudos e pareceres (Volume 2), realizada nesta quarta-feira (9) pelo…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-09T21:09:38.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-09T21:35:19.159Z"
   }
  ]
 }
