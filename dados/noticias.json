@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-18T12:35:18.000Z",
+ "atualizadoEm": "2026-12-18T13:05:42.578Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 14,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 6,
+   "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-18T12:35:18.000Z"
+   "ultimaVez": "2026-12-18T13:05:42.578Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud342r",
+   "titulo": "Governo do Estado prorroga prazo para adesão ao Regulariza Sergipe 2026 até 29 de dezembro",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2893",
+   "resumo": "Title: Governo do Estado prorroga prazo para adesão ao Regulariza Sergipe 2026 até 29 de dezembro Publicacao: 18/12/2026 09:30 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/18-12-2026/1.jpg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-18T12:35:49.000Z",
+   "categorias": [
+    "sergipe"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-18T13:05:42.578Z"
+  },
   {
    "id": "5ayrtn",
    "titulo": "Exame de Suficiência terá três edições em 2027",
@@ -2982,21 +2997,6 @@
    ],
    "relevancia": 0,
    "vistaEm": "2026-12-09T21:05:20.796Z"
-  },
-  {
-   "id": "1ivokvt",
-   "titulo": "Proposta que incentiva autonomia e empreendedorismo feminino vai à CAE",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/proposta-que-incentiva-autonomia-e-empreendedorismo-feminino-vai-a-cae",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-09T20:34:30.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-09T20:35:18.922Z"
   }
  ]
 }
