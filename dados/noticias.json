@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-19T18:05:25.706Z",
+ "atualizadoEm": "2026-12-19T19:35:24.167Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-19T18:05:25.706Z"
+   "ultimaVez": "2026-12-19T19:35:24.167Z"
   }
  ],
  "noticias": [
+  {
+   "id": "tmjl60",
+   "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
+   "link": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
+   "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-19T19:00:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-19T19:35:24.167Z"
+  },
   {
    "id": "aq1kg6",
    "titulo": "CFC lança Guia da Profissão Contábil de Diversidade, Equidade e Inclusão para fortalecer a cultura institucional do Sistema CFC/CRCs",
@@ -2987,22 +3002,6 @@
    "categorias": [],
    "relevancia": 2,
    "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "1hsm98c",
-   "titulo": "Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil",
-   "link": "https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/",
-   "resumo": "Encontro realizado em 8 de dezembro promoveu debates sobre os impactos das mudanças tributárias e orientações práticas para a adaptação de empresas e profissionais ao novo sistema O Rio de Janeiro recebeu, no dia 8 de dezembro, mais uma edição do circuito Reforma Tributária…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T05:53:41.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T00:46:08.557Z"
   }
  ]
 }
