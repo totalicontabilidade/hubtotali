@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-19T10:05:24.105Z",
+ "atualizadoEm": "2026-12-19T12:05:24.351Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-19T10:05:24.105Z"
+   "ultimaVez": "2026-12-19T12:05:24.351Z"
   }
  ],
  "noticias": [
+  {
+   "id": "18kybbs",
+   "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+   "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-19T11:58:29.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-19T12:05:24.351Z"
+  },
   {
    "id": "c2r1np",
    "titulo": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
@@ -2984,23 +3001,6 @@
    "categorias": [
     "tributos",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
-  },
-  {
-   "id": "1z0i1zu",
-   "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
-   "link": "https://fenacon.org.br/reforma-tributaria/releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas-em-ambiente-de-producao/",
-   "resumo": "A Plataforma Nacional da NFS-e concluiu a implantação das Releases 1, 2 e 3 da Nota Técnica 009 nos ambientes de Produção Restrita e Produção, dando continuidade às adequações necessárias para suportar os novos fatos geradores relacionados à Reforma Tributária do Consumo. A…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T03:27:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "empresas"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-10T10:05:20.748Z"
