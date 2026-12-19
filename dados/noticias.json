@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-19T21:05:25.892Z",
+ "atualizadoEm": "2026-12-19T21:35:23.373Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-19T21:05:25.892Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 389,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-19T21:05:25.892Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-19T21:05:25.892Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 16,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-19T21:05:25.892Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-19T21:05:25.892Z"
+   "ultimaVez": "2026-12-19T21:35:23.373Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-19T21:05:25.892Z"
+   "ultimaVez": "2026-12-19T21:35:23.373Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-19T21:05:25.892Z"
+   "ultimaVez": "2026-12-19T21:35:23.373Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 3,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-19T21:05:25.892Z"
   },
   {
@@ -115,8 +115,8 @@
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 1,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-19T21:05:25.892Z"
   },
   {
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-19T21:05:25.892Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-19T21:35:23.373Z"
   },
   {
    "id": "govbr",
@@ -135,15 +135,31 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-19T21:05:25.892Z"
+   "ultimaVez": "2026-12-19T21:35:23.373Z"
   }
  ],
  "noticias": [
   {
+   "id": "170su1h",
+   "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "resumo": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que concordou em postergar o cronograma de implementação em 60…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-19T21:20:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-19T21:35:23.373Z"
+  },
+  {
    "id": "11a6ayo",
-   "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "titulo": "Governo aceita aumentar período de testes da reforma tributária",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária,…",
+   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da reforma tributária,…",
    "fonte": "ebc",
    "fonteNome": "Agência Brasil (Economia)",
    "sigla": "EBC",
@@ -2990,21 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-09T16:05:28.513Z"
-  },
-  {
-   "id": "1ecwse5",
-   "titulo": "CFC lamenta o falecimento de Bruno Quick, diretor técnico do Sebrae e parceiro da classe contábil",
-   "link": "https://cfc.org.br/noticias/cfc-lamenta-o-falecimento-de-bruno-quick-diretor-tecnico-do-sebrae-e-parceiro-da-classe-contabil/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) manifesta profundo pesar pelo falecimento de Bruno Quick Lourenço de Lima, diretor técnico do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae), ocorrido nesta quarta-feira (9). Grande parceiro da classe contábil,…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-10T11:25:35.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T11:35:19.502Z"
   }
  ]
 }
