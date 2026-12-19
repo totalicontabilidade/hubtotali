@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-19T20:05:24.913Z",
+ "atualizadoEm": "2026-12-19T20:35:24.286Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-19T20:05:24.913Z"
+   "ultimaVez": "2026-12-19T20:35:24.286Z"
   }
  ],
  "noticias": [
+  {
+   "id": "11a6ayo",
+   "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "resumo": "O Ministério da Fazenda informou neste sábado (19) que acolheu o pedido das confederações nacionais representativas de todos os setores econômicos do país para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária,…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-19T20:26:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-19T20:35:24.286Z"
+  },
   {
    "id": "bem14q",
    "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
@@ -2989,23 +3005,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T11:35:19.502Z"
-  },
-  {
-   "id": "wsvudh",
-   "titulo": "Senado aprova alíquota de 10,5% para a CBS",
-   "link": "https://fenacon.org.br/noticias/senado-aprova-aliquota-de-105-da-cbs-para-2027/",
-   "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar a carga…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T06:00:57.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
   }
  ]
 }
