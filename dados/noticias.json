@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-19T12:05:24.351Z",
+ "atualizadoEm": "2026-12-19T13:05:25.820Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-19T12:05:24.351Z"
+   "ultimaVez": "2026-12-19T13:05:25.820Z"
   }
  ],
  "noticias": [
+  {
+   "id": "aq1kg6",
+   "titulo": "CFC lança Guia da Profissão Contábil de Diversidade, Equidade e Inclusão para fortalecer a cultura institucional do Sistema CFC/CRCs",
+   "link": "https://cfc.org.br/noticias/cfc-lanca-guia-de-diversidade-equidade-e-inclusao-para-fortalecer-a-cultura-institucional-do-sistema-cfc-crcs/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) dá mais um importante passo para aprimorar o relacionamento do público que integra a instituição na capital da República e nos estados. Está sendo lançado, de forma online, o Guia da Profissão Contábil de Diversidade, Equidade e…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-19T12:44:23.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-19T13:05:25.820Z"
+  },
   {
    "id": "18kybbs",
    "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
@@ -2988,22 +3003,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-10T00:46:08.557Z"
-  },
-  {
-   "id": "5m6pnm",
-   "titulo": "Câmara aprova segunda fase do ajuste fiscal",
-   "link": "https://fenacon.org.br/noticias/camara-aprova-segunda-fase-do-ajuste-fiscal/",
-   "resumo": "A Câmara dos Deputados aprovou o Projeto de Lei 6155/26, que faz parte do pacote de ajuste fiscal do governo. Entre outros pontos, a proposta cria a Cide-Digital na alíquota de 5% mensais sobre a receita bruta das grandes empresas de tecnologia da informação (big techs) em…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T05:46:51.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T10:05:20.748Z"
   }
  ]
 }
