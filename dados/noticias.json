@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T18:35:39.503Z",
+ "atualizadoEm": "2026-12-21T19:05:26.353Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ok": true,
+   "quantas": 16,
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T18:35:39.503Z"
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T18:35:39.503Z"
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T18:35:39.503Z"
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-21T18:35:39.503Z"
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-21T18:35:39.503Z"
+   "ultimaVez": "2026-12-21T19:05:26.353Z"
   }
  ],
  "noticias": [
+  {
+   "id": "79i5ic",
+   "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
+   "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T18:57:11.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T19:05:26.353Z"
+  },
   {
    "id": "1lao8s6",
    "titulo": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
@@ -266,6 +283,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-21T17:35:26.411Z"
+  },
+  {
+   "id": "1rstr0m",
+   "titulo": "Receita Federal participa de operação que apreende 3,5 toneladas de drogas no Piauí",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-de-operacao-que-apreende-3-5-toneladas-de-drogas-no-piaui",
+   "resumo": "Ação conjunta com forças de segurança resultou na localização da droga escondida em um caminhão na região de Floriano, no sul do estado.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-21T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "wk5809",
@@ -2974,38 +3007,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T22:05:19.602Z"
-  },
-  {
-   "id": "10jmsxe",
-   "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-10T21:24:24.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T21:35:18.323Z"
-  },
-  {
-   "id": "1f3gc84",
-   "titulo": "CRA aprova redução da fração mínima de parcelamento de imóveis rurais",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-reducao-da-fracao-minima-de-parcelamento-de-imoveis-rurais",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-10T20:28:13.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T20:35:18.058Z"
   }
  ]
 }
