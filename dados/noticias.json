@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T19:05:26.353Z",
+ "atualizadoEm": "2026-12-21T21:05:25.496Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "quantas": 0,
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-21T19:05:26.353Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-21T21:05:25.496Z"
   }
  ],
  "noticias": [
+  {
+   "id": "wry9",
+   "titulo": "É falso que o INSS voltou a ter fila",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/nota-de-esclarecimento-2013-e-falsa-a-informacao-de-que-o-inss-voltou-a-ter-fila-1",
+   "resumo": "A meta de atendimento sem fila, alcançada no final de agosto de 2026, vem sendo sustentada, informam o INSS e o Ministério da Previdência Social",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-21T20:30:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-21T21:05:25.496Z"
+  },
   {
    "id": "79i5ic",
    "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
@@ -2992,21 +3007,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-11T03:15:33.905Z"
-  },
-  {
-   "id": "1vpxzjv",
-   "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país",
-   "link": "https://cfc.org.br/noticias/no-senado-presidente-do-cfc-defende-qualidade-do-gasto-publico-e-protagonismo-da-contabilidade-nas-decisoes-do-pais/",
-   "resumo": "A qualidade do gasto público, a eficiência na aplicação dos recursos e o protagonismo dos profissionais da contabilidade nas decisões estratégicas do Brasil marcaram o pronunciamento do presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, durante a sessão…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-10T21:58:21.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T22:05:19.602Z"
   }
  ]
 }
