@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T18:05:24.071Z",
+ "atualizadoEm": "2026-12-21T18:35:39.503Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-21T18:05:24.071Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 389,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-21T18:05:24.071Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-21T18:05:24.071Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 16,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-21T18:05:24.071Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ultimaVez": "2026-12-21T18:35:39.503Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ultimaVez": "2026-12-21T18:35:39.503Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ultimaVez": "2026-12-21T18:35:39.503Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 2,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-21T18:05:24.071Z"
   },
   {
@@ -115,8 +115,8 @@
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 1,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-21T18:05:24.071Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "ultimaVez": "2026-12-21T18:35:39.503Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-21T18:05:24.071Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-21T18:35:39.503Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1lao8s6",
+   "titulo": "Início da Reforma Tributária é adiado após acordo homologado pelo STF",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria",
+   "resumo": "Solução consensual assegura prazo adicional para adaptação do setor produtivo, preserva o equilíbrio das contas públicas e reduz riscos para a atividade econômica",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-21T18:10:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-21T18:35:39.503Z"
+  },
   {
    "id": "x941e2",
    "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
@@ -475,7 +491,7 @@
    "id": "18kybbs",
    "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
    "link": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas…",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas sobre a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações…",
    "fonte": "cfc",
    "fonteNome": "Conselho Federal de Contabilidade",
    "sigla": "CFC",
@@ -2990,22 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T20:35:18.058Z"
-  },
-  {
-   "id": "1r9b7ct",
-   "titulo": "RBC estabelece limitações para uso da IA e define prioridades para 2027",
-   "link": "https://cfc.org.br/noticias/rbc-estabelece-limitacoes-para-uso-da-ia-e-define-prioridades-para-2027/",
-   "resumo": "Em reunião de encerramento das atividades de 2026, Conselho Editorial discute regras para utilização da IA em trabalhos científicos, avalia ações do ano e planeja edição especial sobre cooperativismo O uso da inteligência artificial (IA) na produção de trabalhos científicos e…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-10T19:47:56.000Z",
-   "categorias": [
-    "contabil",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T20:05:19.624Z"
   }
  ]
 }
