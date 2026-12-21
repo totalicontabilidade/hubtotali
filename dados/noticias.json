@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-20T23:21:11.114Z",
+ "atualizadoEm": "2026-12-21T10:05:23.577Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-20T21:05:20.184Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-20T21:05:20.184Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-20T21:05:20.184Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-20T21:05:20.184Z"
+   "ok": true,
+   "quantas": 16,
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-20T23:21:11.114Z"
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-20T23:21:11.114Z"
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "sefaz-se",
@@ -99,16 +99,16 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-20T23:21:11.114Z"
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-20T21:05:20.184Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-20T23:21:11.114Z"
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-20T23:21:11.114Z"
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "govbr",
@@ -135,24 +135,119 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-20T23:21:11.114Z"
+   "ultimaVez": "2026-12-21T10:05:23.577Z"
   }
  ],
  "noticias": [
   {
-   "id": "18ivx16",
-   "titulo": "MEI faz 18 anos e segmento tem expansão de 21% nos registros a partir de 2023",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/mei-faz-18-anos-e-segmento-tem-expansao-de-21-nos-registros-a-partir-de-2023",
-   "resumo": "Em novembro de 2022 eram 14,8 milhões de pessoas formalizadas como microempreendedor individual. Em novembro deste ano, 17,9 milhões. Entre jovens de 18 a 20 anos, número de MEI's mais que dobrou",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-20T11:10:00.000Z",
+   "id": "1qa7ixw",
+   "titulo": "Comunicado: Recesso de fim de ano",
+   "link": "https://cfc.org.br/noticias/comunicado-recesso-de-fim-de-ano-3/",
+   "resumo": "O Conselho Federal de Contabilidade (CFC) informa que não haverá expediente em sua sede entre os dias 21 de dezembro de 2026 e 3 de janeiro de 2027, em razão das celebrações de Natal e Ano-Novo. As atividades serão retomadas normalmente às 8h do dia 4 de janeiro. O CFC deseja…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-21T10:00:00.000Z",
    "categorias": [
-    "simples"
+    "contabil"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-12-20T11:35:23.711Z"
+   "vistaEm": "2026-12-21T10:05:23.577Z"
+  },
+  {
+   "id": "viam9l",
+   "titulo": "Governo propõe adiar início da CBS e do IBS para março de 2027",
+   "link": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/",
+   "resumo": "Acordo apresentado ao STF prevê mais dois meses de testes da Reforma Tributária para adaptação das empresas; proposta depende de homologação do Supremo O governo federal acolheu o pedido de confederações empresariais para propor ao Supremo Tribunal Federal (STF) o adiamento,…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T04:04:41.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T10:05:23.577Z"
+  },
+  {
+   "id": "1qr0bp1",
+   "titulo": "MEI faz 18 anos e segmento tem expansão de 21% nos registros a partir de 2023",
+   "link": "https://fenacon.org.br/noticias/mei-faz-18-anos-e-segmento-tem-expansao-de-21-nos-registros-a-partir-de-2023/",
+   "resumo": "Em novembro de 2022 eram 14,8 milhões de pessoas formalizadas como microempreendedor individual. Em novembro deste ano, 17,9 milhões. Entre jovens de 18 a 20 anos, número de MEI’s mais que dobrou A lei que criou o Microempreendedor Individual (MEI) completou 18 anos neste…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T03:54:00.000Z",
+   "categorias": [
+    "simples",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T10:05:23.577Z"
+  },
+  {
+   "id": "1jbe8ww",
+   "titulo": "Receita Federal esclarece tributação de abono do Fundeb pago a profissionais da educação no ano seguinte",
+   "link": "https://fenacon.org.br/noticias/receita-federal-esclarece-tributacao-de-abono-do-fundeb-pago-a-profissionais-da-educacao-no-ano-seguinte/",
+   "resumo": "Solução de Consulta Cosit nº 197/2026 estabelece que valores pagos dentro dos prazos previstos na legislação municipal devem ser tributados como rendimentos ordinários, pelo regime de caixa, e não como rendimentos recebidos acumuladamente Por Comunicação Fenacon A Receita…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T03:38:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T10:05:23.577Z"
+  },
+  {
+   "id": "toik0l",
+   "titulo": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "link": "https://fenacon.org.br/noticias/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias/",
+   "resumo": "Acordos com Americanas e Raízen ampliam recuperação tributária A Receita Federal avançou na condução de transações tributárias que somam aproximadamente R$ 30 bilhões em créditos fiscais envolvendo o Grupo Americanas, do setor de varejo, e a Raízen, que atua nos segmentos de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T03:36:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T10:05:23.577Z"
+  },
+  {
+   "id": "1r272ku",
+   "titulo": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
+   "link": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
+   "resumo": "A NFS-e Digi foi criada para atender às particularidades das plataformas e dos prestadores de serviços digitais, permitindo o processamento de grandes volumes de operações e o atendimento às exigências da Reforma Tributária do Consumo A Secretaria-Executiva do Comitê Gestor…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T03:31:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T10:05:23.577Z"
+  },
+  {
+   "id": "1orht51",
+   "titulo": "Dividendos na LTDA: o que muda no acordo de sócios, pró-labore e ata",
+   "link": "https://fenacon.org.br/noticias/dividendos-na-ltda-o-que-muda-no-acordo-de-socios-pro-labore-e-ata/",
+   "resumo": "Retenção de 10% acima de R$ 50 mil por mês, imposto mínimo acima de R$ 600 mil por ano e transição em discussão no STF: o que revisar no acordo de sócios da LTDA antes de 2027 Por Lucas Mantovani Em 1º de janeiro de 2026 começaram a valer as regras da lei 15.270, de […]",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-21T03:23:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T10:05:23.577Z"
   },
   {
    "id": "170su1h",
@@ -2910,101 +3005,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-10T18:05:22.214Z"
-  },
-  {
-   "id": "mx7j9",
-   "titulo": "Receita Federal e Polícia Civil apreendem mais de mil comprimidos de ecstasy em Mossoró/RN",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro-rn",
-   "resumo": "Ação conjunta com a DENARC da Polícia Civil resultou na apreensão de entorpecentes avaliados em aproximadamente R$ 150 mil e na prisão de uma pessoa.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-10T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-10T18:05:22.214Z"
-  },
-  {
-   "id": "dvpqlk",
-   "titulo": "Receita Federal apreende medicamentos ocultos em caixas de chocolates e cereais na Ponte da Amizade",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-medicamentos-ocultos-em-caixas-de-chocolates-e-cereais-na-ponte-da-amizade",
-   "resumo": "Passageira de motocicleta transportava 640 ampolas de medicamentos escondidas em embalagens de chocolates e cereais.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-10T14:05:23.363Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-10T14:05:21.079Z"
-  },
-  {
-   "id": "9oembx",
-   "titulo": "CFC reúne autores e influenciadores para construir uma nova era da contabilidade brasileira",
-   "link": "https://cfc.org.br/noticias/cfc-reune-autores-e-influenciadores-para-construir-uma-nova-era-da-contabilidade-brasileira/",
-   "resumo": "O protagonismo da contabilidade nas grandes decisões do País e o papel de quem produz e dissemina o conhecimento contábil estão no centro dos debates do Encontro Nacional de Autores e Doutrinadores das Ciências Contábeis e do Encontro com Influenciadores, promovidos pelo…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-10T13:37:27.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T14:05:21.079Z"
-  },
-  {
-   "id": "1oorrzj",
-   "titulo": "Presidente do CFC participa da posse de Jorge Oliveira na presidência do TCU",
-   "link": "https://cfc.org.br/noticias/presidente-do-cfc-participa-de-posse-de-jorge-oliveira-na-presidencia-do-tcu/",
-   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou, nesta quarta-feira (9), da solenidade de posse do ministro Jorge Oliveira como presidente do Tribunal de Contas da União (TCU). A cerimônia também marcou a posse do ministro Antonio…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-10T12:55:26.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-10T13:05:27.016Z"
-  },
-  {
-   "id": "144gdmf",
-   "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
-   "link": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
-   "resumo": "Esse tributo foi criado para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-10T12:54:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T13:05:27.016Z"
-  },
-  {
-   "id": "m3yul4",
-   "titulo": "Texto aprovado limita isenção de tributos na Copa do Mundo Feminina a prestadores licenciados e fornecedores específicos",
-   "link": "https://www.camara.leg.br/noticias/1328098-texto-aprovado-limita-isencao-de-tributos-na-copa-do-mundo-feminina-a-prestadores-licenciados-e-fornecedores-especificos",
-   "resumo": "Projeto de lei ainda será analisado pelo Senado",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-10T12:50:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T15:05:20.012Z"
   }
  ]
 }
