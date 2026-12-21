@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T17:05:26.779Z",
+ "atualizadoEm": "2026-12-21T17:35:26.411Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-21T17:05:26.779Z"
+   "ultimaVez": "2026-12-21T17:35:26.411Z"
   }
  ],
  "noticias": [
@@ -201,6 +201,39 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-21T15:35:25.659Z"
+  },
+  {
+   "id": "u2pgt",
+   "titulo": "Receita Federal retém ônibus de “turismo” com cerca de R$ 1 milhão em mercadorias irregulares",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-onibus-de-201cturismo201d-com-cerca-de-r-1-milhao-em-mercadorias-irregulares",
+   "resumo": "Fiscalização de rotina identificou eletrônicos, perfumes, medicamentos e outros produtos estrangeiros sem comprovação de importação em veículo com destino a São Paulo.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-21T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T17:35:26.411Z"
+  },
+  {
+   "id": "1a3rqss",
+   "titulo": "Receita Federal divulga resultado do Exame de Qualificação Técnica para Despachante Aduaneiro",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-resultado-do-exame-de-qualificacao-tecnica-para-despachante-aduaneiro",
+   "resumo": "Exame realizado em novembro de 2026 registrou 229 aprovados e reforça a importância da qualificação profissional para o comércio exterior brasileiro.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-21T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T17:35:26.411Z"
   },
   {
    "id": "wk5809",
@@ -2972,37 +3005,6 @@
    ],
    "relevancia": 0,
    "vistaEm": "2026-12-10T19:35:23.791Z"
-  },
-  {
-   "id": "uias28",
-   "titulo": "INSS anuncia perícia médica em casa ou no hospital para pessoas com dificuldade de locomoção",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
-   "resumo": "Não é necessário que o requerente esteja internado ou acamado para solicitar o atendimento fora de uma Agência da Previdência Social. Saiba como solicitar",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-10T18:50:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T17:35:18.707Z"
-  },
-  {
-   "id": "ud341z",
-   "titulo": "Renegociações de ICMS pelo Regulariza Sergipe 2026 batem recorde em menos de três semanas",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2888",
-   "resumo": "Title: Renegociações de ICMS pelo Regulariza Sergipe 2026 batem recorde em menos de três semanas Publicacao: 10/12/2026 15:25 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/10-12-2026/2.png Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-12-10T18:26:00.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T18:35:26.050Z"
   }
  ]
 }
