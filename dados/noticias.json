@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T13:35:23.911Z",
+ "atualizadoEm": "2026-12-21T14:35:25.917Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 16,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-21T13:35:23.911Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-21T14:35:25.917Z"
   }
  ],
  "noticias": [
+  {
+   "id": "wk5809",
+   "titulo": "INSS tem novos benefícios para garantir mais proteção social. Confira",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-tem-novos-beneficios-para-garantir-mais-protecao-social",
+   "resumo": "Para pedir, basta acessar o Meu INSS ou ligar para o 135. É preciso atender aos critérios de cada um também",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-21T13:32:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-21T14:35:25.917Z"
+  },
   {
    "id": "ud342s",
    "titulo": "Produtores rurais pessoas físicas passam a ser obrigados a ter o CNPJ técnico a partir de 1º de janeiro de 2027",
@@ -2989,22 +3004,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-10T20:05:19.624Z"
-  },
-  {
-   "id": "vz10xf",
-   "titulo": "Receita Federal e Polícia Civil apreendem cerca de 51 kg de anabolizantes e canetas emagrecedoras em Cajazeiras",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-cerca-de-51-kg-de-anabolizantes-e-canetas-emagrecedoras-em-cajazeiras",
-   "resumo": "Ação conjunta com a DRACCO da Polícia Civil da Paraíba resultou na apreensão estimada de 1,8 mil unidades, avaliadas em cerca de R$ 330 mil, e na prisão de uma pessoa.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-10T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-10T18:05:22.214Z"
   }
  ]
 }
