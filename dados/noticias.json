@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T16:35:36.583Z",
+ "atualizadoEm": "2026-12-21T17:05:26.779Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T15:35:25.659Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T15:35:25.659Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T15:35:25.659Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T15:35:25.659Z"
+   "ok": true,
+   "quantas": 16,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T16:35:36.583Z"
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T16:35:36.583Z"
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T16:35:36.583Z"
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T15:35:25.659Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-21T15:35:25.659Z"
+   "ok": true,
+   "quantas": 2,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-21T16:35:36.583Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,40 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-21T16:35:36.583Z"
+   "ultimaVez": "2026-12-21T17:05:26.779Z"
   }
  ],
  "noticias": [
+  {
+   "id": "r8jwk4",
+   "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "resumo": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-21T16:41:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-21T17:05:26.779Z"
+  },
+  {
+   "id": "iz7e3p",
+   "titulo": "Comissão aprova projeto que institui apoio ao empreendedorismo inovador na Amazônia Legal",
+   "link": "https://www.camara.leg.br/noticias/1331799-comissao-aprova-projeto-que-institui-apoio-ao-empreendedorismo-inovador-na-amazonia-legal",
+   "resumo": "Texto segue em análise na Câmara dos Deputados",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-21T16:15:00.000Z",
+   "categorias": [
+    "legislacao"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-21T17:05:26.779Z"
+  },
   {
    "id": "ty2gw4",
    "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
@@ -2973,38 +3003,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-10T18:35:26.050Z"
-  },
-  {
-   "id": "ud341y",
-   "titulo": "Sefaz alerta para fim do prazo de autorregularização de 1.750 contribuintes na malha DIMP/PGDAS",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2887",
-   "resumo": "Title: Sefaz alerta para fim do prazo de autorregularização de 1.750 contribuintes na malha DIMP/PGDAS Publicacao: 10/12/2026 13:45 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/10-12-2026/1.jpeg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-12-10T16:46:55.000Z",
-   "categorias": [
-    "sergipe",
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-10T17:05:20.210Z"
-  },
-  {
-   "id": "phd4yg",
-   "titulo": "Presidente da Fenacon e comitiva prestigiam lançamento de obra sobre Auditoria Independente em Brasília",
-   "link": "https://fenacon.org.br/noticias/presidente-da-fenacon-e-comitiva-prestigiam-lancamento-de-obra-sobre-auditoria-independente-em-brasilia/",
-   "resumo": "Evento promovido pelo Ibracon reuniu autoridades e lideranças da profissão contábil para debater o papel da auditoria no fortalecimento da confiança e da transparência no ambiente de negócios O presidente da Fenacon, Reynaldo Lima Jr., acompanhado de uma comitiva da…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-10T15:04:16.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-10T15:05:20.012Z"
   }
  ]
 }
