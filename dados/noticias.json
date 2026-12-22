@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-22T10:05:21.647Z",
+ "atualizadoEm": "2026-12-22T11:05:23.570Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-22T10:05:21.647Z"
+   "ultimaVez": "2026-12-22T11:05:23.570Z"
   }
  ],
  "noticias": [
@@ -287,7 +287,7 @@
   },
   {
    "id": "wry9",
-   "titulo": "É falso que o INSS voltou a ter fila. Número de processos concluídos segue maior que o de novos pedidos",
+   "titulo": "É falso que INSS voltou a ter filas. Processos concluídos seguem maiores que novos pedidos",
    "link": "https://agenciagov.ebc.com.br/noticias/202612/nota-de-esclarecimento-2013-e-falsa-a-informacao-de-que-o-inss-voltou-a-ter-fila-1",
    "resumo": "A meta de atendimento sem fila, alcançada no final de agosto de 2026, vem sendo sustentada, informam o INSS e o Ministério da Previdência Social",
    "fonte": "govbr",
