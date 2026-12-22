@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-21T22:35:24.318Z",
+ "atualizadoEm": "2026-12-22T02:02:59.687Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-21T22:35:24.318Z"
+   "ultimaVez": "2026-12-22T02:02:59.687Z"
   }
  ],
  "noticias": [
+  {
+   "id": "in685f",
+   "titulo": "Volta à Câmara projeto sobre negociação trabalhista no setor público",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/volta-a-camara-projeto-sobre-negociacao-trabalhista-no-setor-publico",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-21T23:20:06.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-22T02:02:59.687Z"
+  },
   {
    "id": "wry9",
    "titulo": "É falso que o INSS voltou a ter fila. Número de processos concluídos segue maior que o de novos pedidos",
@@ -2992,21 +3008,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "pu2j2z",
-   "titulo": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
-   "resumo": "Em mais um adiamento, o governo federal prorrogou até 31 de dezembro de 2026 a desoneração dos tributos federais que incidem sobre a gasolina e o etanol. A decisão mantém zeradas as alíquotas de impostos sobre os combustíveis e preserva a subvenção econômica concedida ao…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-10T22:56:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-11T03:15:33.905Z"
   }
  ]
 }
