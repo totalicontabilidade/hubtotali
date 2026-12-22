@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-22T11:05:23.570Z",
+ "atualizadoEm": "2026-12-22T11:35:21.515Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-22T11:05:23.570Z"
+   "ultimaVez": "2026-12-22T11:35:21.515Z"
   }
  ],
  "noticias": [
+  {
+   "id": "liu9mr",
+   "titulo": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
+   "resumo": "Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-22T11:30:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-22T11:35:21.515Z"
+  },
   {
    "id": "1yn3kti",
    "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
@@ -2995,24 +3010,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-11T10:35:20.691Z"
-  },
-  {
-   "id": "164bstz",
-   "titulo": "Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação",
-   "link": "https://fenacon.org.br/reforma-tributaria/estudo-aponta-que-a-aliquota-da-cbs-pode-ser-de-953-sem-perda-de-arrecadacao/",
-   "resumo": "Levantamento do IBPT e da PriceTax revisou estimativas de sonegação, notas fiscais e transações de empresas do Simples Nacional Por Silvia Pimentel Nem 10,5%, alíquota da CBS aprovada pelo Senado Federal, tampouco 11,3%, a sugerida pelo Tribunal de Contas da União (TCU). Um…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T05:15:09.000Z",
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
   }
  ]
 }
