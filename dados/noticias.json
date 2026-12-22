@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-22T02:02:59.687Z",
+ "atualizadoEm": "2026-12-22T10:05:21.647Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "quantas": 5,
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,140 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-22T02:02:59.687Z"
+   "ultimaVez": "2026-12-22T10:05:21.647Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1yn3kti",
+   "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco podem saber se receberão restituição. A Receita Federal libera, às 10h desta terça-feira (22), a consulta ao lote da malha fina de dezembro. O lote também contempla restituições…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-22T09:54:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
+  {
+   "id": "79i5ic",
+   "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+   "link": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
+   "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T05:58:32.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-21T19:05:26.353Z"
+  },
+  {
+   "id": "xkwh1l",
+   "titulo": "Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
+   "link": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/",
+   "resumo": "Em entrevista ao Jornal do Comércio, Wilson Gimenez Junior comentou a negociação com o STF e os desafios operacionais da transição tributária O diretor técnico da Fenacon, Wilson Gimenez Junior, concedeu entrevista ao Jornal do Comércio, do Rio Grande do Sul, sobre a…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T05:12:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
+  {
+   "id": "1wwbibf",
+   "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
+   "link": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
+   "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T04:16:38.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "empresas"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
+  {
+   "id": "azz9j8",
+   "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+   "link": "https://fenacon.org.br/noticias/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais/",
+   "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T03:47:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
+  {
+   "id": "7g2vcx",
+   "titulo": "Discussão sobre mudanças no Simples Nacional ficará para 2027, afirma presidente da Câmara",
+   "link": "https://fenacon.org.br/noticias/discussao-sobre-mudancas-no-simples-nacional-ficara-para-2027-afirma-presidente-da-camara/",
+   "resumo": "Hugo Motta defende atualização do regime tributário para micro e pequenas empresas sem impacto fiscal; trabalho da comissão especial deverá orientar os debates no próximo ano Por Comunicação Fenacon O presidente da Câmara dos Deputados, Hugo Motta, afirmou que as discussões…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T03:37:00.000Z",
+   "categorias": [
+    "simples",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
+  {
+   "id": "1v0eekk",
+   "titulo": "Entrega do e-BEF vence no fim do ano; confira regras, prazos e empresas dispensadas",
+   "link": "https://fenacon.org.br/noticias/entrega-do-e-bef-vence-no-fim-do-ano-confira-regras-prazos-e-empresas-dispensadas/",
+   "resumo": "Obrigação acessória anual da Receita Federal criada para combater crimes financeiros identifica beneficiários finais de empresas e entidades e tem cronograma escalonado até 2028 Por Silvia Pimentel Vai até 31 de dezembro o prazo de entrega anual do e-BEF (Formulário Digital…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T03:25:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
+  {
+   "id": "1pojeig",
+   "titulo": "Receita Federal esclarece que adicional do IRPJ não entra na base de cálculo de incentivo para reinvestimento na área da Sudene",
+   "link": "https://fenacon.org.br/noticias/receita-federal-esclarece-que-adicional-do-irpj-nao-entra-na-base-de-calculo-de-incentivo-para-reinvestimento-na-area-da-sudene/",
+   "resumo": "Solução de Consulta Cosit nº 198/2026 mantém o entendimento de que o benefício de reinvestimento de 30% do imposto devido é calculado sem considerar o adicional de 10% do IRPJ Por Comunicação Fenacon A Receita Federal publicou, no Diário Oficial da União de 19 de outubro de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T03:12:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T10:05:21.647Z"
+  },
   {
    "id": "in685f",
    "titulo": "Volta à Câmara projeto sobre negociação trabalhista no setor público",
@@ -169,23 +299,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-21T21:05:25.496Z"
-  },
-  {
-   "id": "79i5ic",
-   "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
-   "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-21T18:57:11.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-21T19:05:26.353Z"
   },
   {
    "id": "1lao8s6",
@@ -265,22 +378,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-21T16:35:36.583Z"
-  },
-  {
-   "id": "jftlws",
-   "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-21T15:16:47.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-21T15:35:25.659Z"
   },
   {
    "id": "u2pgt",
@@ -2913,98 +3010,6 @@
     "simples",
     "tributos",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "anengn",
-   "titulo": "Presidente da Fenacon é eleito suplente do CGI.br na representação das empresas usuárias de Internet",
-   "link": "https://fenacon.org.br/noticias/presidente-da-fenacon-e-eleito-suplente-do-cgi-br-na-representacao-das-empresas-usuarias-de-internet/",
-   "resumo": "Reynaldo Lima Jr. ocupará a suplência ao lado do empresário contábil Nivaldo Cleto, reeleito como titular da cadeira do setor empresarial O presidente da Fenacon, Reynaldo Lima Jr., foi eleito suplente na cadeira destinada às empresas usuárias de Internet no Comitê Gestor da…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T04:38:42.000Z",
-   "categorias": [
-    "reforma"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "7tuv9x",
-   "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-   "link": "https://fenacon.org.br/reforma-tributaria/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0/",
-   "resumo": "Eventos de novembro de 2026 entregues com a versão 1.3.0 continuam válidos O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir desta quinta-feira (10/12), os ambientes de Produção Restrita…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T03:53:25.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "7v2vqu",
-   "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
-   "link": "https://fenacon.org.br/noticias/camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao/",
-   "resumo": "Deputados aprovaram emenda do Senado sobre tributação, em alguns casos, de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) A Câmara dos Deputados concluiu a votação, na madrugada desta sexta-feira (11), do…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T03:45:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "a0d0kt",
-   "titulo": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
-   "link": "https://fenacon.org.br/noticias/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn/",
-   "resumo": "Pasta confirma permanência de Robinson Barreirinhas e Anelize Almeida O futuro ministro da Fazenda, Luiz Carlos Trabuco, manterá Robinson Barreirinhas no comando da Receita Federal e Anelize Lenzi Ruas de Almeida à frente da Procuradoria-Geral da Fazenda Nacional (PGFN). A…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T03:38:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "yorsjw",
-   "titulo": "21ª Conescap conquista terceiro lugar no Prêmio Caio 2026",
-   "link": "https://fenacon.org.br/sem-categoria/21a-conescap-conquista-terceiro-lugar-no-premio-caio-2026/",
-   "resumo": "Evento realizado em Florianópolis, em 2025, foi reconhecido na categoria Congresso Nacional; premiação destaca a parceria entre Fenacon e MCI Brasil na organização do encontro A 21ª edição da Convenção Nacional das Empresas de Serviços Contábeis e das Empresas de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T03:35:39.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-12-11T10:05:24.281Z"
-  },
-  {
-   "id": "nsim3o",
-   "titulo": "Reforma Tributária pelo Brasil realiza edição no Amapá",
-   "link": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-no-amapa/",
-   "resumo": "Encontro promovido pela Fenacon e pelo CFC levou capacitação técnica a profissionais da contabilidade, empresários e lideranças, com foco nos impactos práticos do novo sistema tributário O Amapá recebeu, na última sexta-feira (4), mais uma edição do Seminário Reforma…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T03:30:03.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "contabil"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T10:05:24.281Z"
