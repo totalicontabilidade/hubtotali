@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-22T14:35:23.211Z",
+ "atualizadoEm": "2026-12-22T16:35:26.324Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 15,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-22T14:35:23.211Z"
+   "ultimaVez": "2026-12-22T16:35:26.324Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1tmagj7",
+   "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
+   "link": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
+   "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-22T16:11:16.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-22T16:35:26.324Z"
+  },
   {
    "id": "1f4bkwv",
    "titulo": "Retrospectiva 2026: fim da escala 6x1 e segurança pública marcaram votações da Câmara",
@@ -187,7 +204,7 @@
   },
   {
    "id": "79i5ic",
-   "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+   "titulo": "Reforma Tributária: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
    "link": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
    "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo…",
    "fonte": "fenacon",
@@ -2995,21 +3012,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-11T12:35:19.506Z"
-  },
-  {
-   "id": "7s9log",
-   "titulo": "Celebração dos 80 anos do Sistema CFC/CRCs reúne lideranças e homenageia personalidades da contabilidade brasileira",
-   "link": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/",
-   "resumo": "O reconhecimento de personalidades que contribuíram para o fortalecimento da contabilidade brasileira e a valorização da trajetória das entidades contábeis nacionais marcaram a cerimônia comemorativa dos 80 anos do Sistema CFC/CRCs, realizada na noite desta quinta-feira (10),…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-11T11:19:23.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-14T11:35:25.354Z"
   }
  ]
 }
