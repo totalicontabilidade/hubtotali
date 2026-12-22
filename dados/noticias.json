@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-22T22:22:04.393Z",
+ "atualizadoEm": "2026-12-22T22:35:22.585Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:05:24.097Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:05:24.097Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:05:24.097Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:05:24.097Z"
+   "ok": true,
+   "quantas": 17,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-22T22:22:04.393Z"
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-22T22:22:04.393Z"
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-22T22:22:04.393Z"
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:05:24.097Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:05:24.097Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-22T22:22:04.393Z"
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-22T22:22:04.393Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-22T22:35:22.585Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1pmkjub",
+   "titulo": "Ao zerar fila, INSS economizou R$ 12,6 bilhões, diz ministro",
+   "link": "https://agenciagov.ebc.com.br/ao-zerar-fila-inss-economizou-r-12-6-bilhoes-diz-ministro",
+   "resumo": "Em entrevista ao programa ‘A Voz do Brasil’, o ministro da Previdência Social, Wolney Queiroz, explicou como a melhora no atendimento do INSS beneficiou tanto a população quanto os cofres públicos",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-22T22:15:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-22T22:35:22.585Z"
+  },
   {
    "id": "121154i",
    "titulo": "Aprovados no EQT em 2026 devem cumprir o PEPC a partir do exercício 2027",
@@ -2996,23 +3011,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T19:35:19.313Z"
-  },
-  {
-   "id": "1biyt3b",
-   "titulo": "Liberadas novas APIs para Apuração de CBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
-   "resumo": "Soluções para consulta de dados e emissão de DARF relativas à apuração de CBS já podem ser acessadas.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-11T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T20:05:21.967Z"
   }
  ]
 }
