@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T10:05:24.299Z",
+ "atualizadoEm": "2026-12-23T10:35:22.539Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 6,
+   "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,45 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T10:05:24.299Z"
+   "ultimaVez": "2026-12-23T10:35:22.539Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud342u",
+   "titulo": "Projeto do Executivo que atualiza taxas estaduais e adequação do IPVA à Reforma Tributária é aprovado na Alese",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2896",
+   "resumo": "Title: Projeto do Executivo que atualiza taxas estaduais e adequação do IPVA à Reforma Tributária é aprovado na Alese Publicacao: 23/12/2026 07:10 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/23-12-2026/2.jpeg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-23T10:12:25.000Z",
+   "categorias": [
+    "sergipe",
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T10:35:22.539Z"
+  },
+  {
+   "id": "ud342t",
+   "titulo": "Projeto de Lei que atualiza alíquota modal do ICMS em Sergipe é aprovado na Alese",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2895",
+   "resumo": "Title: Projeto de Lei que atualiza alíquota modal do ICMS em Sergipe é aprovado na Alese Publicacao: 23/12/2026 07:10 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/23-12-2026/1.jpeg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-23T10:11:05.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao",
+    "sergipe"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T10:35:22.539Z"
+  },
   {
    "id": "1irzxq5",
    "titulo": "Licença-paternidade será ampliada para 10 dias a partir de janeiro de 2027",
@@ -2978,38 +3013,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-14T01:44:15.144Z"
-  },
-  {
-   "id": "13xytmd",
-   "titulo": "Fenacon acompanha mobilização no Senado pela votação do PLP 45/2026",
-   "link": "https://fenacon.org.br/noticias/fenacon-acompanha-mobilizacao-no-senado-pela-votacao-do-plp-45-2026/",
-   "resumo": "O vice-presidente da Região Sudeste da Fenacon, Ricardo Monello, participou, na última quarta-feira (9), de agenda do Fórum Nacional de Instituições Filantrópicas (FONIF) no Senado Federal, em Brasília. A comitiva, liderada pelo presidente do Fórum, Custódio Pereira, esteve…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-11T20:32:39.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-11T20:35:19.589Z"
-  },
-  {
-   "id": "etnyx3",
-   "titulo": "Senado define alíquota da CBS",
-   "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/senado-define-aliquota-da-cbs",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-11T19:16:19.000Z",
-   "categorias": [
-    "legislacao",
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-11T19:35:19.313Z"
   }
  ]
 }
