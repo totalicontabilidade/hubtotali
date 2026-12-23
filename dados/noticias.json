@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T19:35:41.725Z",
+ "atualizadoEm": "2026-12-23T20:35:23.262Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-23T19:35:41.725Z"
+   "ultimaVez": "2026-12-23T20:35:23.262Z"
   }
  ],
  "noticias": [
+  {
+   "id": "19s3eb5",
+   "titulo": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-23T19:30:01.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T20:35:23.262Z"
+  },
   {
    "id": "1m2y7bg",
    "titulo": "Comissão aprova projeto que estende benefício tributário das áreas de livre comércio a todos os estados da Região Norte",
@@ -2992,24 +3008,6 @@
     "legislacao"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-12-14T15:35:20.042Z"
-  },
-  {
-   "id": "1ce16l2",
-   "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
-   "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-14T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-12-14T15:35:20.042Z"
   }
  ]
