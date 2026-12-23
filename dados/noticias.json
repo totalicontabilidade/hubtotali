@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T15:05:24.627Z",
+ "atualizadoEm": "2026-12-23T17:05:24.936Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-23T15:05:24.627Z"
+   "ultimaVez": "2026-12-23T17:05:24.936Z"
   }
  ],
  "noticias": [
+  {
+   "id": "xdjd2w",
+   "titulo": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+   "link": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+   "resumo": "Texto está em análise na Câmara",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-23T17:03:00.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T17:05:24.936Z"
+  },
   {
    "id": "1y5ziri",
    "titulo": "Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
@@ -2993,23 +3010,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-14T20:05:20.456Z"
-  },
-  {
-   "id": "1n1rjc8",
-   "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
-   "resumo": "Orientações operacionais para implementação da devolução personalizada da Contribuição sobre Bens e Serviços (CBS), na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás…",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-14T14:05:20.043Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-14T14:05:18.255Z"
   }
  ]
 }
