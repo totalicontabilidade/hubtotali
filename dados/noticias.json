@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-22T22:35:22.585Z",
+ "atualizadoEm": "2026-12-23T02:49:49.492Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "fenacon",
@@ -89,16 +89,15 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "sefaz-se",
    "sigla": "SEFAZ/SE",
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
-   "ok": true,
-   "quantas": 6,
-   "via": "ponte",
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-22T22:35:22.585Z"
   },
   {
@@ -108,7 +107,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "senado",
@@ -117,7 +116,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "ebc",
@@ -125,8 +124,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "govbr",
@@ -135,7 +134,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ultimaVez": "2026-12-23T02:49:49.492Z"
   }
  ],
  "noticias": [
@@ -143,16 +142,32 @@
    "id": "1pmkjub",
    "titulo": "Ao zerar fila, INSS economizou R$ 12,6 bilhões, diz ministro",
    "link": "https://agenciagov.ebc.com.br/ao-zerar-fila-inss-economizou-r-12-6-bilhoes-diz-ministro",
-   "resumo": "Em entrevista ao programa ‘A Voz do Brasil’, o ministro da Previdência Social, Wolney Queiroz, explicou como a melhora no atendimento do INSS beneficiou tanto a população quanto os cofres públicos",
+   "resumo": "Em entrevista à 'Voz do Brasil’, ministro da Previdência Social, Wolney Queiroz, explicou como a melhora no atendimento do INSS beneficiou tanto a população quanto os cofres públicos",
    "fonte": "govbr",
    "fonteNome": "Agência Gov (governo federal)",
    "sigla": "Gov",
-   "publicadoEm": "2026-12-22T22:15:00.000Z",
+   "publicadoEm": "2026-12-22T22:30:00.000Z",
    "categorias": [
     "trabalhista"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-22T22:35:22.585Z"
+  },
+  {
+   "id": "1ueja6n",
+   "titulo": "Projeto reforça proteção de dados de aposentados e pensionistas",
+   "link": "https://www.camara.leg.br/noticias/1313775-projeto-reforca-protecao-de-dados-de-aposentados-e-pensionistas",
+   "resumo": "Proposta proíbe o compartilhamento comercial de informações de beneficiários e veda ofertas automáticas de crédito consignado",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-22T20:44:00.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T02:49:49.492Z"
   },
   {
    "id": "121154i",
@@ -2994,23 +3009,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-11T18:35:19.319Z"
-  },
-  {
-   "id": "z0oqy7",
-   "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
-   "resumo": "Ambiente de Produção Restrita - Piloto permanece disponível para testes de contribuintes em todo o País.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-11T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T19:35:19.313Z"
   }
  ]
 }
