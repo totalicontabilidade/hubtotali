@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T13:05:23.553Z",
+ "atualizadoEm": "2026-12-23T13:35:25.672Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,42 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-23T13:05:23.553Z"
+   "ultimaVez": "2026-12-23T13:35:25.672Z"
   }
  ],
  "noticias": [
+  {
+   "id": "gy2lkq",
+   "titulo": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-23T13:20:21.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T13:35:25.672Z"
+  },
+  {
+   "id": "1s8d95x",
+   "titulo": "Retrospectiva 2026: Aprovado o fim da escala 6x1, com redução de jornada e sem diminuição do salário",
+   "link": "https://www.camara.leg.br/noticias/1332206-retrospectiva-2026-aprovado-o-fim-da-escala-6x1-com-reducao-de-jornada-e-sem-diminuicao-do-salario",
+   "resumo": "Na área de trabalho, também foi aprovado o Estatuto do Aprendiz, voltado para jovens de 14 a 24 anos e pessoas com deficiência",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-23T13:06:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T13:35:25.672Z"
+  },
   {
    "id": "1gcnbrk",
    "titulo": "Receita Federal e Polícia Federal atuam na interceptação de fuzil enviado ao Grande Recife",
@@ -2978,37 +3010,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-14T10:05:21.026Z"
-  },
-  {
-   "id": "1mh6vz1",
-   "titulo": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
-   "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Por Comunicação Fenacon A Receita Federal inicia nesta segunda-feira, 14 de dezembro de 2026, o fechamento do…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-14T05:21:59.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-14T10:05:21.026Z"
-  },
-  {
-   "id": "1ktoimz",
-   "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado na sexta-feira",
-   "link": "https://fenacon.org.br/noticias/camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira/",
-   "resumo": "Proposta impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em relação ao PIB A Câmara dos Deputados votou em dois turnos nesta sexta-feira (11) a PEC do Ajuste Fiscal, que impõe cortes de 30% de despesas, caso tenha havido aumento da dívida bruta em…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-14T04:56:03.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-12-14T10:05:21.026Z"
   }
  ]
