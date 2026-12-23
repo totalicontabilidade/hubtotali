@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T10:35:22.539Z",
+ "atualizadoEm": "2026-12-23T11:05:24.476Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T10:35:22.539Z"
+   "ultimaVez": "2026-12-23T11:05:24.476Z"
   }
  ],
  "noticias": [
+  {
+   "id": "18h3ciy",
+   "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
+   "link": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
+   "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta movimentação financeira incompatível com sua estrutura. Sócios que não…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-23T11:00:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T11:05:24.476Z"
+  },
   {
    "id": "ud342u",
    "titulo": "Projeto do Executivo que atualiza taxas estaduais e adequação do IPVA à Reforma Tributária é aprovado na Alese",
@@ -2993,22 +3008,6 @@
    "publicadoEm": "2026-12-14T01:36:31.000Z",
    "categorias": [
     "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-14T01:44:15.144Z"
-  },
-  {
-   "id": "13lyh91",
-   "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-   "link": "https://fenacon.org.br/noticias/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal/",
-   "resumo": "Congresso alterou regras sobre gastos, doações eleitorais e tributação O Congresso Nacional promulgou na sexta-feira (11) a Emenda Constitucional 143/2026, que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-14T00:11:43.000Z",
-   "categorias": [
-    "tributos",
     "legislacao"
    ],
    "relevancia": 3,
