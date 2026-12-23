@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T17:05:24.936Z",
+ "atualizadoEm": "2026-12-23T18:35:25.901Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,28 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-23T17:05:24.936Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-23T18:35:25.901Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1m2y7bg",
+   "titulo": "Comissão aprova projeto que estende benefício tributário das áreas de livre comércio a todos os estados da Região Norte",
+   "link": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-das-areas-de-livre-comercio-a-todos-os-estados-da-regiao-norte",
+   "resumo": "Proposta segue em análise na Câmara",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-23T18:31:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T18:35:25.901Z"
+  },
   {
    "id": "xdjd2w",
    "titulo": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
@@ -155,6 +172,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-23T17:05:24.936Z"
+  },
+  {
+   "id": "11hktb0",
+   "titulo": "Receita Federal apreende 111 toneladas de mercadorias avaliadas em R$ 50 milhões no Porto do Rio de Janeiro",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-apreende-111-toneladas-de-mercadorias-avaliadas-em-r-50-milhoes-no-porto-do-rio-de-janeiro-1",
+   "resumo": "Fiscalização identificou cinco contêineres com produtos não declarados e mercadorias com indícios de falsificação.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-23T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-23T18:35:25.901Z"
   },
   {
    "id": "1y5ziri",
@@ -2978,38 +3011,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-14T15:35:20.042Z"
-  },
-  {
-   "id": "8hvh5p",
-   "titulo": "Receita Federal retém mercadorias avaliadas em R$ 2,2 milhões durante fiscalização de ônibus de turismo em Foz do Iguaçu",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-mercadorias-avaliadas-em-r-2-2-milhoes-durante-fiscalizacao-de-onibus-de-turismo-em-foz-do-iguacu",
-   "resumo": "Ações realizadas entre sábado e domingo também resultaram na apreensão de aproximadamente 117 kg de droga análoga à maconha e na prisão em flagrante de duas pessoas.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-14T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-14T17:05:19.464Z"
-  },
-  {
-   "id": "p6pdth",
-   "titulo": "Receita Federal participa dos preparativos para a Copa do Mundo Feminina de 2027",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-dos-preparativos-para-a-copa-do-mundo-feminina-de-2027",
-   "resumo": "Encontro promovido pela Fifa alinhou procedimentos aduaneiros relacionados à competição.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-14T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-14T20:05:20.456Z"
   }
  ]
 }
