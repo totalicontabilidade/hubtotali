@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T21:05:24.251Z",
+ "atualizadoEm": "2026-12-23T21:35:23.287Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-23T21:05:24.251Z"
+   "ultimaVez": "2026-12-23T21:35:23.287Z"
   }
  ],
  "noticias": [
+  {
+   "id": "13bdmii",
+   "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
+   "resumo": "A Receita Federal apreendeu nesta semana cinco contêineres com 111 toneladas de mercadorias durante ações de fiscalização no Porto do Rio de Janeiro. As cargas, avaliadas em R$ 50 milhões e provenientes da China, apresentavam indícios de falsa declaração de conteúdo e…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-23T21:06:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 0,
+   "vistaEm": "2026-12-23T21:35:23.287Z"
+  },
   {
    "id": "19s3eb5",
    "titulo": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
@@ -2994,21 +3009,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-14T17:35:20.008Z"
-  },
-  {
-   "id": "1ycdf39",
-   "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
-   "link": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
-   "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos foram publicados nesta segunda-feira (14) na página do exame no portal da…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-14T16:00:00.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T17:05:19.464Z"
   }
  ]
 }
