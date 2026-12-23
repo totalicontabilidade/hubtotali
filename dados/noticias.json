@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T14:05:26.576Z",
+ "atualizadoEm": "2026-12-23T14:35:24.018Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-23T13:35:25.672Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-23T13:35:25.672Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-23T13:35:25.672Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-23T13:35:25.672Z"
+   "ok": true,
+   "quantas": 17,
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T14:05:26.576Z"
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T14:05:26.576Z"
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T14:05:26.576Z"
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-23T13:35:25.672Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-23T13:35:25.672Z"
+   "ok": true,
+   "quantas": 3,
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T14:05:26.576Z"
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,58 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T14:05:26.576Z"
+   "ultimaVez": "2026-12-23T14:35:24.018Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1y5ziri",
+   "titulo": "Receita Federal disponibiliza formulário eletrônico para solicitações relacionadas ao Registro Especial de Controle de Papel Imune",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-formulario-eletronico-para-solicitacoes-relacionadas-ao-registro-especial-de-controle-de-papel-imune",
+   "resumo": "Novo serviço permite realizar solicitações de inscrição, renovação, atualização cadastral e cancelamento de forma digital, proporcionando mais agilidade e facilidade aos contribuintes.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-23T14:35:28.112Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T14:35:24.018Z"
+  },
+  {
+   "id": "19xgeqf",
+   "titulo": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+   "link": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+   "resumo": "Na área de direito digital, também foi aprovado limites ao uso de tecnologias de reconhecimento facial para proteger os direitos individuais",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-23T14:00:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T14:35:24.018Z"
+  },
+  {
+   "id": "qzge6e",
+   "titulo": "CSP aprova isenção de taxas para aeronaves estaduais e municipais",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/csp-aprova-isencao-de-taxas-para-aeronaves-estaduais-e-municipais",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-23T13:55:27.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T14:35:24.018Z"
+  },
   {
    "id": "gy2lkq",
    "titulo": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
@@ -2962,55 +3010,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-14T14:05:18.255Z"
-  },
-  {
-   "id": "n030xf",
-   "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-   "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-14T12:05:23.390Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-14T12:05:22.264Z"
-  },
-  {
-   "id": "yxbjls",
-   "titulo": "Comissão aprova projeto de incentivo a empreendedores científicos",
-   "link": "https://www.camara.leg.br/noticias/1328722-comissao-aprova-projeto-de-incentivo-a-empreendedores-cientificos",
-   "resumo": "Texto segue em análise na Câmara dos Deputados",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-14T11:55:00.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-14T12:05:22.264Z"
-  },
-  {
-   "id": "1v4ef46",
-   "titulo": "Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
-   "link": "https://fenacon.org.br/noticias/cruzeiro-da-reforma-tributaria-do-sescon-gf-reune-profissionais-de-todo-o-brasil-em-imersao-de-conhecimento-e-networking/",
-   "resumo": "Realizado a bordo do Navio Costa Diadema, encontro reuniu empresários contábeis, especialistas e representantes de entidades de diferentes estados para discutir os impactos da Reforma Tributária e os caminhos para preparar o setor Entre os dias 5 e 9 de dezembro de 2026, o…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-14T05:22:20.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-14T10:05:21.026Z"
   }
  ]
 }
