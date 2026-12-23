@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T02:49:49.492Z",
+ "atualizadoEm": "2026-12-23T10:05:24.299Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "fenacon",
@@ -89,16 +89,17 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "sefaz-se",
    "sigla": "SEFAZ/SE",
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-22T22:35:22.585Z"
+   "ok": true,
+   "quantas": 6,
+   "via": "ponte",
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "camara",
@@ -107,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "senado",
@@ -116,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "ebc",
@@ -125,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "govbr",
@@ -134,10 +135,105 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-23T02:49:49.492Z"
+   "ultimaVez": "2026-12-23T10:05:24.299Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1irzxq5",
+   "titulo": "Licença-paternidade será ampliada para 10 dias a partir de janeiro de 2027",
+   "link": "https://fenacon.org.br/noticias/licenca-paternidade-sera-ampliada-para-10-dias-a-partir-de-janeiro-de-2027/",
+   "resumo": "Lei nº 15.371/2026 estabelece aumento gradual do período de afastamento, cria o salário-paternidade e prevê novas garantias trabalhistas e previdenciárias para casos de nascimento, adoção ou guarda judicial de crianças e adolescentes Por Comunicação Fenacon A partir de 1º de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-23T03:53:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "empresas",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T10:05:24.299Z"
+  },
+  {
+   "id": "1p7kggf",
+   "titulo": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro",
+   "link": "https://fenacon.org.br/noticias/perdao-de-dividas-do-mei-sera-automatico-a-partir-de-1o-de-janeiro/",
+   "resumo": "Benefício vale para contribuições previdenciárias vencidas até 13 de outubro de 2026 A partir do dia 1º de janeiro de 2027, o cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma totalmente automática e gratuita nos…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-23T03:50:44.000Z",
+   "categorias": [
+    "simples",
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T10:05:24.299Z"
+  },
+  {
+   "id": "1r4pxlu",
+   "titulo": "Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
+   "link": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/",
+   "resumo": "Embora o regime continue existindo, negócios que atendem outras empresas enfrentam alta exposição a partir de 2027; especialista detalha cinco etapas para evitar perdas financeiras Por Silvia Pimentel Mais de 76% das empresas ativas no país – o equivalente a 20,9 milhões de…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-23T03:24:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-23T10:05:24.299Z"
+  },
+  {
+   "id": "15joieq",
+   "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+   "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros-e-servidores/",
+   "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética O Comitê Gestor do Imposto Sobre Bens e Serviços formalizou a instalação, durante reunião realizada por videoconferência nesta terça-feira (22/12), de sua Comissão de Ética,…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-23T03:21:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T10:05:24.299Z"
+  },
+  {
+   "id": "evio1t",
+   "titulo": "Arrecadação das receitas federais em novembro soma R$ 253,9 bilhões, mostra levantamento da RFB",
+   "link": "https://fenacon.org.br/noticias/arrecadacao-das-receitas-federais-em-novembro-soma-r-2539-bilhoes-mostra-levantamento-da-rfb/",
+   "resumo": "Resultado representa alta nominal de 11,98% e real de 6,84% na comparação com o mesmo mês de 2025 A arrecadação das receitas federais totalizou R$ 253,923 bilhões em novembro de 2026, o que representa alta nominal de 11,98% e real (descontado o IPCA) de 6,84% em relação ao…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-23T03:15:00.000Z",
+   "categorias": [],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T10:05:24.299Z"
+  },
+  {
+   "id": "f5x9a",
+   "titulo": "Teto do MEI sobe para R$ 110 mil em 2027, mas regras de 2026 exigem atenção",
+   "link": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/",
+   "resumo": "Reajuste não funciona como anistia para quem estourar o limite atual de R$ 81 mil neste ano; veja como funciona o retorno ao regime e o perdão parcial de dívidas Por Silvia Pimentel Ao menos 24,6 mil microempreendedores individuais (MEIs) foram desenquadrados do programa…",
+   "fonte": "fenacon",
+   "fonteNome": "Fenacon",
+   "sigla": "Fenacon",
+   "publicadoEm": "2026-12-23T03:10:02.000Z",
+   "categorias": [
+    "simples"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-23T10:05:24.299Z"
+  },
   {
    "id": "1pmkjub",
    "titulo": "Ao zerar fila, INSS economizou R$ 12,6 bilhões, diz ministro",
@@ -201,37 +297,21 @@
    "vistaEm": "2026-12-22T18:35:37.762Z"
   },
   {
-   "id": "1c79fk",
-   "titulo": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro. Saiba mais",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
-   "resumo": "Benefício vale para contribuições previdenciárias vencidas até 13 de outubro de 2026",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-22T16:12:00.000Z",
-   "categorias": [
-    "simples",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-22T17:05:27.222Z"
-  },
-  {
-   "id": "1tmagj7",
-   "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
-   "link": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
-   "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-22T16:11:16.000Z",
+   "id": "19v19v8",
+   "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
+   "link": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
+   "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma Tributária do Consumo. No voto de 21 de dezembro, o relator também registrou a…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-22T17:10:03.000Z",
    "categorias": [
     "reforma",
     "tributos",
     "contabil"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-22T16:35:26.324Z"
+   "vistaEm": "2026-12-23T10:05:24.299Z"
   },
   {
    "id": "1e3rmfo",
@@ -2930,85 +3010,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-11T19:35:19.313Z"
-  },
-  {
-   "id": "1biv95u",
-   "titulo": "INSS inaugura primeira espaço voltado ao atendimento de mulheres em situação de violência",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/inss-inaugura-primeira-sala-lilas-da-instituicao-no-brasil-no-rj",
-   "resumo": "Sala Lilás do Rio de Janeiro é a primeira do Brasil e garante acolhimento e cuidado",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-11T19:05:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-12T17:35:19.666Z"
-  },
-  {
-   "id": "1r9k5ft",
-   "titulo": "MP amplia repasses das loterias ao esporte e destina parte da arrecadação à Embratur",
-   "link": "https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur",
-   "resumo": "Parcela destinada a prêmios e ao Imposto de Renda sobre as premiações cai de 43,79% para 41,68%",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-11T18:49:00.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
-   ],
-   "relevancia": 0,
-   "vistaEm": "2026-12-11T19:05:18.538Z"
-  },
-  {
-   "id": "1k28bbn",
-   "titulo": "Receita Federal representada pela DRF/Maceió participa de iniciativa de inclusão digital e qualificação profissional em Arapiraca (AL)",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-representada-pela-drf-maceio-participa-de-iniciativa-de-inclusao-digital-e-qualificacao-profissional-em-arapiraca-al",
-   "resumo": "Evento marcou a entrega de certificados e de smartphones destinados pela Receita Federal a projetos voltados ao desenvolvimento social e digital das comunidades.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-11T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T17:35:18.976Z"
-  },
-  {
-   "id": "bzl0c6",
-   "titulo": "Nota de pesar pelo falecimento do Conselheiro do CGSN Bruno Quick Lourenço de Lima",
-   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c488fcd8-5921-449f-b96d-438001a32bfc",
-   "resumo": "Bruno foi representante do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae) no Comitê",
-   "fonte": "simples",
-   "fonteNome": "Simples Nacional",
-   "sigla": "SN",
-   "publicadoEm": "2026-12-11T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "simples"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T18:35:19.319Z"
-  },
-  {
-   "id": "bjz7ju",
-   "titulo": "Receita Federal participa da entrega do Selo Gertrudes Maria e reforça compromisso com a promoção da igualdade racial",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-da-entrega-do-selo-gertrudes-maria-e-reforca-compromisso-com-a-promocao-da-igualdade-racial",
-   "resumo": "Iniciativa é da Defensoria Pública do Estado da Paraíba (DPPB) que reconheceu 25 instituições de ensino por práticas voltadas ao combate ao racismo e à promoção da igualdade racial no ambiente escolar.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-11T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-11T18:35:19.319Z"
   }
  ]
 }
