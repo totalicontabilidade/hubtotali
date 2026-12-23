@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-23T20:35:23.262Z",
+ "atualizadoEm": "2026-12-23T21:05:24.251Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-23T20:35:23.262Z"
+   "ultimaVez": "2026-12-23T21:05:24.251Z"
   }
  ],
  "noticias": [
@@ -188,6 +188,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-23T17:05:24.936Z"
+  },
+  {
+   "id": "9ta4az",
+   "titulo": "Futuro ministro Luiz Carlos Trabuco anuncia nomes para a equipe do Ministério da Fazenda em 2027",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027",
+   "resumo": "Composição reúne novos secretários para áreas estratégicas e mantém nomes da atual estrutura, incluindo titulares da Receita Federal e da Procuradoria-Geral da Fazenda Nacional",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-23T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-23T21:05:24.251Z"
   },
   {
    "id": "11hktb0",
@@ -2993,22 +3009,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-14T17:05:19.464Z"
-  },
-  {
-   "id": "rwqqh8",
-   "titulo": "Joaquim Bezerra é reeleito por aclamação para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas",
-   "link": "https://cfc.org.br/noticias/joaquim-bezerra-e-reeleito-por-aclamacao-para-a-coordenacao-do-forum-dos-conselhos-federais-de-profissoes-regulamentadas/",
-   "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, foi reeleito, por aclamação, para a coordenação do Fórum dos Conselhos Federais de Profissões Regulamentadas, conhecido como Conselhão, durante a 132ª Reunião Ordinária do colegiado, realizada nesta…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-14T15:07:11.000Z",
-   "categorias": [
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T15:35:20.042Z"
   }
  ]
 }
