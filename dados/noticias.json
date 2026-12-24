@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T18:05:23.420Z",
+ "atualizadoEm": "2026-12-24T21:05:28.171Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-24T18:05:23.420Z"
+   "ultimaVez": "2026-12-24T21:05:28.171Z"
   }
  ],
  "noticias": [
+  {
+   "id": "14ohois",
+   "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+   "resumo": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial. Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-24T18:00:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "empresas",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T11:05:20.838Z"
+  },
   {
    "id": "1jsgddo",
    "titulo": "Fim da escala 6x1 pode ampliar atratividade do emprego formal, aponta estudo do Ipea",
@@ -247,23 +264,6 @@
     "tributos"
    ],
    "relevancia": 3,
-   "vistaEm": "2026-12-24T11:05:20.838Z"
-  },
-  {
-   "id": "14ohois",
-   "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
-   "resumo": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial. Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-24T01:00:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "empresas",
-    "legislacao"
-   ],
-   "relevancia": 2,
    "vistaEm": "2026-12-24T11:05:20.838Z"
   },
   {
