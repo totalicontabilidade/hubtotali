@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T10:05:24.861Z",
+ "atualizadoEm": "2026-12-24T11:05:20.838Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,45 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-24T10:05:24.861Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-24T11:05:20.838Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1ufbui6",
+   "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs",
+   "resumo": "",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-24T11:05:22.080Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-24T11:05:20.838Z"
+  },
+  {
+   "id": "14ohois",
+   "titulo": "Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+   "resumo": "Novo benefício garante renda aos segurados em casos de nascimento, adoção ou guarda judicial. Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-24T01:00:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "empresas",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T11:05:20.838Z"
+  },
   {
    "id": "13bdmii",
    "titulo": "Receita apreende produtos com indícios de irregularidades no Rio",
@@ -2978,37 +3012,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-14T20:35:19.437Z"
-  },
-  {
-   "id": "ud3420",
-   "titulo": "Incentivos fiscais do Governo de Sergipe impulsionam a renovação da frota de ônibus na Grande Aracaju",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2889",
-   "resumo": "Title: Incentivos fiscais do Governo de Sergipe impulsionam a renovação da frota de ônibus na Grande Aracaju Publicacao: 14/12/2026 16:00 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/14-12-2026/1.jpg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-12-14T19:10:13.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T19:35:19.655Z"
-  },
-  {
-   "id": "1bpdn7p",
-   "titulo": "Conselhão faz balanço de 2026 e debate prioridades para 2027",
-   "link": "https://cfc.org.br/noticias/conselhao-faz-balanco-de-2026-e-debate-prioridades-para-2027/",
-   "resumo": "A apresentação dos resultados de 2026, a definição de prioridades para 2027 e o debate sobre os desafios institucionais dos conselhos profissionais marcaram a 132ª Reunião Ordinária do Fórum dos Conselhos Federais de Profissões Regulamentadas, conhecido como Conselhão,…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-14T17:14:21.000Z",
-   "categorias": [
-    "contabil",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T17:35:20.008Z"
   }
  ]
 }
