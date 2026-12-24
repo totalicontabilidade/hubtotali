@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T17:05:25.065Z",
+ "atualizadoEm": "2026-12-24T17:09:53.929Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ok": true,
+   "quantas": 17,
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T17:05:25.065Z"
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T17:05:25.065Z"
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T17:05:25.065Z"
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ok": true,
+   "quantas": 4,
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ok": true,
+   "quantas": 4,
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-24T17:05:25.065Z"
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-24T17:05:25.065Z"
+   "ultimaVez": "2026-12-24T17:09:53.929Z"
   }
  ],
  "noticias": [
