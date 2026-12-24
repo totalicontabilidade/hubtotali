@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T16:05:24.854Z",
+ "atualizadoEm": "2026-12-24T17:05:25.065Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,8 +42,8 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-24T16:05:24.854Z"
   },
   {
@@ -51,8 +51,8 @@
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": true,
-   "quantas": 389,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-24T16:05:24.854Z"
   },
   {
@@ -60,8 +60,8 @@
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": true,
-   "quantas": 30,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-24T16:05:24.854Z"
   },
   {
@@ -69,8 +69,8 @@
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": true,
-   "quantas": 17,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-24T16:05:24.854Z"
   },
   {
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ultimaVez": "2026-12-24T17:05:25.065Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ultimaVez": "2026-12-24T17:05:25.065Z"
   },
   {
    "id": "sefaz-se",
@@ -99,15 +99,15 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ultimaVez": "2026-12-24T17:05:25.065Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": true,
-   "quantas": 4,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-24T16:05:24.854Z"
   },
   {
@@ -115,8 +115,8 @@
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": true,
-   "quantas": 4,
+   "ok": false,
+   "erro": "fetch failed",
    "ultimaVez": "2026-12-24T16:05:24.854Z"
   },
   {
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "ultimaVez": "2026-12-24T17:05:25.065Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-24T16:05:24.854Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-24T17:05:25.065Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1w0mbao",
+   "titulo": "INSS concede mais de 1 milhão de benefícios assistenciais em 2026",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/beneficio-de-prestacao-continuada",
+   "resumo": "Concessão aumentou 76% em relação a 2025 e tempo médio de espera caiu para 32 dias",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-24T16:50:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T17:05:25.065Z"
+  },
   {
    "id": "hav3ys",
    "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
@@ -2995,23 +3010,6 @@
     "reforma",
     "tributos",
     "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T07:31:53.160Z"
-  },
-  {
-   "id": "g7i7p2",
-   "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-orienta-sobre-cashback-para-contas-de-luz-agua-gas-canalizado-e-telefonia/",
-   "resumo": "Órgão divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor A Receita Federal divulgou nesta segunda-feira (14/12) um comunicado sobre Cashback…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T03:51:48.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "trabalhista"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T07:31:53.160Z"
