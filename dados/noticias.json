@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T14:05:24.596Z",
+ "atualizadoEm": "2026-12-24T14:35:28.947Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "sefaz-se",
@@ -99,16 +99,16 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-24T12:05:26.949Z"
+   "ok": true,
+   "quantas": 4,
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,42 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-24T14:05:24.596Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-24T14:35:28.947Z"
   }
  ],
  "noticias": [
+  {
+   "id": "hwlo26",
+   "titulo": "Prazo para o cumprimento do PEPC se encerra na próxima quinta-feira (31)",
+   "link": "https://cfc.org.br/noticias/prazo-para-o-cumprimento-do-pepc-se-encerra-na-proxima-quinta-feira-31/",
+   "resumo": "Termina na próxima quinta-feira (31) o prazo para o cumprimento dos 40 pontos anuais do Programa de Educação Profissional Continuada (PEPC). Os cursos concluídos após essa data não serão aceitos para o somatório de 2026. As orientações sobre o programa estão previstas na…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2026-12-24T14:10:22.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T14:35:28.947Z"
+  },
+  {
+   "id": "123s3s3",
+   "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-0",
+   "resumo": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122,…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-24T14:08:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T14:35:28.947Z"
+  },
   {
    "id": "1ufbui6",
    "titulo": "COMUNICADO Conjunto Receita Federal do Brasil – RFB e Comitê Gestor do IBS – CGIBS",
@@ -172,6 +203,21 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-24T11:05:20.838Z"
+  },
+  {
+   "id": "g7rui9",
+   "titulo": "Contrata+Brasil supera R$ 100 milhões em contratações e amplia mercado para pequenos negócios",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/contrata-brasil-supera-r-100-milhoes-em-contratacoes-e-amplia-mercado-para-pequenos-negocios",
+   "resumo": "Plataforma reúne mais de 50 mil MEIs cadastrados; em 2026, contratações de serviços e eventos realizadas por microempreendedores somaram R$ 57,9 milhões",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-23T23:19:00.000Z",
+   "categorias": [
+    "simples"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T14:35:28.947Z"
   },
   {
    "id": "13bdmii",
@@ -2969,49 +3015,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T07:31:53.160Z"
-  },
-  {
-   "id": "1e3btsm",
-   "titulo": "Caminhos do Brasil, com apoio da CNC, discute competitividade do mercado brasileiro",
-   "link": "https://fenacon.org.br/noticias/caminhos-do-brasil-com-apoio-da-cnc-discute-competitividade-do-mercado-brasileiro/",
-   "resumo": "Nesta terça-feira (15), os jornais O Globo, Valor Econômico e a Rádio CBN, com patrocínio do Sistema Comércio, promovem mais uma edição do Caminhos do Brasil, evento que promove debates e discussões sobre temas relevantes para o desenvolvimento do Brasil, com a participação…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T03:32:58.000Z",
-   "categorias": [],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T07:31:53.160Z"
-  },
-  {
-   "id": "1cos34b",
-   "titulo": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-   "link": "https://fenacon.org.br/noticias/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl/",
-   "resumo": "País tinha 73,8 mil empregos formais no setor e 56,9 mil empresas A segunda edição do estudo Relevância e Impacto do Setor do Livro no Brasil, divulgada pela Câmara Brasileira do Livro (CBL), mostrou que o setor editorial e livreiro gerava 73.818 empregos formais ativos com…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T03:00:31.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T07:31:53.160Z"
-  },
-  {
-   "id": "5k2ppc",
-   "titulo": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
-   "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta segunda-feira (14) uma atualização na previsão de receitas do Orçamento de 2027, com acréscimo de R$ 15,1 bilhões na arrecadação. O aumento considera os efeitos das mudanças tributárias incluídas no pacote de ajuste fiscal…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-14T20:18:00.000Z",
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-14T20:35:19.437Z"
   }
  ]
 }
