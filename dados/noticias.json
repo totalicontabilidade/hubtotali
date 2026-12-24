@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T14:35:28.947Z",
+ "atualizadoEm": "2026-12-24T15:05:26.585Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,27 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-24T14:35:28.947Z"
+   "ultimaVez": "2026-12-24T15:05:26.585Z"
   }
  ],
  "noticias": [
+  {
+   "id": "hav3ys",
+   "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+   "resumo": "Iniciativa busca ampliar diálogo e segurança jurídica na implementação da Reforma Tributária.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-24T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-24T15:05:26.585Z"
+  },
   {
    "id": "hwlo26",
    "titulo": "Prazo para o cumprimento do PEPC se encerra na próxima quinta-feira (31)",
@@ -2995,23 +3012,6 @@
     "reforma",
     "tributos",
     "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T07:31:53.160Z"
-  },
-  {
-   "id": "1hg6pqb",
-   "titulo": "Receita regulamenta uso de créditos de PIS e Cofins para compensar CBS",
-   "link": "https://fenacon.org.br/reforma-tributaria/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs/",
-   "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário A Receita Federal regulamentou a utilização de créditos remanescentes de PIS/Pasep e Cofins para compensação de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T03:43:15.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T07:31:53.160Z"
