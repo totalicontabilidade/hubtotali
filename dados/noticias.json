@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-24T17:35:26.367Z",
+ "atualizadoEm": "2026-12-24T18:05:23.420Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-24T17:35:26.367Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-24T18:05:23.420Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1jsgddo",
+   "titulo": "Fim da escala 6x1 pode ampliar atratividade do emprego formal, aponta estudo do Ipea",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/fim-escala-6x1-amplia-atratividade-emprego-formal",
+   "resumo": "Pesquisa mostra que trabalhadores sem carteira tendem a migrar para empregos formais quando as jornadas de trabalho são reduzidas",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-24T17:45:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-24T18:05:23.420Z"
+  },
   {
    "id": "1qlz4",
    "titulo": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026",
@@ -2992,22 +3007,6 @@
    "categorias": [
     "simples",
     "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T07:31:53.160Z"
-  },
-  {
-   "id": "6ok669",
-   "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
-   "link": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/",
-   "resumo": "Especialistas alertam para o aumento de multas, o fim da simplicidade nas exportações indiretas e a burocratização do drawback Por Silvia Pimentel A reforma tributária promete reestruturar as operações de comércio exterior no Brasil. Com a chegada do Imposto sobre Bens e…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T05:20:24.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T07:31:53.160Z"
