@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-25T20:05:20.510Z",
+ "atualizadoEm": "2026-12-25T20:35:23.148Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-25T16:35:24.311Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-25T16:35:24.311Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-25T16:35:24.311Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-25T16:35:24.311Z"
+   "ok": true,
+   "quantas": 17,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-25T20:05:20.510Z"
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-25T20:05:20.510Z"
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 6,
    "via": "ponte",
-   "ultimaVez": "2026-12-25T20:05:20.510Z"
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-25T16:35:24.311Z"
+   "ok": true,
+   "quantas": 4,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-25T16:35:24.311Z"
+   "ok": true,
+   "quantas": 4,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-25T20:05:20.510Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-25T20:05:20.510Z"
+   "ultimaVez": "2026-12-25T20:35:23.148Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1x892u1",
+   "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "resumo": "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) no ano que vem será automático e gratuito, sem a necessidade de solicitação. O cancelamento começará em 1º de janeiro de 2027 e beneficiará cerca de 4 milhões de contribuintes , segundo a…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-25T20:05:00.000Z",
+   "categorias": [
+    "simples",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-25T20:35:23.148Z"
+  },
   {
    "id": "rbwu6t",
    "titulo": "Lula defende Brasil democrático, soberano, desenvolvido e mais justo",
@@ -2994,22 +3010,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-14T19:05:20.573Z"
-  },
-  {
-   "id": "8u5let",
-   "titulo": "Alfândega da Receita Federal em Manaus apreende axolote vivo e amostras biológicas",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/alfandega-de-manaus-apreende-axolote-vivo-e-amostras-biologicas",
-   "resumo": "Ação realizada em parceria com os Correios reforça o combate à biopirataria e ao tráfico de fauna.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-15T10:35:19.292Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-15T10:35:17.744Z"
   }
  ]
 }
