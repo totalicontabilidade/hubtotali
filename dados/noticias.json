@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T17:05:26.080Z",
+ "atualizadoEm": "2026-12-28T18:05:25.591Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-28T17:05:26.080Z"
+   "ultimaVez": "2026-12-28T18:05:25.591Z"
   }
  ],
  "noticias": [
@@ -170,6 +170,24 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-28T15:35:33.365Z"
+  },
+  {
+   "id": "3hlnf6",
+   "titulo": "Relatório coordenado pela SPE subsidia processo de governança de gastos tributários",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/relatorio-coordenado-pela-spe-subsidia-processo-de-governanca-de-gastos-tributarios",
+   "resumo": "Governo deverá publicar decreto para regulamentar dispositivo da Lei Complementar nº 224/2025, que criou critérios para concessão, monitoramento e avaliação de benefícios tributários federais",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-28T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-28T18:05:25.591Z"
   },
   {
    "id": "ud342w",
@@ -2990,22 +3008,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-28T16:05:23.993Z"
-  },
-  {
-   "id": "198av29",
-   "titulo": "Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes",
-   "resumo": "Atuação integrada comprovou esvaziamento patrimonial durante recuperação judicial",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-12-15T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T18:05:25.711Z"
   }
  ]
 }
