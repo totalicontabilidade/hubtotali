@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T22:05:21.962Z",
+ "atualizadoEm": "2026-12-28T22:35:21.956Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-28T22:05:21.962Z"
+   "ultimaVez": "2026-12-28T22:35:21.956Z"
   }
  ],
  "noticias": [
@@ -218,6 +218,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-28T15:35:33.365Z"
+  },
+  {
+   "id": "1njdcnr",
+   "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+   "resumo": "Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-28T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-28T22:35:21.956Z"
   },
   {
    "id": "3hlnf6",
@@ -2989,23 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T16:05:23.908Z"
-  },
-  {
-   "id": "6o5bdb",
-   "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico",
-   "resumo": "Espaço oferece guia interativo para ajudar o cidadão a identificar se está sujeito à obrigatoriedade e uma seção de perguntas e respostas.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-15T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos",
-    "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T15:35:20.007Z"
   }
  ]
 }
