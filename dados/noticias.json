@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T19:35:24.680Z",
+ "atualizadoEm": "2026-12-28T21:35:31.009Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 5,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-28T19:35:24.680Z"
+   "ultimaVez": "2026-12-28T21:35:31.009Z"
   }
  ],
  "noticias": [
@@ -237,6 +237,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-28T19:35:24.680Z"
+  },
+  {
+   "id": "1uw4vli",
+   "titulo": "PGFN alerta para prazo de pagamento de boletos de arrecadação na última semana do ano",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-alerta-para-prazo-de-pagamento-de-boletos-de-arrecadacao-na-ultima-semana-do-ano",
+   "resumo": "Vencimento dos documentos de arrecadação será na quarta-feira (30/12), último dia de atendimento ao público nas agências e realização das operações bancárias",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-28T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-28T21:35:31.009Z"
   },
   {
    "id": "ud342w",
@@ -2992,22 +3008,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T15:35:20.007Z"
-  },
-  {
-   "id": "ucm5om",
-   "titulo": "Receita Federal conclui Operação Panaceia com mais de R$ 2,5 bilhões em créditos tributários lançados",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-conclui-operacao-panaceia-com-mais-de-r-2-5-bilhoes-em-creditos-tributarios-lancados",
-   "resumo": "A operação identificou um complexo esquema de desvio de recursos públicos, com indícios de lavagem de dinheiro e de crimes contra a Fazenda Pública, envolvendo Organizações Sociais e empresas de fachada.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-15T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T18:35:24.549Z"
   }
  ]
 }
