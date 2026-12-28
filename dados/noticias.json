@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T16:35:28.165Z",
+ "atualizadoEm": "2026-12-28T17:05:26.080Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-28T16:35:28.165Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-28T17:05:26.080Z"
   }
  ],
  "noticias": [
+  {
+   "id": "13kivrg",
+   "titulo": "Salário mínimo será de R$ 1.743 em 2027",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-28T16:52:31.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-28T17:05:26.080Z"
+  },
   {
    "id": "1k72afo",
    "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
@@ -2990,22 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T18:05:25.711Z"
-  },
-  {
-   "id": "1tiilbl",
-   "titulo": "Receita Federal e CNJ firmam parceria para ampliar o alcance social da destinação de mercadorias apreendidas",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cnj-firmam-parceria-para-ampliar-o-alcance-social-da-destinacao-de-mercadorias-apreendidas",
-   "resumo": "Iniciativa integra o Programa Receita Cidadã às políticas judiciárias de promoção da cidadania, inclusão e reintegração social de pessoas em situação de vulnerabilidade.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-15T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-15T20:05:26.224Z"
   }
  ]
 }
