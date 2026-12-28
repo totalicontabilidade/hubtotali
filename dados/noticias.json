@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T14:35:23.356Z",
+ "atualizadoEm": "2026-12-28T15:05:24.576Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T14:35:23.356Z"
+   "ultimaVez": "2026-12-28T15:05:24.576Z"
   }
  ],
  "noticias": [
@@ -2976,6 +2976,22 @@
    "vistaEm": "2026-12-15T20:05:26.224Z"
   },
   {
+   "id": "1ef5m7n",
+   "titulo": "Receita Federal retém 31 quilos de cocaína em Santa Catarina",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-31-quilos-de-cocaina-em-santa-catarina",
+   "resumo": "A droga estava oculta em contêiner que tinha como destino à África do Sul",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-28T15:05:24.576Z"
+  },
+  {
    "id": "1nog5o8",
    "titulo": "Receita Federal participa da 4ª reunião do Fórum de Gestores Federais de Alagoas",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-da-4a-reuniao-do-forum-de-gestores-federais-de-alagoas",
@@ -2990,23 +3006,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T14:35:20.290Z"
-  },
-  {
-   "id": "1ndskc1",
-   "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-afirma-ministra",
-   "resumo": "Titular do Desenvolvimento Agrário e Agricultura Familiar, Fernanda Machiaveli, fala dos benefícios das isenções previstas na reforma, como em produtos da cesta básica, a partir do ano que vem",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-15T13:55:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T14:05:25.682Z"
   }
  ]
 }
