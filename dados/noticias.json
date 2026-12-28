@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T21:35:31.009Z",
+ "atualizadoEm": "2026-12-28T22:05:21.962Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-28T21:35:31.009Z"
+   "ultimaVez": "2026-12-28T22:05:21.962Z"
   }
  ],
  "noticias": [
+  {
+   "id": "qhskqf",
+   "titulo": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
+   "link": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+   "resumo": "Norma também trata da tributação de projetos culturais, passagens aéreas, saúde e reciclagem",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-28T22:01:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-28T22:05:21.962Z"
+  },
   {
    "id": "1xtkle2",
    "titulo": "Governo do Brasil condena ataques dos Estados Unidos a Cuba e defende direito internacional",
@@ -2987,24 +3003,6 @@
    "categorias": [
     "tributos",
     "empresas"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T15:35:20.007Z"
-  },
-  {
-   "id": "1aqtf1m",
-   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D.",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
-   "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. inciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-15T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T15:35:20.007Z"
