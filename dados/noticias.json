@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T15:35:33.365Z",
+ "atualizadoEm": "2026-12-28T16:05:23.993Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2026-12-28T15:35:33.365Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-28T16:05:23.993Z"
   }
  ],
  "noticias": [
@@ -2960,6 +2960,22 @@
    "vistaEm": "2026-12-15T19:35:18.308Z"
   },
   {
+   "id": "1nog5o8",
+   "titulo": "Receita Federal participa da 4ª reunião do Fórum de Gestores Federais de Alagoas",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-participa-da-4a-reuniao-do-forum-de-gestores-federais-de-alagoas",
+   "resumo": "Encontro fortalece a articulação institucional, a cooperação e a integração entre os órgãos federais no estado.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-15T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-28T16:05:23.993Z"
+  },
+  {
    "id": "198av29",
    "titulo": "Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
    "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes",
@@ -2990,22 +3006,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-15T20:05:26.224Z"
-  },
-  {
-   "id": "1ef5m7n",
-   "titulo": "Receita Federal retém 31 quilos de cocaína em Santa Catarina",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-retem-31-quilos-de-cocaina-em-santa-catarina",
-   "resumo": "A droga estava oculta em contêiner que tinha como destino à África do Sul",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-15T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-28T15:05:24.576Z"
   }
  ]
 }
