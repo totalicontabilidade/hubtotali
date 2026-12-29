@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-29T17:51:40.427Z",
+ "atualizadoEm": "2026-12-29T18:05:22.913Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-29T17:51:40.427Z"
+   "ultimaVez": "2026-12-29T18:05:22.913Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1gjcfud",
+   "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-29T17:56:32.000Z",
+   "categorias": [
+    "legislacao",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-29T18:05:22.913Z"
+  },
   {
    "id": "1f7c7ps",
    "titulo": "Dia da Previdência Complementar será celebrado em 16 de abril",
@@ -2992,21 +3008,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T18:05:25.711Z"
-  },
-  {
-   "id": "ud342p",
-   "titulo": "Esquemas de sonegação no comércio de grãos movimentaram R$ 214,5 milhões em Sergipe",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2891",
-   "resumo": "Title: Esquemas de sonegação no comércio de grãos movimentaram R$ 214,5 milhões em Sergipe Publicacao: 15/12/2026 14:20 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/15-12-2026/2.jpeg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-12-15T17:21:05.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T17:35:18.784Z"
   }
  ]
 }
