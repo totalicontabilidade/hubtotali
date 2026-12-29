@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-29T19:05:25.970Z",
+ "atualizadoEm": "2026-12-29T19:35:21.834Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 18,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-29T19:05:25.970Z"
+   "ultimaVez": "2026-12-29T19:35:21.834Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1r9r6e1",
+   "titulo": "Déficit do Governo Central cai 55% em novembro",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/deficit-do-governo-central-cai-55-em-novembro",
+   "resumo": "O Governo Central, formado pelo Tesouro Nacional, Previdência Social e Banco Central, registrou déficit primário de R$ 9,1 bilhões em novembro de 2026. O resultado representa queda de 55% em relação ao mesmo mês de 2025, quando o déficit foi de R$ 20,1 bilhões. Os números…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-29T19:00:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-29T19:35:21.834Z"
+  },
   {
    "id": "b26abg",
    "titulo": "Fenacon e CFC solicitam ajustes em normas após adiamento da Reforma Tributária",
@@ -237,6 +252,22 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-29T18:35:37.296Z"
+  },
+  {
+   "id": "104resc",
+   "titulo": "Receita Federal atua de forma conjunta com Ibama em apreensão de troféus de caça",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-atua-de-forma-conjunta-com-ibama-em-apreensao-de-trofeus-de-caca",
+   "resumo": "Colaboração entre instituições são fundamentais para combater irregularidades e proteger o patrimônio ambiental brasileiro.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-29T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-29T19:35:21.834Z"
   },
   {
    "id": "12i8pww",
@@ -2981,38 +3012,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T22:05:20.336Z"
-  },
-  {
-   "id": "1i34fez",
-   "titulo": "Girão defende transparência na concessão de benefícios previdenciários",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/girao-defende-transparencia-na-concessao-de-beneficios-previdenciarios",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-15T21:47:59.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T22:05:20.336Z"
-  },
-  {
-   "id": "r1cxea",
-   "titulo": "Avança inclusão de microempreendedor individual no Desenrola Brasil 3.0",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-inclusao-de-microempreendedor-individual-no-desenrola-brasil-3.0",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-15T21:17:23.000Z",
-   "categorias": [
-    "legislacao",
-    "simples"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T21:35:20.721Z"
   }
  ]
 }
