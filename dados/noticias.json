@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-29T18:05:22.913Z",
+ "atualizadoEm": "2026-12-29T18:35:37.296Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 17,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "quantas": 18,
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-29T18:05:22.913Z"
+   "ultimaVez": "2026-12-29T18:35:37.296Z"
   }
  ],
  "noticias": [
@@ -187,6 +187,38 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-29T17:51:40.427Z"
+  },
+  {
+   "id": "1gdqklz",
+   "titulo": "Receita Federal em Foz do Iguaçu encontra 5,8 mil ampolas de medicamentos escondidas em ônibus de linha regular",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-em-foz-do-iguacu-encontra-5-8-mil-ampolas-de-medicamentos-escondidas-em-onibus-de-linha-regular",
+   "resumo": "Produtos, no total de mais de R$ 685 mil estavam ocultos em fundo falso e acima das poltronas de veículo que fazia o itinerário Foz do Iguaçu/PR–São Paulo/SP.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-29T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-29T18:35:37.296Z"
+  },
+  {
+   "id": "669oa1",
+   "titulo": "Receita Federal encontra 80 kg de cabelos humanos escondidos em pneus de táxi com placas paraguaias",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-encontra-80-kg-de-cabelos-humanos-escondidos-em-pneus-de-taxi-com-placas-paraguaias",
+   "resumo": "Mercadoria avaliada em aproximadamente R$ 200 mil foi localizada durante fiscalização em uma borracharia na Vila Portes, em Foz do Iguaçu.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-29T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-29T18:35:37.296Z"
   },
   {
    "id": "12i8pww",
@@ -2168,6 +2200,23 @@
    "vistaEm": "2026-12-17T22:05:19.340Z"
   },
   {
+   "id": "uysd7q",
+   "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D",
+   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=3e681201-a3be-4164-8089-d48e0bbf0644",
+   "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027",
+   "fonte": "simples",
+   "fonteNome": "Simples Nacional",
+   "sigla": "SN",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "simples",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-29T18:35:37.296Z"
+  },
+  {
    "id": "ys6pe8",
    "titulo": "Receita Federal recebe missão da OMA para fortalecimento do controle de bens sensíveis",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-recebe-missao-da-oma-para-fortalecimento-do-controle-de-bens-sensiveis",
@@ -2961,53 +3010,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-15T20:35:30.437Z"
-  },
-  {
-   "id": "uyhwgc",
-   "titulo": "Previdência reduz tempo de espera e concessão mensal de benefícios sobe 48%",
-   "link": "https://agenciagov.ebc.com.br/noticias/202612/previdencia-social-amplia-concessao-de-beneficios-em-48-e-reduz-tempo-medio-de-espera-para-21-dias",
-   "resumo": "Em balanço apresentado ao Conselho Nacional de Previdência Social, ministro Wolney Queiroz destaca atendimento sem fila no INSS, devolução de R$ 3,65 bilhões a aposentados e pensionistas e ampliação da proteção social",
-   "fonte": "govbr",
-   "fonteNome": "Agência Gov (governo federal)",
-   "sigla": "Gov",
-   "publicadoEm": "2026-12-15T20:03:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T21:35:20.721Z"
-  },
-  {
-   "id": "1ji2tx7",
-   "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
-   "link": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
-   "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os candidatos que desejarem contestar as respostas das provas…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-15T18:47:12.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T19:05:19.791Z"
-  },
-  {
-   "id": "1tjbz3j",
-   "titulo": "Presidente do CFC aborda qualidade do gasto público em artigo publicado no Congresso em Foco",
-   "link": "https://cfc.org.br/noticias/presidente-do-cfc-aborda-qualidade-do-gasto-publico-em-artigo-publicado-no-congresso-em-foco/",
-   "resumo": "A necessidade de conhecer os custos das políticas públicas brasileiras e a contribuição da contabilidade para o aprimoramento da gestão governamental são temas do artigo “O Brasil precisa saber quanto custam suas políticas públicas”, de autoria do presidente do Conselho…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-15T17:46:12.000Z",
-   "categorias": [
-    "tributos",
-    "contabil"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-15T18:05:25.711Z"
   }
  ]
 }
