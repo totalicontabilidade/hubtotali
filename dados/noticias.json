@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-29T17:05:21.463Z",
+ "atualizadoEm": "2026-12-29T17:51:40.427Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-29T17:05:21.463Z"
+   "ultimaVez": "2026-12-29T17:51:40.427Z"
   }
  ],
  "noticias": [
@@ -154,6 +154,23 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-29T16:05:24.261Z"
+  },
+  {
+   "id": "zdzcrc",
+   "titulo": "Receita Federal orienta empresas exportadoras sobre habilitação para suspensão do IBS e da CBS",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
+   "resumo": "Empresas certificadas no programa OEA, com patrimônio líquido igual ou superior a R$ 1 milhão, serão consideradas habilitadas automaticamente até 31 de março de 2027.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-29T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-29T17:51:40.427Z"
   },
   {
    "id": "12i8pww",
@@ -2989,22 +3006,6 @@
     "sergipe"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-12-15T17:35:18.784Z"
-  },
-  {
-   "id": "9vv79z",
-   "titulo": "Antes e depois do Simples Nacional: a atuação da Fenacon nos 20 anos da Lei Geral da Micro e Pequena Empresa",
-   "link": "https://fenacon.org.br/noticias/antes-e-depois-do-simples-nacional-a-atuacao-da-fenacon-nos-20-anos-da-lei-geral-da-micro-e-pequena-empresa/",
-   "resumo": "Da articulação no Congresso Nacional à capacitação de cerca de 37 mil multiplicadores, a Federação esteve à frente de mobilizações que contribuíram para a aprovação e o aprimoramento da legislação",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-15T17:19:04.000Z",
-   "categorias": [
-    "simples",
-    "legislacao"
-   ],
-   "relevancia": 3,
    "vistaEm": "2026-12-15T17:35:18.784Z"
   }
  ]
