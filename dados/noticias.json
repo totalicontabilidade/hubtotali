@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-28T22:35:21.956Z",
+ "atualizadoEm": "2026-12-29T03:35:29.196Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 17,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-28T22:35:21.956Z"
+   "ultimaVez": "2026-12-29T03:35:29.196Z"
   }
  ],
  "noticias": [
+  {
+   "id": "g033mu",
+   "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+   "resumo": "O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-28T22:58:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-29T03:35:29.196Z"
+  },
   {
    "id": "qhskqf",
    "titulo": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
@@ -2990,22 +3006,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T16:35:26.178Z"
-  },
-  {
-   "id": "o28lgl",
-   "titulo": "Motta diz que votação de projeto sobre supersalários deve ficar para 2027",
-   "link": "https://www.camara.leg.br/noticias/1329637-motta-diz-que-votacao-de-projeto-sobre-supersalarios-deve-ficar-para-2027",
-   "resumo": "Presidente da Câmara afirmou que a análise dependerá do espaço na pauta",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-15T15:50:00.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T16:05:23.908Z"
   }
  ]
 }
