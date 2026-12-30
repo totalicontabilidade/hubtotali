@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T16:05:30.363Z",
+ "atualizadoEm": "2026-12-30T17:05:23.913Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,44 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-30T16:05:30.363Z"
+   "ultimaVez": "2026-12-30T17:05:23.913Z"
   }
  ],
  "noticias": [
+  {
+   "id": "13kzfpr",
+   "titulo": "Lei que institui contrato de primeiro emprego já está em vigor",
+   "link": "https://www.camara.leg.br/noticias/1333211-lei-que-institui-contrato-de-primeiro-emprego-ja-esta-em-vigor",
+   "resumo": "Nessas contratações, a alíquota do FGTS paga pelo empregador será reduzida e a contribuição à Seguridade Social passará de 20% para 10% do salário",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-30T16:54:00.000Z",
+   "categorias": [
+    "tributos",
+    "trabalhista",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T17:05:23.913Z"
+  },
+  {
+   "id": "5krmla",
+   "titulo": "Ajuste fiscal deve dominar o debate econômico em 2027",
+   "link": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+   "resumo": "Outro desafio do ano será a entrada em vigor da reforma tributária com a nova Contribuição sobre Bens e Serviços federal, que vai substituir PIS, Cofins e parte do IPI",
+   "fonte": "camara",
+   "fonteNome": "Agência Câmara",
+   "sigla": "Câmara",
+   "publicadoEm": "2026-12-30T16:52:00.000Z",
+   "categorias": [
+    "legislacao",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T17:05:23.913Z"
+  },
   {
    "id": "7dt8pj",
    "titulo": "Sistema Receitanet terá parada programada para manutenção",
@@ -2977,37 +3011,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T10:05:23.240Z"
-  },
-  {
-   "id": "1jxn856",
-   "titulo": "Maioria do STF mantém para hoje início da escala 5×2",
-   "link": "https://fenacon.org.br/noticias/maioria-do-stf-mantem-para-hoje-inicio-da-escala-5x2/",
-   "resumo": "Em julgamento virtual, ministros acompanharam voto de Dino A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5×2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T04:30:46.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "1ap2l7o",
-   "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-   "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
-   "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo, até 15/12/2026 O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, desde esta…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T03:36:00.000Z",
-   "categorias": [
-    "reforma",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
   }
  ]
 }
