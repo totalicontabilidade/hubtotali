@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T11:35:23.716Z",
+ "atualizadoEm": "2026-12-30T12:05:23.336Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-30T11:35:23.716Z"
+   "ultimaVez": "2026-12-30T12:05:23.336Z"
   }
  ],
  "noticias": [
+  {
+   "id": "qz1427",
+   "titulo": "Novo valor do salário mínimo influenciará benefícios sociais",
+   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/novo-valor-do-salario-minimo-influenciara-beneficios-sociais",
+   "resumo": "",
+   "fonte": "senado",
+   "fonteNome": "Agência Senado",
+   "sigla": "Senado",
+   "publicadoEm": "2026-12-30T11:38:15.000Z",
+   "categorias": [
+    "legislacao",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T12:05:23.336Z"
+  },
   {
    "id": "wa7ixo",
    "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
@@ -2994,21 +3010,6 @@
     "legislacao"
    ],
    "relevancia": 2,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "esuw33",
-   "titulo": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-   "resumo": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou portaria, nesta terça-feira (15), estabelecendo os procedimentos internos para garantir o fim da escala 6x1 desde o primeiro dia de validade da Emenda Constitucional nº 141. Promulgada pelo Congresso…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-16T00:55:00.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 1,
    "vistaEm": "2026-12-16T04:43:05.025Z"
   }
  ]
