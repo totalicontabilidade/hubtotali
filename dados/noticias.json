@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T18:35:24.002Z",
+ "atualizadoEm": "2026-12-30T19:05:24.783Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "senado",
@@ -116,8 +116,8 @@
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-30T18:35:24.002Z"
+   "ultimaVez": "2026-12-30T19:05:24.783Z"
   }
  ],
  "noticias": [
@@ -188,6 +188,23 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-30T15:05:24.262Z"
+  },
+  {
+   "id": "5he7au",
+   "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+   "resumo": "Programa Nacional de Conformidade Tributária segue até 28 de fevereiro de 2027, assegurando oportunidades de correção de inconsistências, preservação de garantias legais e acompanhamento dos contribuintes durante a transição para o novo sistema tributário.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-30T19:05:24.783Z"
   },
   {
    "id": "9juhnq",
@@ -2995,22 +3012,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-15T20:05:26.224Z"
-  },
-  {
-   "id": "vzhzr4",
-   "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em renegociação de dívidas",
-   "link": "https://fenacon.org.br/noticias/camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas/",
-   "resumo": "A MP seguirá para análise no Senado A Câmara dos Deputados aprovou a Medida Provisória 1393/26, que cria o programa Desenrola 3.0 para permitir à União comprar diretamente de bancos as dívidas de pessoas físicas e de microempreendedores individuais (MEIs) com deságio e depois…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T05:13:21.000Z",
-   "categorias": [
-    "simples",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T10:05:23.240Z"
   }
  ]
 }
