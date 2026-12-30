@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T14:05:26.674Z",
+ "atualizadoEm": "2026-12-30T14:35:35.957Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,26 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 0,
-   "ultimaVez": "2026-12-30T14:05:26.674Z"
+   "quantas": 1,
+   "ultimaVez": "2026-12-30T14:35:35.957Z"
   }
  ],
  "noticias": [
+  {
+   "id": "k6bgzl",
+   "titulo": "Brasil registra saldo positivo de 1,2 milhão de empregos formais de janeiro a novembro",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-registra-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro-de-2026",
+   "resumo": "País acumula crescimento de 2,65% no emprego formal nos primeiros 11 meses do ano, com saldo positivo nos cinco grandes setores da economia. Dados do Caged foram divulgados hoje (30) pelo Ministério do Trabalho e Emprego",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-30T13:47:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T14:35:35.957Z"
+  },
   {
    "id": "ud34op",
    "titulo": "Governo de Sergipe publica decreto que prorroga benefícios fiscais de ICMS previstos em convênios do Confaz",
@@ -2995,23 +3010,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "fl1gh6",
-   "titulo": "Senado torna permanente incentivo fiscal à indústria da reciclagem",
-   "link": "https://fenacon.org.br/noticias/senado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem/",
-   "resumo": "Pessoas e empresas que financiam projetos de reciclagem poderão continuar a deduzir parte do Imposto de Renda mesmo depois de 2026, quando o benefício terminaria. O Plenário do Senado aprovou nesta terça-feira (15) o projeto de lei que torna permanente o incentivo fiscal…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T03:01:00.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T10:05:23.240Z"
   }
  ]
 }
