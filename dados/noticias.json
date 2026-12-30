@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T20:35:26.491Z",
+ "atualizadoEm": "2026-12-30T21:05:23.382Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T20:35:26.491Z"
+   "ultimaVez": "2026-12-30T21:05:23.382Z"
   }
  ],
  "noticias": [
@@ -273,6 +273,24 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-30T19:35:31.000Z"
+  },
+  {
+   "id": "e26lgh",
+   "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+   "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-30T21:05:23.382Z"
   },
   {
    "id": "9juhnq",
@@ -3002,22 +3020,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T14:05:24.073Z"
-  },
-  {
-   "id": "1xne99r",
-   "titulo": "Alckmin sanciona lei que institui imposto para big techs",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
-   "resumo": "O governo federal sancionou, sem vetos, a Lei nº 15.588 , que institui a Cide-Digital – tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a contribuição do setor financeiro e estabelece novas regras para a tributação de…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-16T13:09:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T13:35:22.711Z"
   }
  ]
 }
