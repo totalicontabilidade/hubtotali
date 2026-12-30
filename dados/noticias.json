@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T10:05:23.543Z",
+ "atualizadoEm": "2026-12-30T10:35:23.743Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-30T10:05:23.543Z"
+   "ultimaVez": "2026-12-30T10:35:23.743Z"
   }
  ],
  "noticias": [
+  {
+   "id": "127oape",
+   "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+   "resumo": "Cerca de 141 mil contribuintes que caíram na malha fina e regularizaram as pendências com o Fisco acertarão as contas com o Leão. A Receita Federal paga nesta quarta-feira (30) o lote da malha fina de dezembro. O lote também contempla restituições residuais de anos…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-30T10:14:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T10:35:23.743Z"
+  },
   {
    "id": "1r9r6e1",
    "titulo": "Déficit do Governo Central cai 55% em novembro",
@@ -2996,22 +3011,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-15T22:35:18.380Z"
-  },
-  {
-   "id": "tm0qkz",
-   "titulo": "Tempo médio de espera do INSS cai para 21 dias em dezembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tempo-medio-de-espera-do-inss-cai-para-21-dias-em-dezembro",
-   "resumo": "O tempo médio de espera por uma decisão do Instituto Nacional do Seguro Social (INSS) caiu para 21 dias em dezembro, segundo balanço apresentado nesta terça-feira (15) pelo Conselho Nacional da Previdência Social (CNPS). Em fevereiro, o prazo era de 59 dias e, em agosto, de…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-15T21:50:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T22:05:20.336Z"
   }
  ]
 }
