@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T13:35:22.725Z",
+ "atualizadoEm": "2026-12-30T14:05:26.674Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "sefaz-se",
@@ -97,9 +97,9 @@
    "nome": "Secretaria da Fazenda de Sergipe",
    "site": "https://www.sefaz.se.gov.br/",
    "ok": true,
-   "quantas": 5,
+   "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "camara",
@@ -107,8 +107,8 @@
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
-   "quantas": 1,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "quantas": 2,
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,43 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-30T13:35:22.725Z"
+   "ultimaVez": "2026-12-30T14:05:26.674Z"
   }
  ],
  "noticias": [
+  {
+   "id": "ud34op",
+   "titulo": "Governo de Sergipe publica decreto que prorroga benefícios fiscais de ICMS previstos em convênios do Confaz",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2901",
+   "resumo": "Title: Governo de Sergipe publica decreto que prorroga benefícios fiscais de ICMS previstos em convênios do Confaz Publicacao: 30/12/2026 10:35 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/30-12-2026/3.jpg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-30T13:37:42.000Z",
+   "categorias": [
+    "trabalhista",
+    "legislacao",
+    "sergipe"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-30T14:05:26.674Z"
+  },
+  {
+   "id": "ud34oo",
+   "titulo": "Governo sanciona lei que institui garantias para a parceria público-privada do Hospital do Câncer de Sergipe",
+   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2900",
+   "resumo": "Title: Governo sanciona lei que institui garantias para a parceria público-privada do Hospital do Câncer de Sergipe Publicacao: 30/12/2026 10:35 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/30-12-2026/2.jpg Visibilidade: Intranet, Internet",
+   "fonte": "sefaz-se",
+   "fonteNome": "Secretaria da Fazenda de Sergipe",
+   "sigla": "SEFAZ/SE",
+   "publicadoEm": "2026-12-30T13:36:16.000Z",
+   "categorias": [
+    "legislacao",
+    "sergipe"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T14:05:26.674Z"
+  },
   {
    "id": "ud342x",
    "titulo": "Lei que adequa regras do Fundo Estadual de Combate e Erradicação da Pobreza é sancionada em Sergipe",
@@ -2979,38 +3012,6 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T10:05:23.240Z"
-  },
-  {
-   "id": "12e6ts5",
-   "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
-   "link": "https://fenacon.org.br/noticias/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/",
-   "resumo": "CNI prevê cortes após aumento da retenção de recursos do Sistema S Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a partir de…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T03:00:00.000Z",
-   "categorias": [
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "4ytrw5",
-   "titulo": "Aprovados benefícios tributários para Copa Feminina de Futebol",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-16T02:35:25.000Z",
-   "categorias": [
-    "tributos",
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
   }
  ]
 }
