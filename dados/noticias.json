@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T11:05:31.370Z",
+ "atualizadoEm": "2026-12-30T11:35:23.716Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,36 +42,36 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-30T10:35:23.743Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "simples",
    "sigla": "SN",
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-30T10:35:23.743Z"
+   "ok": true,
+   "quantas": 389,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-30T10:35:23.743Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-30T10:35:23.743Z"
+   "ok": true,
+   "quantas": 19,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T11:05:31.370Z"
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T11:05:31.370Z"
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "sefaz-se",
@@ -99,25 +99,25 @@
    "ok": true,
    "quantas": 5,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T11:05:31.370Z"
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "camara",
    "sigla": "Câmara",
    "nome": "Agência Câmara",
    "site": "https://www.camara.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-30T10:35:23.743Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "senado",
    "sigla": "Senado",
    "nome": "Agência Senado",
    "site": "https://www12.senado.leg.br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-30T10:35:23.743Z"
+   "ok": true,
+   "quantas": 1,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2026-12-30T11:05:31.370Z"
+   "quantas": 4,
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 0,
-   "ultimaVez": "2026-12-30T11:05:31.370Z"
+   "ultimaVez": "2026-12-30T11:35:23.716Z"
   }
  ],
  "noticias": [
+  {
+   "id": "wa7ixo",
+   "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
+   "resumo": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-30T11:06:00.000Z",
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T11:35:23.716Z"
+  },
   {
    "id": "127oape",
    "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
@@ -2995,22 +3010,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "1p6p771",
-   "titulo": "Deputada defende proposta que ajusta salário de auxiliar que atua como técnico de enfermagem",
-   "link": "https://www.camara.leg.br/noticias/1329884-deputada-defende-proposta-que-ajusta-salario-de-auxiliar-que-atua-como-tecnico-de-enfermagem",
-   "resumo": "PEC 21/24 já foi aprovada pela CCJ da Câmara e deve ser analisada por uma comissão especial",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-15T22:09:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-15T22:35:18.380Z"
   }
  ]
 }
