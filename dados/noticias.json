@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T21:05:23.382Z",
+ "atualizadoEm": "2026-12-30T21:35:27.493Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "fazenda",
@@ -70,8 +70,8 @@
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
-   "quantas": 19,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "quantas": 20,
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T21:05:23.382Z"
+   "ultimaVez": "2026-12-30T21:35:27.493Z"
   }
  ],
  "noticias": [
@@ -291,6 +291,23 @@
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-30T21:05:23.382Z"
+  },
+  {
+   "id": "1kzi0j4",
+   "titulo": "Receita Federal e Comitê Gestor do IBS anunciam implementação gradual do split payment a partir de 2027",
+   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-anunciam-implementacao-gradual-do-split-payment-a-partir-de-2027",
+   "resumo": "Cronograma garante uma transição segura, sem alterar os prazos de cobrança dos novos tributos ou o direito ao aproveitamento de créditos",
+   "fonte": "fazenda",
+   "fonteNome": "Ministério da Fazenda",
+   "sigla": "MF",
+   "publicadoEm": "2026-12-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-30T21:35:27.493Z"
   },
   {
    "id": "9juhnq",
@@ -3004,22 +3021,6 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-16T19:05:19.241Z"
-  },
-  {
-   "id": "178qi0e",
-   "titulo": "MP do Desenrola 3.0 prevê R$ 750 milhões para fundo garantidor da habitação popular",
-   "link": "https://www.camara.leg.br/noticias/1330163-mp-do-desenrola-3-0-preve-r-750-milhoes-para-fundo-garantidor-da-habitacao-popular",
-   "resumo": "Texto aprovado pela Câmara altera regras de acesso ao Minha Casa, Minha Vida, de renegociação de dívidas habitacionais e de pagamento dos benefícios do INSS",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-16T13:58:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T14:05:24.073Z"
   }
  ]
 }
