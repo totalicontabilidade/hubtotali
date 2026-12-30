@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-30T14:35:35.957Z",
+ "atualizadoEm": "2026-12-30T15:05:24.262Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   },
   {
    "id": "govbr",
@@ -135,13 +135,45 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-30T14:35:35.957Z"
+   "ultimaVez": "2026-12-30T15:05:24.262Z"
   }
  ],
  "noticias": [
   {
+   "id": "7dt8pj",
+   "titulo": "Sistema Receitanet terá parada programada para manutenção",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/sistema-receitanet-tera-parada-programada-para-manutencao",
+   "resumo": "",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-30T15:05:24.262Z"
+  },
+  {
+   "id": "9juhnq",
+   "titulo": "Receita Federal e forças de segurança apreendem 63 kg de drogas em fundo falso de caminhão",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-forcas-de-seguranca-apreendem-63-kg-de-drogas-em-fundo-falso-de-caminhao",
+   "resumo": "Ação em Petrolina com a Polícia Civil e a Polícia Militar de Pernambuco resultou na prisão em flagrante do motorista.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-30T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-30T15:05:24.262Z"
+  },
+  {
    "id": "k6bgzl",
-   "titulo": "Brasil registra saldo positivo de 1,2 milhão de empregos formais de janeiro a novembro",
+   "titulo": "Brasil registra saldo positivo de 1,2 milhão de empregos formais até novembro",
    "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-registra-saldo-positivo-de-1-2-milhao-de-empregos-formais-de-janeiro-a-novembro-de-2026",
    "resumo": "País acumula crescimento de 2,65% no emprego formal nos primeiros 11 meses do ano, com saldo positivo nos cinco grandes setores da economia. Dados do Caged foram divulgados hoje (30) pelo Ministério do Trabalho e Emprego",
    "fonte": "govbr",
@@ -2973,40 +3005,6 @@
    "categorias": [
     "reforma",
     "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "1uxpam",
-   "titulo": "MEIs devem ficar atentos às mudanças no acesso aos serviços da Receita Federal",
-   "link": "https://fenacon.org.br/noticias/meis-devem-ficar-atentos-as-mudancas-no-acesso-aos-servicos-da-receita-federal/",
-   "resumo": "Funcionalidades do aplicativo MEI serão migradas para o app oficial da Receita Federal Os Microempreendedores Individuais (MEIs) devem ficar atentos às mudanças no acesso aos serviços digitais disponibilizados pela Receita Federal. As funcionalidades que atualmente estão…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T03:05:00.000Z",
-   "categorias": [
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T04:43:05.025Z"
-  },
-  {
-   "id": "1fi7cwl",
-   "titulo": "Reforma tributária e o futuro do Simples Nacional para assessores de investimentos",
-   "link": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-e-o-futuro-do-simples-nacional-para-assessores-de-investimentos/",
-   "resumo": "A classificação da assessoria de investimentos como serviço financeiro pela LC 214/25 amplia as discussões sobre o enquadramento tributário do setor e exige atenção aos aspectos societários, regulatórios e empresariais. Por Ricardo Pontes Vivacqua A regulamentação da reforma…",
-   "fonte": "fenacon",
-   "fonteNome": "Fenacon",
-   "sigla": "Fenacon",
-   "publicadoEm": "2026-12-16T03:02:10.000Z",
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 3,
    "vistaEm": "2026-12-16T04:43:05.025Z"
