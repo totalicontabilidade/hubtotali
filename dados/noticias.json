@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T17:35:24.310Z",
+ "atualizadoEm": "2026-12-31T19:05:24.319Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T17:35:24.310Z"
+   "ultimaVez": "2026-12-31T19:05:24.319Z"
   }
  ],
  "noticias": [
+  {
+   "id": "150jkxc",
+   "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "resumo": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) informou que a…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-31T18:47:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "empresas"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-31T19:05:24.319Z"
+  },
   {
    "id": "1pdr6dl",
    "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
@@ -3012,21 +3028,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T21:35:31.385Z"
-  },
-  {
-   "id": "1rjv114",
-   "titulo": "RBC n.º 282 apresenta os desafios da transformação digital na Contabilidade",
-   "link": "https://cfc.org.br/noticias/rbc-n-o-282-apresenta-os-desafios-da-transformacao-digital-na-contabilidade/",
-   "resumo": "Automação, análise instantânea de dados e execução de multitarefas passaram a integrar, cada vez mais, os processos contábeis por meio da inteligência artificial (IA), já presente no cotidiano de empresas e profissionais. A edição n.° 282 da Revista Brasileira de…",
-   "fonte": "cfc",
-   "fonteNome": "Conselho Federal de Contabilidade",
-   "sigla": "CFC",
-   "publicadoEm": "2026-12-16T20:51:12.000Z",
-   "categorias": [
-    "contabil"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T21:05:19.855Z"
   }
  ]
 }
