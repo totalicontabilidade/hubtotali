@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T19:05:24.319Z",
+ "atualizadoEm": "2026-12-31T23:24:35.175Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "govbr",
@@ -135,7 +135,7 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T19:05:24.319Z"
+   "ultimaVez": "2026-12-31T23:24:35.175Z"
   }
  ],
  "noticias": [
@@ -171,6 +171,22 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-31T17:35:24.310Z"
+  },
+  {
+   "id": "1tl44fz",
+   "titulo": "Nota de apoio e agradecimento às equipes da fronteira",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-de-apoio-e-agradecimento-as-equipes-da-fronteira",
+   "resumo": "Instituição presta apoio às equipes após o temporal que atingiu a região de Foz do Iguaçu, Ciudad del Este, Ponta Porã e redondezas.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-31T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-31T23:24:35.175Z"
   },
   {
    "id": "8lgabt",
@@ -3012,22 +3028,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-17T01:22:45.543Z"
-  },
-  {
-   "id": "jadjeq",
-   "titulo": "Avança projeto que facilita aposentadoria de trabalhadora rural",
-   "link": "https://www12.senado.leg.br/noticias/audios/2026/12/avanca-projeto-que-facilita-aposentadoria-de-trabalhadora-rural",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-16T21:05:14.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T21:35:31.385Z"
   }
  ]
 }
