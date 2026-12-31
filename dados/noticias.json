@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T12:35:27.057Z",
+ "atualizadoEm": "2026-12-31T14:05:24.604Z",
  "categorias": [
   {
    "id": "reforma",
@@ -42,9 +42,9 @@
    "sigla": "RFB",
    "nome": "Receita Federal",
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-31T11:35:19.323Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "simples",
@@ -52,26 +52,26 @@
    "nome": "Simples Nacional",
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
-   "quantas": 389,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "quantas": 390,
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "esocial",
    "sigla": "eSocial",
    "nome": "Portal eSocial",
    "site": "https://www.gov.br/esocial/pt-br/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-31T11:35:19.323Z"
+   "ok": true,
+   "quantas": 30,
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "fazenda",
    "sigla": "MF",
    "nome": "Ministério da Fazenda",
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
-   "ok": false,
-   "erro": "fetch failed",
-   "ultimaVez": "2026-12-31T11:35:19.323Z"
+   "ok": true,
+   "quantas": 19,
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,79 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T12:35:27.057Z"
+   "ultimaVez": "2026-12-31T14:05:24.604Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1gpxngh",
+   "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-extingue-fator-de-ajuste-para-regularizacao-de-obras-de-construcao-civil",
+   "resumo": "Benefício criado para estimular a formalização de trabalhadores na construção civil vinha sendo utilizado em desacordo com sua finalidade original; medida busca reforçar a conformidade tributária e trabalhista.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-31T14:05:27.273Z",
+   "semHora": true,
+   "categorias": [
+    "tributos",
+    "trabalhista"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-31T14:05:24.604Z"
+  },
+  {
+   "id": "ijp1g3",
+   "titulo": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais",
+   "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos Estados e dos Municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-31T14:05:27.273Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-31T14:05:24.604Z"
+  },
+  {
+   "id": "1aoicfi",
+   "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a transição da Reforma Tributária",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+   "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-31T14:05:27.273Z",
+   "semHora": true,
+   "categorias": [
+    "reforma",
+    "simples",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-31T14:05:24.604Z"
+  },
+  {
+   "id": "1beoq8r",
+   "titulo": "Receita Federal e Polícia Federal apreendem mais de 10 kg de cocaína no Aeroporto do Galeão",
+   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-federal-apreendem-mais-de-10-kg-de-cocaina-no-aeroporto-do-galeao",
+   "resumo": "Ação conjunta, realizada no Aeroporto Internacional do Galeão, identificou a droga em bagagem de passageiro com destino ao Vietnã, após conexão em Dubai.",
+   "fonte": "receita",
+   "fonteNome": "Receita Federal",
+   "sigla": "RFB",
+   "publicadoEm": "2026-12-31T14:05:27.273Z",
+   "semHora": true,
+   "categorias": [
+    "tributos"
+   ],
+   "relevancia": 1,
+   "vistaEm": "2026-12-31T14:05:24.604Z"
+  },
   {
    "id": "15rjnmw",
    "titulo": "Com ajuda de IA, Receita e Conselho de Contabilidade tiram dúvidas sobre Reforma Tributária",
@@ -2955,73 +3024,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T18:05:27.928Z"
-  },
-  {
-   "id": "ud342q",
-   "titulo": "Governo de Sergipe repassa mais de R$ 1,7 bilhão aos municípios no acumulado até novembro",
-   "link": "https://www.sefaz.se.gov.br/Lists/Noticias/DispForm.aspx?ID=2892",
-   "resumo": "Title: Governo de Sergipe repassa mais de R$ 1,7 bilhão aos municípios no acumulado até novembro Publicacao: 16/12/2026 12:50 Foto: https://www.sefaz.se.gov.br/Imagens/noticias/16-12-2026/1.jpg Visibilidade: Intranet, Internet",
-   "fonte": "sefaz-se",
-   "fonteNome": "Secretaria da Fazenda de Sergipe",
-   "sigla": "SEFAZ/SE",
-   "publicadoEm": "2026-12-16T15:52:17.000Z",
-   "categorias": [
-    "sergipe"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T16:05:23.446Z"
-  },
-  {
-   "id": "1mg4p5t",
-   "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
-   "resumo": "Contribuintes poderão continuar acessando o sistema de Opção pelo Regime Regular do IBS e da CBS por meio do Portal do Simples Nacional e do Portal de Serviços da Receita Federal.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-16T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "reforma",
-    "simples",
-    "tributos"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T18:05:27.928Z"
-  },
-  {
-   "id": "v267po",
-   "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
-   "resumo": "Empresas que ingressarão no Simples Nacional em janeiro de 2027 devem verificar os dados de receita bruta e folha de salários para assegurar o cálculo correto dos tributos.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-16T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "simples",
-    "tributos",
-    "trabalhista"
-   ],
-   "relevancia": 3,
-   "vistaEm": "2026-12-16T19:51:56.459Z"
-  },
-  {
-   "id": "ejobvt",
-   "titulo": "PGFN atualiza identidade visual do Regularize",
-   "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-atualiza-identidade-visual-do-regularize",
-   "resumo": "Atualização visual dos logotipos faz parte da iniciativa da procuradoria para maior identificação; Comprei e Dívida Aberta já passaram pela atualização; Inscreve Fácil será a o próximo portal a passar pela adoção da nova logotipo",
-   "fonte": "fazenda",
-   "fonteNome": "Ministério da Fazenda",
-   "sigla": "MF",
-   "publicadoEm": "2026-12-16T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T21:35:31.385Z"
   }
  ]
 }
