@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T14:35:25.279Z",
+ "atualizadoEm": "2026-12-31T15:05:18.856Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-31T14:35:25.279Z"
+   "ultimaVez": "2026-12-31T15:05:18.856Z"
   }
  ],
  "noticias": [
+  {
+   "id": "8lgabt",
+   "titulo": "Desoneração da gasolina é prorrogada até 31 de janeiro, com novo valor",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor",
+   "resumo": "O governo prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina. De acordo com decreto publicado no Diário Oficial da União , o desconto teve redução de R$ 0,10 por litro. O abatimento, que antes era de R$ 0,89 por litro de gasolina A (combustível…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2026-12-31T14:52:00.000Z",
+   "categorias": [
+    "tributos",
+    "legislacao"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-31T15:05:18.856Z"
+  },
   {
    "id": "1gpxngh",
    "titulo": "Receita Federal extingue fator de ajuste para regularização de obras de construção civil",
@@ -3010,23 +3026,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T20:35:18.426Z"
-  },
-  {
-   "id": "6eujmi",
-   "titulo": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
-   "link": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico",
-   "resumo": "Texto garante representação sindical e prevê licença remunerada para mandato em entidades sindicais",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-16T19:15:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "empresas",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T19:51:56.459Z"
   }
  ]
 }
