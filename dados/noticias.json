@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T10:05:27.814Z",
+ "atualizadoEm": "2026-12-31T11:35:19.323Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 389,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,28 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-31T10:05:27.814Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-31T11:35:19.323Z"
   }
  ],
  "noticias": [
+  {
+   "id": "15rjnmw",
+   "titulo": "Com ajuda de IA, Receita e Conselho de Contabilidade tiram dúvidas sobre Reforma Tributária",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+   "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias.",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-31T11:10:00.000Z",
+   "categorias": [
+    "reforma",
+    "tributos",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-31T11:35:19.323Z"
+  },
   {
    "id": "1jbwtyi",
    "titulo": "Copa Feminina de 2027 terá isenções de tributos federais",
@@ -3005,22 +3022,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T21:35:31.385Z"
-  },
-  {
-   "id": "10ad8o2",
-   "titulo": "Programa Conheça Nossa Aduana recebe estudantes da Faculdade Asces de Caruaru no Porto de Suape",
-   "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-conheca-nossa-aduana-recebe-estudantes-da-faculdade-asces-de-caruaru-no-porto-de-suape",
-   "resumo": "Visita do Programa Conheça Nossa Aduana proporcionou os estudantes uma experiência prática sobre as atividades de fiscalização e controle aduaneiro.",
-   "fonte": "receita",
-   "fonteNome": "Receita Federal",
-   "sigla": "RFB",
-   "publicadoEm": "2026-12-16T15:00:00.000Z",
-   "semHora": true,
-   "categorias": [
-    "tributos"
-   ],
-   "relevancia": 1,
-   "vistaEm": "2026-12-16T19:05:19.241Z"
   }
  ]
 }
