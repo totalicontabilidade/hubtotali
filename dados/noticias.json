@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T14:05:24.604Z",
+ "atualizadoEm": "2026-12-31T14:35:25.279Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 19,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 1,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "govbr",
@@ -134,8 +134,8 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 2,
-   "ultimaVez": "2026-12-31T14:05:24.604Z"
+   "quantas": 3,
+   "ultimaVez": "2026-12-31T14:35:25.279Z"
   }
  ],
  "noticias": [
@@ -207,6 +207,22 @@
    ],
    "relevancia": 1,
    "vistaEm": "2026-12-31T14:05:24.604Z"
+  },
+  {
+   "id": "12nnd2z",
+   "titulo": "INSS reforça mutirões em 2026: 419 mil atendimentos e 81% mais perícias médicas",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/mps-e-inss-realizam-mais-de-419-mil-atendimentos-em-mutiroes-em-2026",
+   "resumo": "Perícias médicas em mutirões crescem 81% e foram realizadas quase 100 mil avaliações sociais. Ações realizadas fora do horário regular ampliam o acesso da população; Nordeste concentra mais da metade dos atendimentos",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2026-12-31T13:00:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2026-12-31T14:35:25.279Z"
   },
   {
    "id": "15rjnmw",
@@ -2648,6 +2664,24 @@
    "vistaEm": "2026-12-29T18:35:37.296Z"
   },
   {
+   "id": "1481qfz",
+   "titulo": "Acesso alternativo ao sistema de Opção pelo Regime Regular do IBS e da CBS",
+   "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=51a31cb9-c7fd-4c6f-9ff8-93f3f9885418",
+   "resumo": "Portal Tributação sobre o Consumo (RTC) estará temporariamente indisponível até 31 de dezembro de 2026, mas há alternativas de acesso ao sistema",
+   "fonte": "simples",
+   "fonteNome": "Simples Nacional",
+   "sigla": "SN",
+   "publicadoEm": "2026-12-17T15:00:00.000Z",
+   "semHora": true,
+   "categorias": [
+    "simples",
+    "reforma",
+    "tributos"
+   ],
+   "relevancia": 3,
+   "vistaEm": "2026-12-31T14:35:25.279Z"
+  },
+  {
    "id": "ys6pe8",
    "titulo": "Receita Federal recebe missão da OMA para fortalecimento do controle de bens sensíveis",
    "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-recebe-missao-da-oma-para-fortalecimento-do-controle-de-bens-sensiveis",
@@ -2993,37 +3027,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-16T19:51:56.459Z"
-  },
-  {
-   "id": "17clsih",
-   "titulo": "Aposentadoria para trabalhadora rural identificada como dona de casa avança",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/aposentadoria-para-trabalhadora-rural-identificada-como-dona-de-casa-avanca",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-16T17:56:14.000Z",
-   "categorias": [
-    "legislacao",
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T18:05:27.928Z"
-  },
-  {
-   "id": "oaahff",
-   "titulo": "Luiz Marinho critica resistência empresarial à redução da jornada",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
-   "resumo": "O ministro do Trabalho e Emprego, Luiz Marinho, comparou nesta quarta-feira (16) a resistência de setores empresariais à redução da jornada de trabalho com a oposição enfrentada por outras conquistas dos trabalhadores ao longo da história brasileira. Como exemplos, citou as…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-16T17:49:00.000Z",
-   "categorias": [
-    "trabalhista"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-16T18:05:27.928Z"
   }
  ]
 }
