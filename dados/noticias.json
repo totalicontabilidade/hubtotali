@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2027-01-01T13:05:19.314Z",
+ "atualizadoEm": "2027-01-01T13:35:21.366Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,26 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T13:05:19.314Z"
+   "ultimaVez": "2027-01-01T13:35:21.366Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1c79fk",
+   "titulo": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro. Saiba mais",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+   "resumo": "Benefício vale para contribuições previdenciárias vencidas até 13 de outubro de 2026",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2027-01-01T13:15:00.000Z",
+   "categorias": [
+    "simples",
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2027-01-01T13:35:21.366Z"
+  },
   {
    "id": "lihet7",
    "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
@@ -3008,22 +3024,6 @@
    "categorias": [
     "tributos",
     "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-17T01:22:45.543Z"
-  },
-  {
-   "id": "735yf8",
-   "titulo": "Senado estende incentivo tributário a reciclagem, Copa 2027 e outros setores",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-17T00:48:45.000Z",
-   "categorias": [
-    "legislacao",
-    "tributos"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-17T01:22:45.543Z"
