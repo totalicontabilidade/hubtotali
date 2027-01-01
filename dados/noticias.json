@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2027-01-01T10:05:18.174Z",
+ "atualizadoEm": "2027-01-01T13:05:19.314Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 3,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "quantas": 4,
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T10:05:18.174Z"
+   "ultimaVez": "2027-01-01T13:05:19.314Z"
   }
  ],
  "noticias": [
+  {
+   "id": "lihet7",
+   "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+   "resumo": "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o período de afastamento do trabalho para cuidar do…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2027-01-01T13:00:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2027-01-01T13:05:19.314Z"
+  },
   {
    "id": "1memc0d",
    "titulo": "Prazo para envio da Declaração de Não Ocorrência ao CFC vai de 1º a 31 de janeiro",
@@ -3008,21 +3023,6 @@
    "publicadoEm": "2026-12-17T00:48:45.000Z",
    "categorias": [
     "legislacao",
-    "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-17T01:22:45.543Z"
-  },
-  {
-   "id": "1o5f8pr",
-   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
-   "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex-Camex) decidiu nesta quarta-feira (16) manter em 12% a alíquota do Imposto de Exportação sobre petróleo bruto e minerais betuminosos (rochas e substâncias ricas em hidrocarbonetos). Anunciada pelo Ministério…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-16T23:47:00.000Z",
-   "categorias": [
     "tributos"
    ],
    "relevancia": 2,
