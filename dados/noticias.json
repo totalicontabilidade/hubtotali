@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2027-01-01T14:35:18.578Z",
+ "atualizadoEm": "2027-01-01T17:35:19.334Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 5,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   },
   {
    "id": "govbr",
@@ -134,11 +134,27 @@
    "nome": "Agência Gov (governo federal)",
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2027-01-01T14:35:18.578Z"
+   "quantas": 5,
+   "ultimaVez": "2027-01-01T17:35:19.334Z"
   }
  ],
  "noticias": [
+  {
+   "id": "zojm1a",
+   "titulo": "Alguns benefícios do INSS não exigem biometria até junho de 2027. Saiba quais",
+   "link": "https://agenciagov.ebc.com.br/noticias/202612/varios-beneficios-do-inss-seguem-sem-a-exigencia-de-biometria-ate-30-de-junho-de-2027",
+   "resumo": "Novo prazo dá mais seis meses ao cidadão em casos como licença-maternidade. Pessoas acima de 80 ou com dificuldade de locomoção também estão livres da exigência. Mas atenção: aposentadorias não estão nessa lista",
+   "fonte": "govbr",
+   "fonteNome": "Agência Gov (governo federal)",
+   "sigla": "Gov",
+   "publicadoEm": "2027-01-01T17:10:00.000Z",
+   "categorias": [
+    "trabalhista",
+    "empresas"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2027-01-01T17:35:19.334Z"
+  },
   {
    "id": "1oq9u8",
    "titulo": "Novo valor do salário mínimo de R$ 1.743 passa a valer nesta sexta",
@@ -3010,22 +3026,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-17T10:05:25.321Z"
-  },
-  {
-   "id": "15spnzg",
-   "titulo": "Câmara aprova projeto que assegura condição de contribuinte previdenciário a ministros de confissões religiosas",
-   "link": "https://www.camara.leg.br/noticias/1330740-camara-aprova-projeto-que-assegura-condicao-de-contribuinte-previdenciario-a-ministros-de-confissoes-religiosas",
-   "resumo": "Texto será enviado ao Senado",
-   "fonte": "camara",
-   "fonteNome": "Agência Câmara",
-   "sigla": "Câmara",
-   "publicadoEm": "2026-12-17T02:13:00.000Z",
-   "categorias": [
-    "trabalhista",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-17T10:35:19.618Z"
   }
  ]
 }
