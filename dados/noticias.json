@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2026-12-31T23:24:35.175Z",
+ "atualizadoEm": "2027-01-01T10:05:18.174Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "ebc",
@@ -126,7 +126,7 @@
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
    "quantas": 3,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2026-12-31T23:24:35.175Z"
+   "ultimaVez": "2027-01-01T10:05:18.174Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1memc0d",
+   "titulo": "Prazo para envio da Declaração de Não Ocorrência ao CFC vai de 1º a 31 de janeiro",
+   "link": "https://cfc.org.br/noticias/prazo-para-envio-da-declaracao-de-nao-ocorrencia-ao-cfc-vai-de-1o-a-31-de-janeiro/",
+   "resumo": "Os profissionais da contabilidade e as organizações contábeis abrangidos pela Resolução CFC nº 1.721/2024 terão de 1º a 31 de janeiro de 2027 para encaminhar ao Conselho Federal de Contabilidade (CFC) e ao Conselho de Controle de Atividades Financeiras (Coaf) a Declaração de…",
+   "fonte": "cfc",
+   "fonteNome": "Conselho Federal de Contabilidade",
+   "sigla": "CFC",
+   "publicadoEm": "2027-01-01T10:02:00.000Z",
+   "categorias": [
+    "contabil"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2027-01-01T10:05:18.174Z"
+  },
   {
    "id": "150jkxc",
    "titulo": "Prazo para exigência de biometria em benefícios sociais é ampliado",
@@ -3009,22 +3024,6 @@
    "publicadoEm": "2026-12-16T23:47:00.000Z",
    "categorias": [
     "tributos"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-17T01:22:45.543Z"
-  },
-  {
-   "id": "y1oirb",
-   "titulo": "Tarifas de preservativos femininos e simuladores médicos são zeradas",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas",
-   "resumo": "Até o fim do próximo ano, preservativos femininos e simuladores médicos de alta fidelidade não pagarão Imposto de Importação. A decisão foi aprovada nesta quarta-feira (16), na 244ª reunião ordinária do Comitê-Executivo de Gestão (Camex) da Câmara de Comércio Exterior…",
-   "fonte": "ebc",
-   "fonteNome": "Agência Brasil (Economia)",
-   "sigla": "EBC",
-   "publicadoEm": "2026-12-16T23:45:00.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-17T01:22:45.543Z"
