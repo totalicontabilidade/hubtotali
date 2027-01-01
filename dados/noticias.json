@@ -1,7 +1,7 @@
 {
  "formato": "hub-totali-noticias",
  "versao": 1,
- "atualizadoEm": "2027-01-01T13:35:21.366Z",
+ "atualizadoEm": "2027-01-01T14:35:18.578Z",
  "categorias": [
   {
    "id": "reforma",
@@ -44,7 +44,7 @@
    "site": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "simples",
@@ -53,7 +53,7 @@
    "site": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/TodasNoticias.aspx",
    "ok": true,
    "quantas": 390,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "esocial",
@@ -62,7 +62,7 @@
    "site": "https://www.gov.br/esocial/pt-br/noticias",
    "ok": true,
    "quantas": 30,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "fazenda",
@@ -71,7 +71,7 @@
    "site": "https://www.gov.br/fazenda/pt-br/assuntos/noticias",
    "ok": true,
    "quantas": 22,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "cfc",
@@ -80,7 +80,7 @@
    "site": "https://cfc.org.br/noticias/",
    "ok": true,
    "quantas": 10,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "fenacon",
@@ -89,7 +89,7 @@
    "site": "https://fenacon.org.br/noticias/",
    "ok": true,
    "quantas": 9,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "sefaz-se",
@@ -99,7 +99,7 @@
    "ok": true,
    "quantas": 7,
    "via": "ponte",
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "camara",
@@ -108,7 +108,7 @@
    "site": "https://www.camara.leg.br/noticias",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "senado",
@@ -117,7 +117,7 @@
    "site": "https://www12.senado.leg.br/noticias",
    "ok": true,
    "quantas": 2,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "ebc",
@@ -125,8 +125,8 @@
    "nome": "Agência Brasil (Economia)",
    "site": "https://agenciabrasil.ebc.com.br/economia",
    "ok": true,
-   "quantas": 4,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "quantas": 5,
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   },
   {
    "id": "govbr",
@@ -135,10 +135,25 @@
    "site": "https://agenciagov.ebc.com.br/",
    "ok": true,
    "quantas": 4,
-   "ultimaVez": "2027-01-01T13:35:21.366Z"
+   "ultimaVez": "2027-01-01T14:35:18.578Z"
   }
  ],
  "noticias": [
+  {
+   "id": "1oq9u8",
+   "titulo": "Novo valor do salário mínimo de R$ 1.743 passa a valer nesta sexta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/novo-valor-do-salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+   "resumo": "A partir desta sexta-feira (1º) está valendo o novo valor do salário mínimo de R$ 1.743. O reajuste em relação ao salário de 2026 é de 7,53% ou R$ 122. Apesar de começar a valer hoje, os trabalhadores só vão receber o novo valor em fevereiro. O pagamento de janeiro, referente…",
+   "fonte": "ebc",
+   "fonteNome": "Agência Brasil (Economia)",
+   "sigla": "EBC",
+   "publicadoEm": "2027-01-01T14:17:00.000Z",
+   "categorias": [
+    "trabalhista"
+   ],
+   "relevancia": 2,
+   "vistaEm": "2027-01-01T14:35:18.578Z"
+  },
   {
    "id": "1c79fk",
    "titulo": "Perdão de dívidas do MEI será automático a partir de 1º de janeiro. Saiba mais",
@@ -3011,22 +3026,6 @@
    ],
    "relevancia": 2,
    "vistaEm": "2026-12-17T10:35:19.618Z"
-  },
-  {
-   "id": "wca399",
-   "titulo": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
-   "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas",
-   "resumo": "",
-   "fonte": "senado",
-   "fonteNome": "Agência Senado",
-   "sigla": "Senado",
-   "publicadoEm": "2026-12-17T00:49:31.000Z",
-   "categorias": [
-    "tributos",
-    "legislacao"
-   ],
-   "relevancia": 2,
-   "vistaEm": "2026-12-17T01:22:45.543Z"
   }
  ]
 }
